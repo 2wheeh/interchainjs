@@ -2,7 +2,7 @@
  * Response type for getStakeMinimumDelegation RPC method
  */
 
-import { apiToBigInt } from '../../codec';
+import { apiToBigInt } from '../../codec/index.js';
 
 export type StakeMinimumDelegationResponse = bigint;
 

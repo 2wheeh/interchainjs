@@ -2,7 +2,7 @@
  * Response type for getRecentPerformanceSamples RPC method
  */
 
-import { createCodec, ensureNumber } from '../../codec';
+import { createCodec, ensureNumber } from '../../codec/index.js';
 
 export interface RecentPerformanceSample {
   numSlots: number;

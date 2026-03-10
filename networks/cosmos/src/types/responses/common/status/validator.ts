@@ -2,11 +2,11 @@
  * Validator type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { ValidatorPubkey } from './validator-pubkey';
+import { ValidatorPubkey } from './validator-pubkey.js';
 
 
 export interface Validator {

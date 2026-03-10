@@ -2,11 +2,11 @@
  * Peer type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBoolean, ensureDate, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBoolean, ensureDate, ensureString } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { PeerConnectionStatus } from './peer-connection-status';
+import { PeerConnectionStatus } from './peer-connection-status.js';
 
 export interface Peer {
   readonly nodeInfo: {

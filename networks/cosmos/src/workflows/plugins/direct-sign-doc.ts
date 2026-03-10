@@ -1,10 +1,10 @@
 import { SignDoc } from '@interchainjs/cosmos-types';
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { CosmosDirectDoc } from '../../signers/types';
-import { CosmosWorkflowBuilderContext } from '../context';
-import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding';
-import { AUTH_INFO_STAGING_KEYS } from './auth-info';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
+import { CosmosDirectDoc } from '../../signers/types.js';
+import { CosmosWorkflowBuilderContext } from '../context.js';
+import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding.js';
+import { AUTH_INFO_STAGING_KEYS } from './auth-info.js';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
 
 /**
  * Staging keys created by DirectSignDocPlugin

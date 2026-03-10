@@ -2,7 +2,7 @@
  * Token accounts by owner response types and codec
  */
 
-import { createCodec, ensureString, ensureNumber, ensureBoolean, apiToBigInt } from '../../codec';
+import { createCodec, ensureString, ensureNumber, ensureBoolean, apiToBigInt } from '../../codec/index.js';
 
 export interface TokenAccount {
   readonly pubkey: string;

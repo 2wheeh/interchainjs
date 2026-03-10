@@ -31,11 +31,11 @@
     "directory": "dist"
   },
   "scripts": {
-    "test": "jest --config ./jest.config.js --verbose --bail",
-    "build": "makage build",
+    "test": "vitest run",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "lint": "eslint . --fix",
-    "prepack": "makage build"
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "dependencies": {
     "bn.js": "^5.2.0"
@@ -43,5 +43,6 @@
   "devDependencies": {
     "@types/bn.js": "^5.2.0",
     "makage": "^0.1.12"
-  }
+  },
+  "type": "module"
 }

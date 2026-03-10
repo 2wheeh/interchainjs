@@ -4,7 +4,7 @@
 
 
 // Request types
-import { EncodedCommitParams } from './encoded-commit-params';
+import { EncodedCommitParams } from './encoded-commit-params.js';
 
 export interface CommitParams {
   height?: number;

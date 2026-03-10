@@ -3,8 +3,8 @@
 import { ripemd160, sha256 } from "@interchainjs/crypto";
 import { fromBase64, toBech32 } from "@interchainjs/encoding";
 
-import { encodeAminoPubkey } from "./encoding";
-import { isEd25519Pubkey, isMultisigThresholdPubkey, isSecp256k1Pubkey, Pubkey } from "./pubkeys";
+import { encodeAminoPubkey } from "./encoding.js";
+import { isEd25519Pubkey, isMultisigThresholdPubkey, isSecp256k1Pubkey, Pubkey } from "./pubkeys.js";
 
 export function rawEd25519PubkeyToRawAddress(pubkeyData: Uint8Array): Uint8Array {
   if (pubkeyData.length !== 32) {

@@ -2,15 +2,15 @@
  * BroadcastTxCommitResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToBigInt, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { apiToBigInt, ensureString } from '../../../codec/converters.js';
 import { fromHex } from '@interchainjs/utils';
 
 // Import dependencies from same module
-import { CheckTxResult, CheckTxResultCodec } from './check-tx-result';
-import { DeliverTxResult, DeliverTxResultCodec } from './deliver-tx-result';
-import { TxResult } from '../tx/tx-result';
-import { TxResultCodec } from '../tx/tx-result';
+import { CheckTxResult, CheckTxResultCodec } from './check-tx-result.js';
+import { DeliverTxResult, DeliverTxResultCodec } from './deliver-tx-result.js';
+import { TxResult } from '../tx/tx-result.js';
+import { TxResultCodec } from '../tx/tx-result.js';
 
 export interface BroadcastTxCommitResponse {
   readonly checkTx: CheckTxResult;

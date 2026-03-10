@@ -1,4 +1,4 @@
-import { MAX_LAMPORTS } from '../token/constants';
+import { MAX_LAMPORTS } from '../token/constants.js';
 
 /** Number of lamports per SOL */
 export const LAMPORTS_PER_SOL = 1_000_000_000;

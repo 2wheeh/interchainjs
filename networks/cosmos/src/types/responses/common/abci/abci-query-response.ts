@@ -6,17 +6,17 @@
  * Common ABCI response types using codec pattern
  */
 
-import { createCodec } from '../../../codec';
+import { createCodec } from '../../../codec/index.js';
 import { 
   apiToNumber, 
   maybeBase64ToBytes, 
   base64ToBytes,
   ensureString,
   createArrayConverter
-} from '../../../codec/converters';
+} from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { QueryProof, QueryProofCodec } from './query-proof';
+import { QueryProof, QueryProofCodec } from './query-proof.js';
 
 export interface AbciQueryResponse {
   readonly key: Uint8Array;

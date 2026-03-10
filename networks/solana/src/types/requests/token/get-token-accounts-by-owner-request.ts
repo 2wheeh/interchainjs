@@ -2,8 +2,8 @@
  * GetTokenAccountsByOwner request types and encoder
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions } from '../base';
-import { normalizePubkey } from '../../codec';
+import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions } from '../base.js';
+import { normalizePubkey } from '../../codec/index.js';
 
 export interface TokenAccountsFilter {
   readonly mint?: string;

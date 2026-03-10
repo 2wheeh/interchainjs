@@ -2,7 +2,7 @@
  * Response type for getMinimumBalanceForRentExemption RPC method
  */
 
-import { apiToBigInt } from '../../codec';
+import { apiToBigInt } from '../../codec/index.js';
 
 export type MinimumBalanceForRentExemptionResponse = bigint;
 

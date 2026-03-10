@@ -2,8 +2,8 @@
  * Request types for getLargestAccounts RPC method
  */
 
-import { BaseCodec, createCodec } from '../../codec/base';
-import { SolanaCommitment } from '../base';
+import { BaseCodec, createCodec } from '../../codec/base.js';
+import { SolanaCommitment } from '../base.js';
 
 /**
  * Filter options for getLargestAccounts

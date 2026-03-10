@@ -1,10 +1,10 @@
 // networks/cosmos/src/client-factory.ts
 import { HttpRpcClient, WebSocketRpcClient, HttpEndpoint, WebSocketEndpoint } from '@interchainjs/utils';
-import { CosmosQueryClient } from './query/index';
-import { CosmosEventClient } from './event/index';
-import { createProtocolAdapter, IProtocolAdapter, ICosmosProtocolAdapter } from './adapters/index';
-import { ICosmosQueryClient, ICosmosEventClient } from './types/cosmos-client-interfaces';
-import { ProtocolVersion } from './types/protocol';
+import { CosmosQueryClient } from './query/index.js';
+import { CosmosEventClient } from './event/index.js';
+import { createProtocolAdapter, IProtocolAdapter, ICosmosProtocolAdapter } from './adapters/index.js';
+import { ICosmosQueryClient, ICosmosEventClient } from './types/cosmos-client-interfaces.js';
+import { ProtocolVersion } from './types/protocol.js';
 
 export interface ClientOptions {
   protocolVersion?: ProtocolVersion;

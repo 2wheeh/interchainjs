@@ -7,10 +7,10 @@
  * Used primarily for debugging consensus issues.
  */
 
-import { createCodec } from '../../../codec';
-import { createArrayConverter } from '../../../codec/converters';
-import { RoundState, createRoundState } from '../consensus-state/round-state';
-import { PeerState, createPeerState } from '../consensus-state/peer-state';
+import { createCodec } from '../../../codec/index.js';
+import { createArrayConverter } from '../../../codec/converters.js';
+import { RoundState, createRoundState } from '../consensus-state/round-state.js';
+import { PeerState, createPeerState } from '../consensus-state/peer-state.js';
 
 /**
  * Response from dump_consensus_state RPC method

@@ -1,1 +1,1 @@
-export * from './ethereum-secp256k1-signature';
+export * from './ethereum-secp256k1-signature.js';

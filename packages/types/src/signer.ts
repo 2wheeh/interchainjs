@@ -1,6 +1,6 @@
 import Decimal from 'decimal.js';
-import { ICryptoBytes, IAccount } from './auth';
-import { IQueryClient } from './query';
+import { ICryptoBytes, IAccount } from './auth.js';
+import { IQueryClient } from './query.js';
 import { sign } from 'crypto';
 
 /**

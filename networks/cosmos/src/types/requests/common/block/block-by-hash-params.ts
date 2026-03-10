@@ -2,9 +2,9 @@
  * Block by hash request parameters
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString } from '../../../codec/converters';
-import { EncodedBlockByHashParams } from './encoded-block-by-hash-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString } from '../../../codec/converters.js';
+import { EncodedBlockByHashParams } from './encoded-block-by-hash-params.js';
 import { fromHex } from '@interchainjs/encoding';
 import { toBase64 } from '@interchainjs/encoding';
 

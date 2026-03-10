@@ -5,14 +5,14 @@ import {
   IAccount,
   IWallet
 } from '@interchainjs/types';
-import { EthereumSignatureFormatFunction } from '../config';
-import { IEthereumQueryClient } from '../types/ethereum-client-interfaces';
+import { EthereumSignatureFormatFunction } from '../config/index.js';
+import { IEthereumQueryClient } from '../types/ethereum-client-interfaces.js';
 import {
   EthereumTransaction,
   TransactionReceipt
-} from '../types/responses';
-import { TransactionParams } from '../types/requests';
-import { EthereumSecp256k1Signature } from '../crypto';
+} from '../types/responses/index.js';
+import { TransactionParams } from '../types/requests/index.js';
+import { EthereumSecp256k1Signature } from '../crypto/index.js';
 
 /**
  * Ethereum signer configuration

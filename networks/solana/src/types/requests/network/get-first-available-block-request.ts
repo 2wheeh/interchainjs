@@ -2,7 +2,7 @@
  * Request for getFirstAvailableBlock (no parameters)
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface GetFirstAvailableBlockRequest extends BaseSolanaRequest {}
 export type EncodedGetFirstAvailableBlockRequest = [];

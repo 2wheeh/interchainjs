@@ -2,8 +2,8 @@
  * RequestAirdrop request types and encoder
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base';
-import { normalizePubkey } from '../../codec';
+import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base.js';
+import { normalizePubkey } from '../../codec/index.js';
 
 export interface RequestAirdropRequest extends BaseSolanaRequest<RequestAirdropOptions> {
   readonly pubkey: string;

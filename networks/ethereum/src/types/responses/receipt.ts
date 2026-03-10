@@ -1,6 +1,6 @@
 // networks/ethereum/src/types/responses/receipt.ts
 
-import { Log } from './log';
+import { Log } from './log.js';
 
 /**
  * Ethereum transaction receipt

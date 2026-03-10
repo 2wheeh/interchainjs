@@ -1,8 +1,8 @@
 import { TxBody } from '@interchainjs/cosmos-types';
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { EncodedMessage, CosmosMessage, DocOptions } from '../../signers/types';
-import { CosmosWorkflowBuilderContext } from '../context';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
+import { EncodedMessage, CosmosMessage, DocOptions } from '../../signers/types.js';
+import { CosmosWorkflowBuilderContext } from '../context.js';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
 
 /**
  * Staging keys created by MessageEncodingPlugin

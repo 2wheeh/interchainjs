@@ -38,10 +38,10 @@ export function resolveAddressStrategy(strategy: IAddressStrategy | string): IAd
   }
   return strategy;
 }
-export * from './built-in';
+export * from './built-in.js';
 
 // Auto-register common strategies (backwards compatible)
-import { COSMOS_ADDRESS_STRATEGY, ETHEREUM_ADDRESS_STRATEGY, INJECTIVE_ETH_ADDRESS_STRATEGY } from './built-in';
+import { COSMOS_ADDRESS_STRATEGY, ETHEREUM_ADDRESS_STRATEGY, INJECTIVE_ETH_ADDRESS_STRATEGY } from './built-in.js';
 registerAddressStrategy(COSMOS_ADDRESS_STRATEGY);
 registerAddressStrategy(ETHEREUM_ADDRESS_STRATEGY);
 registerAddressStrategy(INJECTIVE_ETH_ADDRESS_STRATEGY);

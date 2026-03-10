@@ -3,9 +3,9 @@ import { WorkflowBuilder, IWorkflowBuilderPlugin, WorkflowBuilderOptions } from 
 import {
   ICosmosSigner,
   CosmosSignArgs
-} from '../signers/types';
-import { CosmosTx } from '../signers/types';
-import { CosmosWorkflowBuilderContext } from './context';
+} from '../signers/types.js';
+import { CosmosTx } from '../signers/types.js';
+import { CosmosWorkflowBuilderContext } from './context.js';
 import {
   InputValidationPlugin,
   MessageEncodingPlugin,
@@ -18,7 +18,7 @@ import {
   AminoSignaturePlugin,
   TxRawAssemblyDirectPlugin,
   TxRawAssemblyAminoPlugin
-} from './plugins';
+} from './plugins/index.js';
 
 export interface CosmosWorkflowBuilderOptions extends WorkflowBuilderOptions {
   /**

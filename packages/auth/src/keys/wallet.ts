@@ -7,8 +7,8 @@ import {
   AddrDerivation,
   HDPath,
 } from '@interchainjs/types';
-import { PrivateKey } from './private-key';
-import { Account } from './account';
+import { PrivateKey } from './private-key.js';
+import { Account } from './account.js';
 
 export class BaseWallet implements IWallet {
   private _privateKeys: IPrivateKey[];

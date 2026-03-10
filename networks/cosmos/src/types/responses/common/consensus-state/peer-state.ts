@@ -2,9 +2,9 @@
  * PeerState type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString } from '../../../codec/converters';
-import { PeerRoundState, createPeerRoundState } from './peer-round-state';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString } from '../../../codec/converters.js';
+import { PeerRoundState, createPeerRoundState } from './peer-round-state.js';
 
 export interface PeerStateData {
   readonly roundState: PeerRoundState;

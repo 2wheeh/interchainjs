@@ -2,8 +2,8 @@
  * ValidatorParams type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString } from '../../../codec/converters.js';
 
 export interface ValidatorParams {
   readonly pubKeyTypes: readonly string[];

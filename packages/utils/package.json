@@ -29,11 +29,11 @@
     "directory": "dist"
   },
   "scripts": {
-    "test": "jest --config ./jest.config.js --verbose --bail",
-    "build": "makage build",
+    "test": "vitest run",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "lint": "eslint . --fix",
-    "prepack": "makage build"
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "dependencies": {
     "@interchainjs/types": "workspace:*",
@@ -48,5 +48,6 @@
   "peerDependencies": {
     "@chain-registry/v2": "^1.71.186",
     "@chain-registry/v2-types": "^0.53.115"
-  }
+  },
+  "type": "module"
 }

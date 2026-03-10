@@ -2,9 +2,9 @@
  * TxParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString, ensureBoolean } from '../../../codec/converters';
-import { EncodedTxParams } from './encoded-tx-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString, ensureBoolean } from '../../../codec/converters.js';
+import { EncodedTxParams } from './encoded-tx-params.js';
 
 export interface TxParams {
   readonly hash: string;

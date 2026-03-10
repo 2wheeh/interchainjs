@@ -2,7 +2,7 @@
  * GetBlockTime request types and encoder
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface GetBlockTimeRequest extends BaseSolanaRequest<{}> {
   readonly slot: number | bigint;

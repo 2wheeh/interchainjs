@@ -1,4 +1,4 @@
-import { createBlockResponse, type BlockResponse } from '../block/block-response';
+import { createBlockResponse, type BlockResponse } from '../block/block-response.js';
 
 export interface BlockNotification {
   readonly context: {

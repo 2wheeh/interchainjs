@@ -2,13 +2,13 @@
  * TxResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBytes, ensureBytesFromBase64, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBytes, ensureBytesFromBase64, ensureString } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { TxResult } from '../tx/tx-result';
-import { TxProof, TxProofCodec } from './tx-proof';
-import { TxResultCodec } from '../tx/tx-result';
+import { TxResult } from '../tx/tx-result.js';
+import { TxProof, TxProofCodec } from './tx-proof.js';
+import { TxResultCodec } from '../tx/tx-result.js';
 
 export interface TxResponse {
   readonly hash: Uint8Array;

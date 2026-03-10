@@ -1,8 +1,8 @@
-import { PublicKey, TransactionInstruction, SolanaCommitment, SolanaEncoding } from '../../types';
-import { Keypair } from '../../keypair';
-import { SystemProgram } from './system-program';
-import { TokenInstructions } from '../token/instructions';
-import { AssociatedTokenAccount } from '../token/associated-token-account';
+import { PublicKey, TransactionInstruction, SolanaCommitment, SolanaEncoding } from '../../types/index.js';
+import { Keypair } from '../../keypair.js';
+import { SystemProgram } from './system-program.js';
+import { TokenInstructions } from '../token/instructions.js';
+import { AssociatedTokenAccount } from '../token/associated-token-account.js';
 import {
   TOKEN_PROGRAM_ID,
   ACCOUNT_SIZE,
@@ -12,9 +12,9 @@ import {
   NATIVE_MINT,
   RENT_EXEMPT_ACCOUNT_BALANCE,
   RENT_EXEMPT_MINT_BALANCE
-} from '../token/constants';
-import { TokenAccount, TokenMint, TransferParams, TransferCheckedParams, MintToParams, BurnParams, ApproveParams } from '../token/types';
-import { ISolanaQueryClient } from '../../types/solana-client-interfaces';
+} from '../token/constants.js';
+import { TokenAccount, TokenMint, TransferParams, TransferCheckedParams, MintToParams, BurnParams, ApproveParams } from '../token/types.js';
+import { ISolanaQueryClient } from '../../types/solana-client-interfaces.js';
 
 interface RentResolutionOptions {
   queryClient?: ISolanaQueryClient;

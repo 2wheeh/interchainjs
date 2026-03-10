@@ -6,14 +6,14 @@
  * Common ABCI response types using codec pattern
  */
 
-import { createCodec } from '../../../codec';
+import { createCodec } from '../../../codec/index.js';
 import { 
   apiToNumber, 
   maybeBase64ToBytes, 
   base64ToBytes,
   ensureString,
   createArrayConverter
-} from '../../../codec/converters';
+} from '../../../codec/converters.js';
 
 // Interfaces
 export interface ProofOp {

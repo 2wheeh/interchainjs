@@ -2,11 +2,11 @@
  * ValidatorSet type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, createArrayConverter } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, createArrayConverter } from '../../../codec/converters.js';
 
 // Import nested types
-import { Validator, ValidatorCodec } from './validator';
+import { Validator, ValidatorCodec } from './validator.js';
 
 export interface ValidatorSet {
   readonly validators: readonly Validator[];

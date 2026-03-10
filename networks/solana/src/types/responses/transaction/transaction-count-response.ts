@@ -2,7 +2,7 @@
  * TransactionCount response types and codec
  */
 
-import { createCodec, apiToBigInt } from '../../codec';
+import { createCodec, apiToBigInt } from '../../codec/index.js';
 
 // Simple number response for transaction count
 export type TransactionCountResponse = bigint;

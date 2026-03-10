@@ -1,5 +1,5 @@
-import { IHDPath } from './hdpath';
-import { AddrDerivation } from './wallet';
+import { IHDPath } from './hdpath.js';
+import { AddrDerivation } from './wallet.js';
 
 export interface ICryptoBytes {
   value: Uint8Array;

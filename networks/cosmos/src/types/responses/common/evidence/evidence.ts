@@ -2,12 +2,12 @@
  * Evidence type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString } from '../../../codec/converters.js';
 
 // Import nested types
-import { DuplicateVoteEvidence, DuplicateVoteEvidenceCodec } from './duplicate-vote-evidence';
-import { LightClientAttackEvidence, LightClientAttackEvidenceCodec } from './light-client-attack-evidence';
+import { DuplicateVoteEvidence, DuplicateVoteEvidenceCodec } from './duplicate-vote-evidence.js';
+import { LightClientAttackEvidence, LightClientAttackEvidenceCodec } from './light-client-attack-evidence.js';
 
 export interface Evidence {
   readonly type: string;

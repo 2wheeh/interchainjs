@@ -7,7 +7,7 @@ import {
   Log,
   FeeHistory,
   SyncStatus
-} from '../types/responses';
+} from '../types/responses/index.js';
 import {
   BlockParams,
   TransactionParams,
@@ -18,8 +18,8 @@ import {
   TransactionCountParams,
   EstimateGasParams,
   FeeHistoryParams
-} from '../types/requests';
-import { ProtocolInfo } from '../types/protocol';
+} from '../types/requests/index.js';
+import { ProtocolInfo } from '../types/protocol.js';
 
 /**
  * Base interface for Ethereum protocol adapters

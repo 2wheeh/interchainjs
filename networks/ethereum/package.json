@@ -30,7 +30,7 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "makage build",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "lint": "eslint . --fix",
     "test:devnet": "npx jest --preset ts-jest devnet/__tests__/send.icjs.test.ts",
@@ -51,7 +51,7 @@
     "test:signers": "jest --config ./jest.signer.config.js --verbose",
     "test:signers:watch": "jest --config ./jest.signer.config.js --watch",
     "test:signers:coverage": "jest --config ./jest.signer.config.js --coverage",
-    "prepack": "makage build"
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "dependencies": {
     "@ethersproject/bignumber": "^5.7.0",
@@ -83,5 +83,6 @@
     "starshipjs": "^3.3.0",
     "ts-jest": "^29.1.0",
     "typescript": "^5.0.0"
-  }
+  },
+  "type": "module"
 }

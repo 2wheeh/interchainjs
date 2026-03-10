@@ -2,8 +2,8 @@
  * HeaderByHashParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString } from '../../../codec/converters.js';
 
 /**
  * Request parameters for the header_by_hash RPC method

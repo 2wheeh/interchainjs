@@ -5,11 +5,11 @@ import {
   ILegacyEthereumSigner,
   LegacyTransactionSignArgs,
   EthereumSignArgs
-} from './types';
-import { BaseEthereumSigner } from './base-signer';
-import { TransactionParams } from '../types/requests';
-import { LegacyWorkflow } from '../workflows/legacy-workflow';
-import { mergeEthereumSignerOptions } from './config';
+} from './types.js';
+import { BaseEthereumSigner } from './base-signer.js';
+import { TransactionParams } from '../types/requests/index.js';
+import { LegacyWorkflow } from '../workflows/legacy-workflow.js';
+import { mergeEthereumSignerOptions } from './config.js';
 
 /**
  * Legacy Ethereum signer for pre-EIP-1559 transactions

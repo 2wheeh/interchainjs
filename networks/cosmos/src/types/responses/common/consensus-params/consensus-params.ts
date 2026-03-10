@@ -2,14 +2,14 @@
  * ConsensusParams type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { BlockParams, createBlockParams } from './block-params';
-import { EvidenceParams, createEvidenceParams } from './evidence-params';
-import { ValidatorParams, createValidatorParams } from './validator-params';
-import { VersionParams, createVersionParams } from './version-params';
+import { BlockParams, createBlockParams } from './block-params.js';
+import { EvidenceParams, createEvidenceParams } from './evidence-params.js';
+import { ValidatorParams, createValidatorParams } from './validator-params.js';
+import { VersionParams, createVersionParams } from './version-params.js';
 
 export interface ConsensusParams {
   readonly block?: BlockParams;

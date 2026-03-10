@@ -4,17 +4,17 @@ import { SignMode, TxRaw, SignDoc } from '@interchainjs/cosmos-types';
 import {
   CosmosSignArgs,
   EncodedMessage
-} from './types';
-import { DirectWorkflow } from '../workflows/direct-workflow';
-import { BaseCosmosSigner } from './base-signer';
+} from './types.js';
+import { DirectWorkflow } from '../workflows/direct-workflow.js';
+import { BaseCosmosSigner } from './base-signer.js';
 import {
   CosmosSignerConfig,
   CosmosSignedTransaction,
   CosmosBroadcastOptions,
   OfflineSigner
-} from './types';
-import { ISigningClient } from '../types/signing-client';
-import { mergeSignerOptions } from './config';
+} from './types.js';
+import { ISigningClient } from '../types/signing-client.js';
+import { mergeSignerOptions } from './config.js';
 
 /**
  * Direct (protobuf) signer for Cosmos transactions

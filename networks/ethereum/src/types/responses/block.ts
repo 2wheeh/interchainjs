@@ -1,6 +1,6 @@
 // networks/ethereum/src/types/responses/block.ts
 
-import { EthereumTransaction } from './transaction';
+import { EthereumTransaction } from './transaction.js';
 
 /**
  * Ethereum block structure

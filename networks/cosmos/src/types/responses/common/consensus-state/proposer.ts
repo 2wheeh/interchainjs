@@ -2,8 +2,8 @@
  * Proposer type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString, ensureNumber } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString, ensureNumber } from '../../../codec/converters.js';
 
 export interface Proposer {
   readonly address: string;

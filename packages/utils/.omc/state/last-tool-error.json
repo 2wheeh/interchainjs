@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"ls packages/utils/dist/package.json 2>&1; cat packages/utils/dist/package.json 2>/dev/null | python3 -c \\\"import sys,json; d=json.load(sys.stdin); print(json.dumps(d.get('dependencies',{})...",
+  "error": "Exit code 1\nls: packages/utils/dist/package.json: No such file or directory\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys,json; d=json.load(sys.stdin); print(json.dumps(d.get('dependencies',{}), indent=2))\n                       ~~~~~~~~~^^^^^^^^^^^\n  File \"/Users/wonhee/.pyenv/versions/3.13.2/lib/python3.13/json/__init__.py\", line 293, in load\n    return loads(fp.read(),\n        cls=cls, object_hook=object_hook,\n        parse_float=parse_float, parse_i...",
+  "timestamp": "2026-03-09T13:58:38.608Z",
+  "retry_count": 2
+}

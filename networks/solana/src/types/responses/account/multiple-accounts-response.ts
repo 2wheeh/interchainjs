@@ -1,4 +1,4 @@
-import { createCodec, ensureBoolean, ensureNumber, apiToBigInt, normalizePubkey, decodeAccountData } from '../../codec';
+import { createCodec, ensureBoolean, ensureNumber, apiToBigInt, normalizePubkey, decodeAccountData } from '../../codec/index.js';
 
 interface AccountInfo {
   readonly lamports: bigint;

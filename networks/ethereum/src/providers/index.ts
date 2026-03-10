@@ -1,1 +1,1 @@
-export * from './WebSocketContractMonitor';
+export * from './WebSocketContractMonitor.js';

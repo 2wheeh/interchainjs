@@ -2,7 +2,7 @@
  * Request for isBlockhashValid
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base';
+import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base.js';
 
 export interface IsBlockhashValidRequest extends BaseSolanaRequest<SolanaCommitmentOptions> {
   blockhash: string;

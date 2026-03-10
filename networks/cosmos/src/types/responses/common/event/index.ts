@@ -1,2 +1,2 @@
-export * from './tx-event';
-export * from './block-event';
+export * from './tx-event.js';
+export * from './block-event.js';

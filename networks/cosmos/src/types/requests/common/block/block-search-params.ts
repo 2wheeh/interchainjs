@@ -2,9 +2,9 @@
  * BlockSearchParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
-import { EncodedBlockSearchParams } from './encoded-block-search-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
+import { EncodedBlockSearchParams } from './encoded-block-search-params.js';
 
 /**
  * Parameters for searching blocks

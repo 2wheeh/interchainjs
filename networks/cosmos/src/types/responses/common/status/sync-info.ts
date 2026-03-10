@@ -2,8 +2,8 @@
  * SyncInfo type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes } from '../../../codec/converters.js';
 
 export interface SyncInfo {
   readonly latestBlockHash: Uint8Array;

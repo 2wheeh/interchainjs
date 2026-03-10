@@ -1,4 +1,4 @@
-import { IUniSigner } from "../signer";
+import { IUniSigner } from "../signer.js";
 
 /**
  * The context object for sharing data between plugins

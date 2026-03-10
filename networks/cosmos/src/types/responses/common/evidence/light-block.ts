@@ -2,11 +2,11 @@
  * LightBlock type and creator
  */
 
-import { createCodec } from '../../../codec';
+import { createCodec } from '../../../codec/index.js';
 
 // Import nested types
-import { SignedHeader, SignedHeaderCodec } from './signed-header';
-import { ValidatorSet, ValidatorSetCodec } from './validator-set';
+import { SignedHeader, SignedHeaderCodec } from './signed-header.js';
+import { ValidatorSet, ValidatorSetCodec } from './validator-set.js';
 
 export interface LightBlock {
   readonly signedHeader?: SignedHeader;

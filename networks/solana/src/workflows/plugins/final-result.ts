@@ -1,8 +1,8 @@
 import { BaseWorkflowBuilderPlugin, ICryptoBytes } from '@interchainjs/types';
-import { Transaction } from '../../transaction';
-import { SolanaSignedTransaction, SolanaBroadcastOptions, SolanaBroadcastResponse } from '../../signers/types';
-import { SolanaWorkflowBuilderContext } from '../context';
-import { SIGNATURE_STAGING_KEYS } from './signature';
+import { Transaction } from '../../transaction.js';
+import { SolanaSignedTransaction, SolanaBroadcastOptions, SolanaBroadcastResponse } from '../../signers/types.js';
+import { SolanaWorkflowBuilderContext } from '../context.js';
+import { SIGNATURE_STAGING_KEYS } from './signature.js';
 
 // Staging keys for final result plugin
 export const FINAL_RESULT_STAGING_KEYS = {

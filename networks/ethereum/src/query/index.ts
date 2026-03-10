@@ -1,3 +1,3 @@
 // networks/ethereum/src/query/index.ts
 
-export * from './ethereum-query-client';
+export * from './ethereum-query-client.js';

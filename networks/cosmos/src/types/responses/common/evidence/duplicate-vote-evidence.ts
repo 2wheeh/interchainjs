@@ -2,11 +2,11 @@
  * DuplicateVoteEvidence type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, ensureString, timestampToDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, ensureString, timestampToDate } from '../../../codec/converters.js';
 
 // Import nested types
-import { Vote, VoteCodec } from './vote';
+import { Vote, VoteCodec } from './vote.js';
 
 export interface DuplicateVoteEvidence {
   readonly voteA?: Vote;

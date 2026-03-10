@@ -10,10 +10,10 @@ import {
   EthereumAccountData,
   IEthereumSigner,
   EthereumSignArgs
-} from './types';
-import { TransactionParams } from '../types/requests';
-import { TransactionReceipt } from '../types/responses';
-import { createEthereumSignerConfig } from './config';
+} from './types.js';
+import { TransactionParams } from '../types/requests/index.js';
+import { TransactionReceipt } from '../types/responses/index.js';
+import { createEthereumSignerConfig } from './config.js';
 
 /**
  * Base implementation for Ethereum signers

@@ -2,11 +2,11 @@
  * TxResult type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBytes, ensureBytesFromBase64, ensureString, apiToBigInt } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBytes, ensureBytesFromBase64, ensureString, apiToBigInt } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { Event, EventCodec } from './event';
+import { Event, EventCodec } from './event.js';
 
 // Types
 export interface TxResult {

@@ -6,8 +6,8 @@ import {
   IAddressStrategy,
 } from '@interchainjs/types';
 import { BaseCryptoBytes } from '@interchainjs/utils';
-import { resolveAddressStrategy } from '../strategies';
-import { resolveAlgo } from '../config/algorithms';
+import { resolveAddressStrategy } from '../strategies/index.js';
+import { resolveAlgo } from '../config/algorithms.js';
 
 export class Address implements IAddress {
   private _strategy: IAddressStrategy;

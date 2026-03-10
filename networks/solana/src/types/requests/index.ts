@@ -2,9 +2,9 @@
  * Export all request types
  */
 
-export * from './base';
-export * from './network';
-export * from './account';
-export * from './block';
-export * from './transaction';
-export * from './token';
+export * from './base.js';
+export * from './network/index.js';
+export * from './account/index.js';
+export * from './block/index.js';
+export * from './transaction/index.js';
+export * from './token/index.js';

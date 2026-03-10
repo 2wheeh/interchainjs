@@ -1,10 +1,10 @@
 // networks/cosmos/src/event/cosmos-event-client.ts
 import { IRpcClient, SubscriptionError } from '@interchainjs/types';
-import { ICosmosEventClient } from '../types/cosmos-client-interfaces';
-import { RpcMethod, EventType } from '../types/protocol';
-import { Block } from '../types/responses/common/block/block';
-import { BlockHeader } from '../types/responses/common/header/block-header';
-import { TxEvent, BlockEvent } from '../types/responses/common/event';
+import { ICosmosEventClient } from '../types/cosmos-client-interfaces.js';
+import { RpcMethod, EventType } from '../types/protocol.js';
+import { Block } from '../types/responses/common/block/block.js';
+import { BlockHeader } from '../types/responses/common/header/block-header.js';
+import { TxEvent, BlockEvent } from '../types/responses/common/event/index.js';
 
 export class CosmosEventClient implements ICosmosEventClient {
   private activeSubscriptions = new Set<string>();

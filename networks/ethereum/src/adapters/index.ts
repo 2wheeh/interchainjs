@@ -1,4 +1,4 @@
 // networks/ethereum/src/adapters/index.ts
 
-export * from './base';
-export * from './ethereum-adapter';
+export * from './base.js';
+export * from './ethereum-adapter.js';

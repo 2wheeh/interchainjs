@@ -2,8 +2,8 @@
  * ValidatorPubkey type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString, base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString, base64ToBytes } from '../../../codec/converters.js';
 
 export interface ValidatorPubkey {
   readonly type: string;

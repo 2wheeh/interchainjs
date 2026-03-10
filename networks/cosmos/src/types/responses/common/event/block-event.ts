@@ -1,6 +1,6 @@
-import { createCodec } from '../../../codec';
-import { createBlock } from '../block/block';
-import { Block } from '../block/block';
+import { createCodec } from '../../../codec/index.js';
+import { createBlock } from '../block/block.js';
+import { Block } from '../block/block.js';
 
 export interface BlockEvent {
   readonly block: Block;

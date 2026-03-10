@@ -2,7 +2,7 @@
  * Request for getBlockCommitment
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface GetBlockCommitmentRequest extends BaseSolanaRequest {
   slot: number | bigint;

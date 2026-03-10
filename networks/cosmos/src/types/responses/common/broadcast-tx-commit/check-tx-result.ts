@@ -2,9 +2,9 @@
  * CheckTxResult type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, apiToBigInt, base64ToBytes, ensureString, createArrayConverter } from '../../../codec/converters';
-import { Event, createEvent } from '../tx/event';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, apiToBigInt, base64ToBytes, ensureString, createArrayConverter } from '../../../codec/converters.js';
+import { Event, createEvent } from '../tx/event.js';
 
 // Types
 export interface CheckTxResult {

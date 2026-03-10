@@ -2,7 +2,7 @@
  * Request type for getVoteAccounts RPC method
  */
 
-import { SolanaCommitment } from '../base';
+import { SolanaCommitment } from '../base.js';
 
 export interface GetVoteAccountsOptions {
   commitment?: SolanaCommitment;

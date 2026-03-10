@@ -1,8 +1,8 @@
 import { IPrivateKey, IWallet, AddrDerivation, HDPath } from '@interchainjs/types';
-import { IEthereumWalletConfig } from './types';
+import { IEthereumWalletConfig } from './types.js';
 import * as bip39 from 'bip39';
 import { BaseWallet, PrivateKey } from '@interchainjs/auth';
-import { createEthereumConfig } from '../auth/config';
+import { createEthereumConfig } from '../auth/config.js';
 import deepmerge from 'deepmerge';
 
 /**

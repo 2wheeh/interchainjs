@@ -1,3 +1,4 @@
+import { vi, type Mocked } from 'vitest';
 import { CosmosQueryClient } from '../cosmos-query-client';
 import { HttpRpcClient } from '../../../../../packages/utils/src/clients';
 import { Comet38Adapter } from '../../adapters/comet38';
@@ -6,12 +7,12 @@ import { BroadcastTxParams } from '../../types/requests/common/tx';
 
 describe('CosmosQueryClient Broadcast Methods', () => {
   let client: CosmosQueryClient;
-  let mockRpcClient: jest.Mocked<HttpRpcClient>;
+  let mockRpcClient: Mocked<HttpRpcClient>;
   let adapter: Comet38Adapter;
 
   beforeEach(() => {
     mockRpcClient = {
-      call: jest.fn(),
+      call: vi.fn(),
     } as any;
     adapter = new Comet38Adapter();
     client = new CosmosQueryClient(mockRpcClient, adapter);

@@ -1,13 +1,13 @@
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { EthereumWorkflowBuilderContext } from '../context';
-import { EthereumTransactionType, TransactionOptions } from '../../signers/types';
-import { resolveEthereumSignatureFormat } from '../../config';
-import { createEthereumSignature } from '../../crypto';
+import { EthereumWorkflowBuilderContext } from '../context.js';
+import { EthereumTransactionType, TransactionOptions } from '../../signers/types.js';
+import { resolveEthereumSignatureFormat } from '../../config/index.js';
+import { createEthereumSignature } from '../../crypto/index.js';
 import { keccak256 } from 'ethereum-cryptography/keccak';
 import * as rlp from 'rlp';
-import { TRANSACTION_BUILDING_STAGING_KEYS } from './transaction-building';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
-import { SIGNER_INFO_STAGING_KEYS } from './signer-info';
+import { TRANSACTION_BUILDING_STAGING_KEYS } from './transaction-building.js';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
+import { SIGNER_INFO_STAGING_KEYS } from './signer-info.js';
 
 /**
  * Staging keys created by SignaturePlugin

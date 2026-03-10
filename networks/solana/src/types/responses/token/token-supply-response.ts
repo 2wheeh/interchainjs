@@ -2,8 +2,8 @@
  * Token supply response types and codec
  */
 
-import { createCodec, ensureNumber, apiToBigInt } from '../../codec';
-import { TokenAmount, TokenAmountCodec } from './token-account-balance-response';
+import { createCodec, ensureNumber, apiToBigInt } from '../../codec/index.js';
+import { TokenAmount, TokenAmountCodec } from './token-account-balance-response.js';
 
 export interface TokenSupplyResponse {
   readonly context: {

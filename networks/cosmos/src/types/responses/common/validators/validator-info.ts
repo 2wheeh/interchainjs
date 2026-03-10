@@ -2,9 +2,9 @@
  * ValidatorInfo type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBytes, ensureBigInt } from '../../../codec/converters';
-import { ValidatorPubkey } from '../status/validator-pubkey';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBytes, ensureBigInt } from '../../../codec/converters.js';
+import { ValidatorPubkey } from '../status/validator-pubkey.js';
 
 // Types
 export interface ValidatorInfo {

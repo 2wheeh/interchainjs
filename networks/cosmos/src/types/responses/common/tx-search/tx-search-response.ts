@@ -2,9 +2,9 @@
  * TxSearchResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, createArrayConverter } from '../../../codec/converters';
-import { TxResponse, TxResponseCodec } from '../tx/tx-response';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, createArrayConverter } from '../../../codec/converters.js';
+import { TxResponse, TxResponseCodec } from '../tx/tx-response.js';
 
 // Types
 export interface TxSearchResponse {

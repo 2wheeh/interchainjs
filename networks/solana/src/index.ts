@@ -2,17 +2,17 @@
  * Main exports for @interchainjs/solana
  */
 
-export * from './types/index';
-export * from './query/index';
-export * from './adapters/index';
-export * from './client-factory';
-export * from './signers';
-export * from './workflows';
-export * from './keypair';
-export * from './transaction';
-export * from './utils';
-export * from './helpers';
-export * from './events';
+export * from './types/index.js';
+export * from './query/index.js';
+export * from './adapters/index.js';
+export * from './client-factory.js';
+export * from './signers/index.js';
+export * from './workflows/index.js';
+export * from './keypair.js';
+export * from './transaction.js';
+export * from './utils/index.js';
+export * from './helpers/index.js';
+export * from './events/index.js';
 
 // Re-export shared RPC clients for convenience
 export { HttpRpcClient, HttpEndpoint } from '@interchainjs/utils';
@@ -26,4 +26,4 @@ export {
   createSolanaClients,
   createSolanaUnifiedClient,
   type SolanaWebSocketClientOptions
-} from './client-factory';
+} from './client-factory.js';

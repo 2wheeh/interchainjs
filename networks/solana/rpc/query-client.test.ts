@@ -1,3 +1,4 @@
+import { vi } from 'vitest';
 /**
  * Comprehensive RPC Integration Tests for Solana Query Methods
  *
@@ -27,7 +28,7 @@ process.env.WATCHMAN_DISABLE = '1';
 process.env.JEST_HASTE_MAP_FORCE_NODE_FS = 'true';
 
 // Set global timeout for all tests
-jest.setTimeout(60000); // 60 seconds
+vi.setConfig({ testTimeout: 60000 }); // 60 seconds
 
 // Use Solana's official public RPC endpoints for testing
 const DEVNET_RPC_ENDPOINT = 'https://api.devnet.solana.com';

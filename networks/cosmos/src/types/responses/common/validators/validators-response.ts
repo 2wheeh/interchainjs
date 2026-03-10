@@ -2,11 +2,11 @@
  * ValidatorsResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBytes, ensureBigInt } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBytes, ensureBigInt } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { ValidatorInfo, ValidatorInfoCodec } from './validator-info';
+import { ValidatorInfo, ValidatorInfoCodec } from './validator-info.js';
 
 export interface ValidatorsResponse {
   readonly blockHeight: number;

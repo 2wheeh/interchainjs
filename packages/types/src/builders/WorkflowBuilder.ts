@@ -1,6 +1,6 @@
-import { IWorkflowBuilder } from "./IWorkflowBuilder";
-import { IWorkflowBuilderPlugin } from "./IWorkflowBuilderPlugin";
-import { WorkflowBuilderContext, DEFAULT_RESULT_STAGING_KEY } from "./WorkflowBuilderContext";
+import { IWorkflowBuilder } from "./IWorkflowBuilder.js";
+import { IWorkflowBuilderPlugin } from "./IWorkflowBuilderPlugin.js";
+import { WorkflowBuilderContext, DEFAULT_RESULT_STAGING_KEY } from "./WorkflowBuilderContext.js";
 
 /**
  * Options for workflow builder

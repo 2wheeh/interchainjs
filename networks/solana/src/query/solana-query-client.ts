@@ -3,9 +3,9 @@
  */
 
 import { IRpcClient } from '@interchainjs/types';
-import { ISolanaQueryClient } from '../types/solana-client-interfaces';
-import { SolanaRpcMethod, SolanaProtocolInfo } from '../types/protocol';
-import { ISolanaProtocolAdapter } from '../adapters/base';
+import { ISolanaQueryClient } from '../types/solana-client-interfaces.js';
+import { SolanaRpcMethod, SolanaProtocolInfo } from '../types/protocol.js';
+import { ISolanaProtocolAdapter } from '../adapters/base.js';
 import {
   GetHealthRequest,
   GetVersionRequest,
@@ -59,7 +59,7 @@ import {
   GetBlocksWithLimitRequest,
   IsBlockhashValidRequest,
   GetRecentPrioritizationFeesRequest
-} from '../types/requests';
+} from '../types/requests/index.js';
 import {
   VersionResponse,
   SupplyResponse,
@@ -104,7 +104,7 @@ import {
   BlockCommitmentResponse,
   BlockProductionResponse,
   RecentPrioritizationFeesResponse
-} from '../types/responses';
+} from '../types/responses/index.js';
 
 export class SolanaQueryClient implements ISolanaQueryClient {
   constructor(

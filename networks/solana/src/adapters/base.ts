@@ -8,7 +8,7 @@ import {
   SolanaProtocolVersion,
   SolanaProtocolInfo,
   SolanaProtocolCapabilities
-} from '../types/protocol';
+} from '../types/protocol.js';
 import {
   GetHealthRequest,
   GetVersionRequest,
@@ -81,7 +81,7 @@ import {
   encodeGetTokenSupplyRequest,
   encodeGetTokenLargestAccountsRequest,
   encodeGetProgramAccountsRequest
-} from '../types/requests';
+} from '../types/requests/index.js';
 import {
   GetBlockRequest,
   GetBlocksRequest,
@@ -108,7 +108,7 @@ import {
   encodeGetBlockCommitmentRequest,
   encodeGetBlockProductionRequest,
   encodeGetBlocksWithLimitRequest
-} from '../types/requests/block';
+} from '../types/requests/block/index.js';
 
 // Batch 5 transaction requests
 import {
@@ -118,7 +118,7 @@ import {
   GetRecentPrioritizationFeesRequest,
   EncodedGetRecentPrioritizationFeesRequest,
   encodeGetRecentPrioritizationFeesRequest
-} from '../types/requests/transaction';
+} from '../types/requests/transaction/index.js';
 
 import {
   GetInflationGovernorRequest,
@@ -136,7 +136,7 @@ import {
   encodeGetInflationRewardRequest,
   encodeGetRecentPerformanceSamplesRequest,
   encodeGetStakeMinimumDelegationRequest
-} from '../types/requests';
+} from '../types/requests/index.js';
 
 // Batch 4/5 network/system requests
 import {
@@ -167,7 +167,7 @@ import {
   MinimumLedgerSlotRequest,
   EncodedMinimumLedgerSlotRequest,
   encodeMinimumLedgerSlotRequest
-} from '../types/requests';
+} from '../types/requests/index.js';
 
 import {
   VersionResponse,
@@ -241,7 +241,7 @@ import {
   createRecentPerformanceSamplesResponse,
   StakeMinimumDelegationResponse,
   createStakeMinimumDelegationResponse
-} from '../types/responses';
+} from '../types/responses/index.js';
 
 // Batch 4/5 responses
 import {
@@ -251,7 +251,7 @@ import {
   createLeaderScheduleResponse,
   HighestSnapshotSlotResponse,
   createHighestSnapshotSlotResponse,
-} from '../types/responses';
+} from '../types/responses/index.js';
 import {
   BlockCommitmentResponse,
   createBlockCommitmentResponse,
@@ -259,9 +259,9 @@ import {
   createBlockProductionResponse,
   RecentPrioritizationFeesResponse,
   createRecentPrioritizationFeesResponse,
-} from '../types/responses';
+} from '../types/responses/index.js';
 
-import { apiToBigInt } from '../types/codec';
+import { apiToBigInt } from '../types/codec/index.js';
 
 // Encoded request types (what gets sent to RPC)
 export type EncodedGetHealthRequest = [];

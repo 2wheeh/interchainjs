@@ -2,7 +2,7 @@
  * Request type for getEpochInfo RPC method
  */
 
-import { SolanaCommitment } from '../base';
+import { SolanaCommitment } from '../base.js';
 
 export interface GetEpochInfoOptions {
   commitment?: SolanaCommitment;

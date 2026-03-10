@@ -1,5 +1,5 @@
 import { WorkflowBuilderContext, IWorkflowBuilderContext } from '@interchainjs/types';
-import { IEthereumSigner } from '../signers/types';
+import { IEthereumSigner } from '../signers/types.js';
 
 /**
  * Workflow builder context interface for Ethereum

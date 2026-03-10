@@ -8,13 +8,13 @@ import {
   Log,
   FeeHistory,
   SyncStatus
-} from './responses';
+} from './responses/index.js';
 import {
   TransactionParams,
   LogFilter
-} from './requests';
-import { BlockTag } from './protocol';
-import { ProtocolInfo } from './protocol';
+} from './requests/index.js';
+import { BlockTag } from './protocol.js';
+import { ProtocolInfo } from './protocol.js';
 
 /**
  * Ethereum Query Client Interface

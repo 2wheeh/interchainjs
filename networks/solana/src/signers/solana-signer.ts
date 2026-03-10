@@ -1,12 +1,12 @@
 import { IWallet } from '@interchainjs/types';
-import { Keypair } from '../keypair';
-import { BaseSolanaSigner } from './base-signer';
-import { SolanaStdWorkflow } from '../workflows/solana-std-workflow';
+import { Keypair } from '../keypair.js';
+import { BaseSolanaSigner } from './base-signer.js';
+import { SolanaStdWorkflow } from '../workflows/solana-std-workflow.js';
 import {
   SolanaSignArgs,
   SolanaSignedTransaction,
   SolanaSignerConfig
-} from './types';
+} from './types.js';
 
 /**
  * Primary Solana signer implementing IUniSigner via workflow builder.

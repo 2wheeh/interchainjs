@@ -2,8 +2,8 @@
  * PeerConnectionStatus type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBoolean, ensureDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBoolean, ensureDate } from '../../../codec/converters.js';
 
 // Response types
 export interface PeerConnectionStatus {

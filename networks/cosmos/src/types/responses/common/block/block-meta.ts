@@ -2,10 +2,10 @@
  * BlockMeta type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber } from '../../../codec/converters';
-import { BlockId, BlockIdCodec } from '../header/block-id';
-import { BlockHeader, BlockHeaderCodec } from '../header/block-header';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber } from '../../../codec/converters.js';
+import { BlockId, BlockIdCodec } from '../header/block-id.js';
+import { BlockHeader, BlockHeaderCodec } from '../header/block-header.js';
 
 export interface BlockMeta {
   readonly blockId: BlockId;

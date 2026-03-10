@@ -2,7 +2,7 @@
  * Balance response types and codec
  */
 
-import { createCodec, ensureNumber, apiToBigInt } from '../../codec';
+import { createCodec, ensureNumber, apiToBigInt } from '../../codec/index.js';
 
 export interface BalanceResponse {
   readonly value: bigint;

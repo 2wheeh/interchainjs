@@ -1,4 +1,4 @@
-import { PublicKey } from '../../types';
+import { PublicKey } from '../../types/index.js';
 
 /**
  * Canonical program identifiers used across helper modules.

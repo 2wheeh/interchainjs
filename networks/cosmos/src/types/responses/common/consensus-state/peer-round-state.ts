@@ -2,8 +2,8 @@
  * PeerRoundState type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString, ensureBoolean } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString, ensureBoolean } from '../../../codec/converters.js';
 
 export interface PeerRoundState {
   readonly height: number;

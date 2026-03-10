@@ -3,8 +3,8 @@ import { Uint32, Uint53 } from "@interchainjs/math";
 import BN from "bn.js";
 import elliptic from "elliptic";
 
-import { Hmac } from "./hmac";
-import { Sha512 } from "./sha";
+import { Hmac } from "./hmac.js";
+import { Sha512 } from "./sha.js";
 
 export interface Slip10Result {
   readonly chainCode: Uint8Array;

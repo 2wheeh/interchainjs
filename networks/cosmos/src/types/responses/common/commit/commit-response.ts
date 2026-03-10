@@ -2,13 +2,13 @@
  * CommitResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureDate } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { Commit, CommitCodec } from '../commit/commit';
-import { BlockHeader } from '../header/block-header';
-import { BlockHeaderCodec } from '../header/block-header';
+import { Commit, CommitCodec } from '../commit/commit.js';
+import { BlockHeader } from '../header/block-header.js';
+import { BlockHeaderCodec } from '../header/block-header.js';
 
 export interface CommitResponse {
   readonly signedHeader: {

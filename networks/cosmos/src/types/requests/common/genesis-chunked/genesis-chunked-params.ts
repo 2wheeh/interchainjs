@@ -4,7 +4,7 @@
 
 
 // Request types
-import { EncodedGenesisChunkedParams } from './encoded-genesis-chunked-params';
+import { EncodedGenesisChunkedParams } from './encoded-genesis-chunked-params.js';
 
 export interface GenesisChunkedParams {
   chunk: number;

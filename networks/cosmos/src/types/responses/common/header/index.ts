@@ -2,7 +2,7 @@
  * Export all types from header
  */
 
-export * from './block-version';
-export * from './block-id';
-export * from './block-header';
-export * from './header-response';
+export * from './block-version.js';
+export * from './block-id.js';
+export * from './block-header.js';
+export * from './header-response.js';

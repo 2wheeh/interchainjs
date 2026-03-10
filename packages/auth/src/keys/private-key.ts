@@ -9,8 +9,8 @@ import {
 } from '@interchainjs/types';
 import { BaseCryptoBytes } from '@interchainjs/utils';
 import { Bip39, EnglishMnemonic, Slip10, Slip10RawIndex, Slip10Curve } from '@interchainjs/crypto';
-import { resolveAlgo } from '../config/algorithms';
-import { PublicKey } from './public-key';
+import { resolveAlgo } from '../config/algorithms.js';
+import { PublicKey } from './public-key.js';
 
 // Helper function to convert HD path to Slip10 format
 function hdPathToSlip10(hdPath: string): Slip10RawIndex[] {

@@ -2,4 +2,4 @@
  * Query exports
  */
 
-export * from './solana-query-client';
+export * from './solana-query-client.js';

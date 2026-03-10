@@ -1,5 +1,5 @@
-import { BaseAdapter } from './base';
-import { ProtocolVersion } from '../types/protocol';
+import { BaseAdapter } from './base.js';
+import { ProtocolVersion } from '../types/protocol.js';
 
 export class Comet38Adapter extends BaseAdapter {
   constructor() {

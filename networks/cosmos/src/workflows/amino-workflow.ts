@@ -1,7 +1,7 @@
 import { SignMode } from '@interchainjs/cosmos-types';
-import { CosmosWorkflowBuilder, CosmosWorkflowBuilderOptions } from './cosmos-workflow-builder';
-import { ICosmosSigner, CosmosSignArgs } from '../signers/types';
-import { CosmosTx } from '../signers/types';
+import { CosmosWorkflowBuilder, CosmosWorkflowBuilderOptions } from './cosmos-workflow-builder.js';
+import { ICosmosSigner, CosmosSignArgs } from '../signers/types.js';
+import { CosmosTx } from '../signers/types.js';
 
 /**
  * Amino (JSON) workflow for Cosmos transactions

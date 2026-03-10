@@ -2,8 +2,8 @@
  * TxProof type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBytes, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBytes, ensureString } from '../../../codec/converters.js';
 
 export interface TxProof {
   readonly rootHash: Uint8Array;

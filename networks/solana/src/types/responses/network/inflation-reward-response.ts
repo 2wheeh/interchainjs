@@ -2,7 +2,7 @@
  * Response type for getInflationReward RPC method
  */
 
-import { createCodec, ensureNumber, apiToBigInt } from '../../codec';
+import { createCodec, ensureNumber, apiToBigInt } from '../../codec/index.js';
 
 export interface InflationRewardItem {
   epoch: number;

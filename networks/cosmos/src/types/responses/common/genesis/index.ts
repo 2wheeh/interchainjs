@@ -2,4 +2,4 @@
  * Export all types from genesis
  */
 
-export * from './genesis-response';
+export * from './genesis-response.js';

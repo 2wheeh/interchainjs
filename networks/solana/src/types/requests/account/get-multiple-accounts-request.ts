@@ -1,4 +1,4 @@
-import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions, SolanaDataSliceOptions } from '../base';
+import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions, SolanaDataSliceOptions } from '../base.js';
 
 /**
  * Request parameters for getMultipleAccounts RPC method

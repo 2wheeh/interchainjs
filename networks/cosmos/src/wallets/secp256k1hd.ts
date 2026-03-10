@@ -1,10 +1,10 @@
-import { AccountData, DirectSignResponse, AminoSignResponse, OfflineDirectSigner, OfflineAminoSigner } from '../signers/types';
+import { AccountData, DirectSignResponse, AminoSignResponse, OfflineDirectSigner, OfflineAminoSigner } from '../signers/types.js';
 import { SignDoc } from '@interchainjs/cosmos-types';
 import { StdSignDoc, IPrivateKey, IWallet, IAccount, AddrDerivation, HDPath } from '@interchainjs/types';
-import { ICosmosWalletConfig } from './types';
+import { ICosmosWalletConfig } from './types.js';
 import * as bip39 from 'bip39';
 import { BaseWallet, PrivateKey, resolveHashFunction, resolveSignatureFormat } from '@interchainjs/auth';
-import { createCosmosConfig } from '../auth/config';
+import { createCosmosConfig } from '../auth/config.js';
 import { encodeSecp256k1Signature } from '@interchainjs/amino';
 import deepmerge from 'deepmerge';
 

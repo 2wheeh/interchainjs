@@ -1,5 +1,5 @@
 import { AddrDerivation, HDPath } from '@interchainjs/types';
-import { ICosmosWalletConfig } from '../wallets/types';
+import { ICosmosWalletConfig } from '../wallets/types.js';
 
 /**
  * Creates a wallet configuration for Cosmos chains

@@ -2,8 +2,8 @@
  * Export all request types
  */
 
-export * from './abci';
-export * from './commit';
-export * from './genesis-chunked';
-export * from './block';
-export * from './tx';
+export * from './abci/index.js';
+export * from './commit/index.js';
+export * from './genesis-chunked/index.js';
+export * from './block/index.js';
+export * from './tx/index.js';

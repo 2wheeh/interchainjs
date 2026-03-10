@@ -2,13 +2,13 @@
  * BlockResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureBytes, ensureNumber, createArrayConverter } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureBytes, ensureNumber, createArrayConverter } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { Block, BlockCodec } from './block';
-import { BlockId } from '../header/block-id';
-import { BlockIdCodec } from '../header/block-id';
+import { Block, BlockCodec } from './block.js';
+import { BlockId } from '../header/block-id.js';
+import { BlockIdCodec } from '../header/block-id.js';
 
 export interface BlockResponse {
   readonly blockId: BlockId;

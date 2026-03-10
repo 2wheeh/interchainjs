@@ -6,17 +6,17 @@
  * Common ABCI response types using codec pattern
  */
 
-import { createCodec } from '../../../codec';
+import { createCodec } from '../../../codec/index.js';
 import { 
   apiToNumber, 
   maybeBase64ToBytes, 
   base64ToBytes,
   ensureString,
   createArrayConverter
-} from '../../../codec/converters';
+} from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { ProofOp, ProofOpCodec } from './proof-op';
+import { ProofOp, ProofOpCodec } from './proof-op.js';
 
 export interface QueryProof {
   readonly ops: readonly ProofOp[];

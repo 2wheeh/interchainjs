@@ -1,10 +1,10 @@
 import { TxRaw } from '@interchainjs/cosmos-types';
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { CosmosTx } from '../../signers/types';
-import { CosmosWorkflowBuilderContext } from '../context';
-import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding';
-import { AUTH_INFO_STAGING_KEYS } from './auth-info';
-import { DIRECT_SIGNATURE_STAGING_KEYS } from './direct-signature';
+import { CosmosTx } from '../../signers/types.js';
+import { CosmosWorkflowBuilderContext } from '../context.js';
+import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding.js';
+import { AUTH_INFO_STAGING_KEYS } from './auth-info.js';
+import { DIRECT_SIGNATURE_STAGING_KEYS } from './direct-signature.js';
 
 /**
  * Input parameters for TxRawAssemblyDirectPlugin

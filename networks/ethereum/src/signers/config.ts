@@ -1,4 +1,4 @@
-import { TransactionOptions, EthereumSignerConfig, EndpointOptions } from './types';
+import { TransactionOptions, EthereumSignerConfig, EndpointOptions } from './types.js';
 import deepmerge from 'deepmerge';
 
 /**

@@ -1,4 +1,4 @@
-import { HashFunction } from "./hash";
+import { HashFunction } from "./hash.js";
 
 export class Hmac<H extends HashFunction> implements HashFunction {
   public readonly blockSize: number;

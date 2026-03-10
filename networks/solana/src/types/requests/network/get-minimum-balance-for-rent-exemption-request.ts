@@ -2,7 +2,7 @@
  * Request type for getMinimumBalanceForRentExemption RPC method
  */
 
-import { SolanaCommitment } from '../base';
+import { SolanaCommitment } from '../base.js';
 
 export interface GetMinimumBalanceForRentExemptionOptions {
   commitment?: SolanaCommitment;

@@ -2,13 +2,13 @@
  * Commit type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureDate } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { CommitSignature, CommitSignatureCodec } from './commit-signature';
-import { BlockId } from '../header/block-id';
-import { BlockIdCodec } from '../header/block-id';
+import { CommitSignature, CommitSignatureCodec } from './commit-signature.js';
+import { BlockId } from '../header/block-id.js';
+import { BlockIdCodec } from '../header/block-id.js';
 
 export interface Commit {
   readonly height: number;

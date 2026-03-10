@@ -8,8 +8,8 @@ import {
   IAlgo,
 } from '@interchainjs/types';
 import { BaseCryptoBytes } from '@interchainjs/utils';
-import { resolveAlgo } from '../config/algorithms';
-import { Address } from './address';
+import { resolveAlgo } from '../config/algorithms.js';
+import { Address } from './address.js';
 
 export class PublicKey implements IPublicKey {
   private _algo: IAlgo;

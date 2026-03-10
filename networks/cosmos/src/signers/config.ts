@@ -1,4 +1,4 @@
-import { DocOptions, CosmosSignerConfig, EndpointOptions } from './types';
+import { DocOptions, CosmosSignerConfig, EndpointOptions } from './types.js';
 import deepmerge from 'deepmerge';
 
 /**

@@ -1,1 +1,1 @@
-export { createInjectiveEthConfig } from './config';
+export { createInjectiveEthConfig } from './config.js';

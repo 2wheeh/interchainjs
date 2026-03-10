@@ -2,7 +2,7 @@
  * Request for getEpochSchedule (no parameters)
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface GetEpochScheduleRequest extends BaseSolanaRequest {}
 export type EncodedGetEpochScheduleRequest = [];

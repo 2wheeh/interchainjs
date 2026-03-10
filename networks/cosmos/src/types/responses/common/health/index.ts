@@ -2,4 +2,4 @@
  * Export all types from health
  */
 
-export * from './health-response';
+export * from './health-response.js';

@@ -2,11 +2,11 @@
  * ValidatorUpdate type and creator for BlockResults
  */
 
-import { createCodec } from '../../../codec';
-import { apiToBigInt, ensureString, base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { apiToBigInt, ensureString, base64ToBytes } from '../../../codec/converters.js';
 
 // Import ValidatorPubkey from status module to avoid duplication
-import { ValidatorPubkey, createValidatorPubkey } from '../status/validator-pubkey';
+import { ValidatorPubkey, createValidatorPubkey } from '../status/validator-pubkey.js';
 
 export interface ValidatorUpdate {
   readonly pubKey: ValidatorPubkey;

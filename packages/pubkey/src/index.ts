@@ -1,1 +1,1 @@
-export * from "./pubkey";
+export * from "./pubkey.js";

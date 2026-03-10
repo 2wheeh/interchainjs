@@ -1,3 +1,4 @@
+import { vi } from 'vitest';
 /**
  * Tests for Solana query client
  */
@@ -10,10 +11,10 @@ import { GetHealthRequest, GetVersionRequest } from '../../types/requests';
 // Mock IRpcClient
 const mockRpcClient = {
   endpoint: 'https://api.mainnet-beta.solana.com',
-  connect: jest.fn(),
-  disconnect: jest.fn(),
-  isConnected: jest.fn().mockReturnValue(true),
-  call: jest.fn()
+  connect: vi.fn(),
+  disconnect: vi.fn(),
+  isConnected: vi.fn().mockReturnValue(true),
+  call: vi.fn()
 };
 
 describe('SolanaQueryClient', () => {
@@ -23,7 +24,7 @@ describe('SolanaQueryClient', () => {
   beforeEach(() => {
     adapter = new Solana118Adapter();
     client = new SolanaQueryClient(mockRpcClient as any, adapter);
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   describe('basic properties', () => {

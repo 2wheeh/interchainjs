@@ -2,11 +2,11 @@
  * BlockSearchResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
 
 // Import dependencies from block module
-import { BlockMeta, BlockMetaCodec } from '../block/block-meta';
+import { BlockMeta, BlockMetaCodec } from '../block/block-meta.js';
 
 /**
  * Response from block search RPC method

@@ -2,13 +2,13 @@
  * GenesisResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString, ensureNumber, base64ToBytes, ensureDate, createArrayConverter } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString, ensureNumber, base64ToBytes, ensureDate, createArrayConverter } from '../../../codec/converters.js';
 
 // Import dependencies
-import { ConsensusParams, createConsensusParams } from '../consensus-params/consensus-params';
-import { Validator } from '../status/validator';
-import { createValidator } from '../status/validator';
+import { ConsensusParams, createConsensusParams } from '../consensus-params/consensus-params.js';
+import { Validator } from '../status/validator.js';
+import { createValidator } from '../status/validator.js';
 
 export interface GenesisResponse {
   readonly genesis: Genesis;

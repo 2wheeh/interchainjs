@@ -2,8 +2,8 @@
  * CommitSignature type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureDate } from '../../../codec/converters.js';
 import { fromHex } from '@interchainjs/encoding';
 import { fromBase64 } from '@interchainjs/encoding';
 

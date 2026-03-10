@@ -2,12 +2,12 @@
  * Adapter exports and factory
  */
 
-export * from './base';
-export * from './solana-1_18';
+export * from './base.js';
+export * from './solana-1_18.js';
 
-import { Solana118Adapter } from './solana-1_18';
-import { ISolanaProtocolAdapter } from './base';
-import { SolanaProtocolVersion } from '../types/protocol';
+import { Solana118Adapter } from './solana-1_18.js';
+import { ISolanaProtocolAdapter } from './base.js';
+import { SolanaProtocolVersion } from '../types/protocol.js';
 
 export function createSolanaAdapter(version: SolanaProtocolVersion = SolanaProtocolVersion.SOLANA_1_18): ISolanaProtocolAdapter {
   switch (version) {

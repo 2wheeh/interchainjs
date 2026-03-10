@@ -2,8 +2,8 @@
  * Event type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBytes, ensureString, ensureBoolean, createArrayConverter } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBytes, ensureString, ensureBoolean, createArrayConverter } from '../../../codec/converters.js';
 
 // Type definitions for Event
 export interface EventAttribute {

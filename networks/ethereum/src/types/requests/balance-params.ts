@@ -1,6 +1,6 @@
 // networks/ethereum/src/types/requests/balance-params.ts
 
-import { BlockTag } from '../protocol';
+import { BlockTag } from '../protocol.js';
 
 /**
  * Parameters for getting account balance

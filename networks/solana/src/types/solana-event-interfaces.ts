@@ -9,7 +9,7 @@ import {
   SlotNotification,
   SlotsUpdatesNotification,
   VoteNotification
-} from './responses/events';
+} from './responses/events/index.js';
 
 export type CommitmentLevel = 'processed' | 'confirmed' | 'finalized';
 

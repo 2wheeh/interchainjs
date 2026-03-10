@@ -2,6 +2,6 @@
  * Export all types from net-info
  */
 
-export * from './peer-connection-status';
-export * from './peer';
-export * from './net-info-response';
+export * from './peer-connection-status.js';
+export * from './peer.js';
+export * from './net-info-response.js';

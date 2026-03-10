@@ -1,5 +1,5 @@
-import { fromAscii } from "./ascii";
-import { fromBech32 } from "./bech32";
+import { fromAscii } from "./ascii.js";
+import { fromBech32 } from "./bech32.js";
 import { Decimal, Uint64 } from "@interchainjs/math";
 
 /**

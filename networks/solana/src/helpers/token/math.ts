@@ -1,5 +1,5 @@
 import { TokenMath as BaseTokenMath } from '@interchainjs/math';
-import { MAX_DECIMALS, MAX_LAMPORTS } from './constants';
+import { MAX_DECIMALS, MAX_LAMPORTS } from './constants.js';
 
 /**
  * Solana-specific token math helpers extending the shared math package.

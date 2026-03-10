@@ -18,7 +18,7 @@ import {
   createSlotNotification,
   createSlotsUpdatesNotification,
   createVoteNotification
-} from '../types/responses/events';
+} from '../types/responses/events/index.js';
 import {
   AccountSubscribeOptions,
   BlockSubscribeFilter,
@@ -29,7 +29,7 @@ import {
   ProgramSubscribeOptions,
   SignatureSubscribeOptions,
   SolanaSubscription
-} from '../types/solana-event-interfaces';
+} from '../types/solana-event-interfaces.js';
 
 interface ActiveSubscriptionRecord {
   readonly id: string;

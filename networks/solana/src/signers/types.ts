@@ -1,6 +1,6 @@
 import { IUniSigner, IAccount, IBroadcastResult, ICryptoBytes, ISigned } from '@interchainjs/types';
-import { PublicKey } from '../types';
-import { ISolanaQueryClient } from '../types/solana-client-interfaces';
+import { PublicKey } from '../types/index.js';
+import { ISolanaQueryClient } from '../types/solana-client-interfaces.js';
 
 /**
  * Solana account data structure

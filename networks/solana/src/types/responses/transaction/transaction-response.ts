@@ -2,7 +2,7 @@
  * Transaction response types and codec
  */
 
-import { createCodec, ensureNumber, ensureString, apiToBigInt } from '../../codec';
+import { createCodec, ensureNumber, ensureString, apiToBigInt } from '../../codec/index.js';
 
 export interface TransactionResponse {
   readonly blockTime: number | null;

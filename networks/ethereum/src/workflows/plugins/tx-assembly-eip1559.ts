@@ -1,12 +1,12 @@
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { EthereumWorkflowBuilderContext } from '../context';
-import { EthereumSignedTransaction } from '../../signers/types';
-import { EthereumSecp256k1Signature } from '../../crypto';
+import { EthereumWorkflowBuilderContext } from '../context.js';
+import { EthereumSignedTransaction } from '../../signers/types.js';
+import { EthereumSecp256k1Signature } from '../../crypto/index.js';
 import { keccak256 } from 'ethereum-cryptography/keccak';
 import { bytesToHex } from 'ethereum-cryptography/utils';
 import * as rlp from 'rlp';
-import { TRANSACTION_BUILDING_STAGING_KEYS } from './transaction-building';
-import { SIGNATURE_STAGING_KEYS } from './signature';
+import { TRANSACTION_BUILDING_STAGING_KEYS } from './transaction-building.js';
+import { SIGNATURE_STAGING_KEYS } from './signature.js';
 
 export interface Eip1559TxAssemblyParams {
   unsignedTxArray: any[];

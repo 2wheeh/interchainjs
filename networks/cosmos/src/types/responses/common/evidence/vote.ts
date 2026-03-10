@@ -2,11 +2,11 @@
  * Vote type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, ensureString, timestampToDate, base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, ensureString, timestampToDate, base64ToBytes } from '../../../codec/converters.js';
 
 // Import nested types
-import { BlockId, BlockIdCodec } from '../header/block-id';
+import { BlockId, BlockIdCodec } from '../header/block-id.js';
 
 export interface Vote {
   readonly type: number;

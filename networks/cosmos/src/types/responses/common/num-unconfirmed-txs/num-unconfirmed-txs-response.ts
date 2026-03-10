@@ -2,8 +2,8 @@
  * NumUnconfirmedTxsResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
 
 // Response types
 export interface NumUnconfirmedTxsResponse {

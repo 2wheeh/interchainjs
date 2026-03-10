@@ -2,9 +2,9 @@
  * BlockResultsParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
-import { EncodedBlockResultsParams } from './encoded-block-results-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
+import { EncodedBlockResultsParams } from './encoded-block-results-params.js';
 
 export interface BlockResultsParams {
   readonly height?: number;

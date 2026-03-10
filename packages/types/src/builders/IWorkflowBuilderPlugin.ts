@@ -1,4 +1,4 @@
-import { IWorkflowBuilderContext } from "./IWorkflowBuilderContext";
+import { IWorkflowBuilderContext } from "./IWorkflowBuilderContext.js";
 
 /**
  * The contract for all plugins

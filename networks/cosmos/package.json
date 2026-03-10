@@ -30,7 +30,7 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "makage build",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "lint": "eslint . --fix",
     "starship": "starship --config ./starship/configs/config.yaml",
@@ -44,7 +44,7 @@
     "test:rpc": "jest --config ./jest.rpc.config.js --verbose",
     "test:rpc:watch": "jest --config ./jest.rpc.config.js --watch",
     "test:rpc:v2": "jest --config ./jest.rpc.config.js --testPathPattern=query-client-v2.test.ts --verbose",
-    "prepack": "makage build"
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "dependencies": {
     "@interchainjs/amino": "workspace:*",
@@ -76,5 +76,6 @@
     "cosmos",
     "blockchain",
     "transaction"
-  ]
+  ],
+  "type": "module"
 }

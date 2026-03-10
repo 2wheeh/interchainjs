@@ -1,10 +1,10 @@
-import { PublicKey, TransactionInstruction } from '../../types';
+import { PublicKey, TransactionInstruction } from '../../types/index.js';
 import {
   TOKEN_PROGRAM_ID,
   ASSOCIATED_TOKEN_PROGRAM_ID,
   SYSTEM_PROGRAM_ID,
   SYSVAR_RENT
-} from './constants';
+} from './constants.js';
 
 /**
  * Pure helper utilities for deriving and constructing associated token accounts.

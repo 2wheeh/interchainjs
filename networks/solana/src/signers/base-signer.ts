@@ -1,11 +1,11 @@
 import { ICryptoBytes, IWallet, isIWallet } from '@interchainjs/types';
 import { BaseCryptoBytes } from '@interchainjs/utils';
-import { PublicKey } from '../types';
-import { Keypair } from '../keypair';
-import { ISolanaQueryClient } from '../types/solana-client-interfaces';
-import { GetLatestBlockhashRequest } from '../types/requests/block';
-import { GetSignatureStatusesRequest } from '../types/requests/transaction';
-import { SolanaCommitment } from '../types/requests/base';
+import { PublicKey } from '../types/index.js';
+import { Keypair } from '../keypair.js';
+import { ISolanaQueryClient } from '../types/solana-client-interfaces.js';
+import { GetLatestBlockhashRequest } from '../types/requests/block/index.js';
+import { GetSignatureStatusesRequest } from '../types/requests/transaction/index.js';
+import { SolanaCommitment } from '../types/requests/base.js';
 import {
   ISolanaSigner,
   SolanaAccount,
@@ -15,7 +15,7 @@ import {
   SolanaSignedTransaction,
   SolanaSignerConfig,
   SolanaTransactionResponse
-} from './types';
+} from './types.js';
 
 
 

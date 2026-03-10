@@ -1,6 +1,6 @@
 import { BaseWorkflowBuilderPlugin, StdFee } from '@interchainjs/types';
-import { CosmosSignArgs, CosmosMessage, DocOptions } from '../../signers/types';
-import { CosmosWorkflowBuilderContext } from '../context';
+import { CosmosSignArgs, CosmosMessage, DocOptions } from '../../signers/types.js';
+import { CosmosWorkflowBuilderContext } from '../context.js';
 
 /**
  * Staging keys created by InputValidationPlugin

@@ -2,10 +2,10 @@
  * RoundState type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString, createArrayConverter } from '../../../codec/converters';
-import { Proposer, createProposer } from './proposer';
-import { HeightVoteSet, createHeightVoteSet } from './height-vote-set';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString, createArrayConverter } from '../../../codec/converters.js';
+import { Proposer, createProposer } from './proposer.js';
+import { HeightVoteSet, createHeightVoteSet } from './height-vote-set.js';
 
 export interface RoundState {
   readonly height: number;

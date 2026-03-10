@@ -2,7 +2,7 @@
  * Program accounts response types and codec
  */
 
-import { createCodec, ensureString, ensureBoolean, ensureNumber, apiToBigInt, normalizePubkey, decodeAccountData } from '../../codec';
+import { createCodec, ensureString, ensureBoolean, ensureNumber, apiToBigInt, normalizePubkey, decodeAccountData } from '../../codec/index.js';
 
 // Extended account info that includes space field (used by getProgramAccounts)
 export interface ProgramAccountInfo {

@@ -2,7 +2,7 @@
  * LatestBlockhash response types and codec
  */
 
-import { createCodec, ensureString, apiToBigInt, ensureNumber } from '../../codec';
+import { createCodec, ensureString, apiToBigInt, ensureNumber } from '../../codec/index.js';
 
 export interface LatestBlockhashResponse {
   readonly blockhash: string;

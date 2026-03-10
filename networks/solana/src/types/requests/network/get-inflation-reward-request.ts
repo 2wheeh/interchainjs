@@ -2,7 +2,7 @@
  * Request type for getInflationReward RPC method
  */
 
-import { SolanaCommitment } from '../base';
+import { SolanaCommitment } from '../base.js';
 
 export interface GetInflationRewardOptions {
   epoch?: number;

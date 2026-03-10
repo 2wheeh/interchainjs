@@ -2,7 +2,7 @@ import { fromHex, toHex } from "@interchainjs/encoding";
 import BN from "bn.js";
 import elliptic from "elliptic";
 
-import { ExtendedSecp256k1Signature, Secp256k1Signature } from "./secp256k1signature";
+import { ExtendedSecp256k1Signature, Secp256k1Signature } from "./secp256k1signature.js";
 
 const secp256k1 = new elliptic.ec("secp256k1");
 const secp256k1N = new BN("FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141", "hex");

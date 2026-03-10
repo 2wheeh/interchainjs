@@ -2,7 +2,7 @@
  * Request type for getBlockHeight RPC method
  */
 
-import { SolanaCommitment } from '../base';
+import { SolanaCommitment } from '../base.js';
 
 export interface GetBlockHeightOptions {
   commitment?: SolanaCommitment;

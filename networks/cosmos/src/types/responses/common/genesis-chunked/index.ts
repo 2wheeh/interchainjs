@@ -2,4 +2,4 @@
  * Export all types from genesis-chunked
  */
 
-export * from './genesis-chunked-response';
+export * from './genesis-chunked-response.js';

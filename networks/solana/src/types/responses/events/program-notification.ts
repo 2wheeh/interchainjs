@@ -1,4 +1,4 @@
-import { AccountInfoResponse, AccountInfoCodec } from '../account/account-info-response';
+import { AccountInfoResponse, AccountInfoCodec } from '../account/account-info-response.js';
 
 export interface ProgramNotification {
   readonly context: {

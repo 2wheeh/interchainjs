@@ -2,11 +2,11 @@
  * ConsensusParamsResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { ConsensusParams, createConsensusParams } from './consensus-params';
+import { ConsensusParams, createConsensusParams } from './consensus-params.js';
 
 export interface ConsensusParamsResponse {
   readonly blockHeight: number;

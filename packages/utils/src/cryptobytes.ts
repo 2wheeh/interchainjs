@@ -10,7 +10,7 @@ import {
   toBigInt,
   toHex,
   toNumber,
-} from './encoding';
+} from './encoding.js';
 
 export class BaseCryptoBytes implements ICryptoBytes {
   constructor(public readonly value: Uint8Array) {}

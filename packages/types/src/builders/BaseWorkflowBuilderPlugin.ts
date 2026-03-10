@@ -1,5 +1,5 @@
-import { IWorkflowBuilderPlugin } from "./IWorkflowBuilderPlugin";
-import { IWorkflowBuilderContext } from "./IWorkflowBuilderContext";
+import { IWorkflowBuilderPlugin } from "./IWorkflowBuilderPlugin.js";
+import { IWorkflowBuilderContext } from "./IWorkflowBuilderContext.js";
 
 /**
  * Type for dependency configuration

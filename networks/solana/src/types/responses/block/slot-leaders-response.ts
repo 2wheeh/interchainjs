@@ -2,7 +2,7 @@
  * SlotLeaders response
  */
 
-import { ensureString } from '../../codec';
+import { ensureString } from '../../codec/index.js';
 
 export type SlotLeadersResponse = string[];
 

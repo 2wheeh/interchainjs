@@ -4,8 +4,8 @@ import {
   EthereumSignArgs,
   EthereumSignedTransaction,
   EthereumTransactionType
-} from '../signers/types';
-import { EthereumWorkflowBuilderContext } from './context';
+} from '../signers/types.js';
+import { EthereumWorkflowBuilderContext } from './context.js';
 import {
   InputValidationPlugin,
   SignerInfoPlugin,
@@ -14,7 +14,7 @@ import {
   SignaturePlugin,
   LegacyTxAssemblyPlugin,
   Eip1559TxAssemblyPlugin
-} from './plugins';
+} from './plugins/index.js';
 
 /**
  * Options for Ethereum workflow builder

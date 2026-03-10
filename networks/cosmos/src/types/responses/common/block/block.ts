@@ -2,11 +2,11 @@
  * Block type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureBytes, ensureNumber, createArrayConverter, base64ToBytes } from '../../../codec/converters';
-import { BlockHeader, BlockHeaderCodec } from '../header/block-header';
-import { Commit, CommitCodec } from '../commit/commit';
-import { EvidenceList, EvidenceListCodec } from '../evidence/evidence-list';
+import { createCodec } from '../../../codec/index.js';
+import { ensureBytes, ensureNumber, createArrayConverter, base64ToBytes } from '../../../codec/converters.js';
+import { BlockHeader, BlockHeaderCodec } from '../header/block-header.js';
+import { Commit, CommitCodec } from '../commit/commit.js';
+import { EvidenceList, EvidenceListCodec } from '../evidence/evidence-list.js';
 
 // Response types
 export interface Block {

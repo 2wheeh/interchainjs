@@ -1,4 +1,4 @@
-import { AccountInfoRpcResponse, createAccountInfoResponse } from '../account/account-info-response';
+import { AccountInfoRpcResponse, createAccountInfoResponse } from '../account/account-info-response.js';
 
 export type AccountNotification = AccountInfoRpcResponse;
 

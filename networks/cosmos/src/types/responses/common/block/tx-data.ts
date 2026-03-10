@@ -4,9 +4,9 @@
  * Represents the result of executing a single transaction in a block
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, apiToBigInt, ensureString, base64ToBytes, createArrayConverter } from '../../../codec/converters';
-import { Event, createEvent } from '../tx/event';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, apiToBigInt, ensureString, base64ToBytes, createArrayConverter } from '../../../codec/converters.js';
+import { Event, createEvent } from '../tx/event.js';
 
 /**
  * Transaction execution result data

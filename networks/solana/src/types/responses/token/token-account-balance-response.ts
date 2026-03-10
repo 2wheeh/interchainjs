@@ -2,7 +2,7 @@
  * Token account balance response types and codec
  */
 
-import { createCodec, ensureString, ensureNumber, apiToBigInt } from '../../codec';
+import { createCodec, ensureString, ensureNumber, apiToBigInt } from '../../codec/index.js';
 
 export interface TokenAmount {
   readonly amount: string;

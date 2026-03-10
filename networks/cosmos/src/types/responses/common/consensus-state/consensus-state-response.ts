@@ -2,8 +2,8 @@
  * ConsensusStateResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { RoundState, createRoundState } from './round-state';
+import { createCodec } from '../../../codec/index.js';
+import { RoundState, createRoundState } from './round-state.js';
 
 export interface ConsensusStateResponse {
   readonly roundState: RoundState;

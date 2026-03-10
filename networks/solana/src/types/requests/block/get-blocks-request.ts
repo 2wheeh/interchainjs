@@ -2,7 +2,7 @@
  * GetBlocks request types and encoder
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base';
+import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base.js';
 
 export interface GetBlocksRequest extends BaseSolanaRequest<SolanaCommitmentOptions> {
   readonly startSlot: number | bigint;

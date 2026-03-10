@@ -2,9 +2,9 @@
  * BroadcastTxParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
+import { createCodec } from '../../../codec/index.js';
 import { toBase64 } from '@interchainjs/encoding';
-import { EncodedBroadcastTxParams } from './encoded-broadcast-tx-params';
+import { EncodedBroadcastTxParams } from './encoded-broadcast-tx-params.js';
 
 export interface BroadcastTxParams {
   readonly tx: Uint8Array;

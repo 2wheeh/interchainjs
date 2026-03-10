@@ -2,8 +2,8 @@
  * GetTransaction request types and encoder
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions } from '../base';
-import { normalizeSignature } from '../../codec';
+import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions } from '../base.js';
+import { normalizeSignature } from '../../codec/index.js';
 
 export interface GetTransactionRequest extends BaseSolanaRequest<GetTransactionOptions> {
   readonly signature: string;

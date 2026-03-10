@@ -2,8 +2,8 @@
  * Export all types from status
  */
 
-export * from './node-info';
-export * from './sync-info';
-export * from './validator-pubkey';
-export * from './validator';
-export * from './status-response';
+export * from './node-info.js';
+export * from './sync-info.js';
+export * from './validator-pubkey.js';
+export * from './validator.js';
+export * from './status-response.js';

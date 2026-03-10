@@ -2,7 +2,7 @@
  * Supply response types and codec
  */
 
-import { createCodec, ensureNumber, apiToBigInt } from '../../codec';
+import { createCodec, ensureNumber, apiToBigInt } from '../../codec/index.js';
 
 export interface SupplyValue {
   readonly total: bigint;

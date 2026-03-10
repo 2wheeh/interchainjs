@@ -2,9 +2,9 @@
  * UnconfirmedTxsParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
-import { EncodedUnconfirmedTxsParams } from './encoded-unconfirmed-txs-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
+import { EncodedUnconfirmedTxsParams } from './encoded-unconfirmed-txs-params.js';
 
 export interface UnconfirmedTxsParams {
   readonly limit?: number;

@@ -2,9 +2,9 @@
  * ValidatorsParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
-import { EncodedValidatorsParams } from './encoded-validators-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
+import { EncodedValidatorsParams } from './encoded-validators-params.js';
 
 // Request parameter types
 export interface ValidatorsParams {

@@ -1,3 +1,4 @@
+import { vi } from 'vitest';
 import { accountFromAny, Account } from ".";
 import {
   BaseAccount,
@@ -91,7 +92,7 @@ describe("accountFromAny", () => {
         value: BaseAccount.encode(baseAccount).finish(),
       };
 
-      const decoder = jest.fn().mockReturnValue(fallbackPubkey);
+      const decoder = vi.fn().mockReturnValue(fallbackPubkey);
 
       const result = accountFromAny(accountAny, {
         pubkeyDecoders: {

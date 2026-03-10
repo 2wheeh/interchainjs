@@ -2,11 +2,11 @@
  * NetInfoResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBoolean, ensureDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBoolean, ensureDate } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { Peer, PeerCodec } from './peer';
+import { Peer, PeerCodec } from './peer.js';
 
 export interface NetInfoResponse {
   readonly listening: boolean;

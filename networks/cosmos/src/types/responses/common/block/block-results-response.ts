@@ -7,12 +7,12 @@
  * - Validator updates and consensus parameter changes
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, createArrayConverter } from '../../../codec/converters';
-import { TxData, createTxData } from './tx-data';
-import { Event, createEvent } from '../tx/event';
-import { ValidatorUpdate, createValidatorUpdate } from './validator-update';
-import { ConsensusParams, createConsensusParams } from '../consensus-params/consensus-params';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, createArrayConverter } from '../../../codec/converters.js';
+import { TxData, createTxData } from './tx-data.js';
+import { Event, createEvent } from '../tx/event.js';
+import { ValidatorUpdate, createValidatorUpdate } from './validator-update.js';
+import { ConsensusParams, createConsensusParams } from '../consensus-params/consensus-params.js';
 
 /**
  * Response from the block_results RPC method

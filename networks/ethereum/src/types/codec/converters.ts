@@ -1,6 +1,6 @@
 // networks/ethereum/src/types/codec/converters.ts
 
-import { BlockTag } from '../protocol';
+import { BlockTag } from '../protocol.js';
 
 /**
  * Utility functions for converting between different data types

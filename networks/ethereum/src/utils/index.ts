@@ -1,2 +1,2 @@
-export * from './ContractEncoder';
-export * from './address';
+export * from './ContractEncoder.js';
+export * from './address.js';

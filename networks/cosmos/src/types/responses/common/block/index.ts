@@ -2,10 +2,10 @@
  * Export all types from block
  */
 
-export * from './block';
-export * from './block-response';
-export * from './block-meta';
-export * from './blockchain-response';
-export * from './block-results-response';
-export * from './tx-data';
-export * from './validator-update';
+export * from './block.js';
+export * from './block-response.js';
+export * from './block-meta.js';
+export * from './blockchain-response.js';
+export * from './block-results-response.js';
+export * from './tx-data.js';
+export * from './validator-update.js';

@@ -2,7 +2,7 @@
  * GetSlotLeaders request types and encoder
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface GetSlotLeadersRequest extends BaseSolanaRequest<{}> {
   readonly startSlot: number | bigint;

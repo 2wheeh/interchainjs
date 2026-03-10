@@ -1,12 +1,13 @@
+import { vi } from 'vitest';
 import { createCosmosSignerConfig, mergeSignerOptions, DEFAULT_COSMOS_SIGNER_CONFIG } from '../config';
 import { CosmosSignerConfig, DocOptions } from '../types';
 
 // Mock query client for testing
 const mockQueryClient = {
-  getBaseAccount: jest.fn(),
-  getAccount: jest.fn(),
-  simulate: jest.fn(),
-  broadcast: jest.fn(),
+  getBaseAccount: vi.fn(),
+  getAccount: vi.fn(),
+  simulate: vi.fn(),
+  broadcast: vi.fn(),
 } as any;
 
 describe('Cosmos Signer Configuration', () => {

@@ -2,7 +2,7 @@
  * Request type for getSlot RPC method
  */
 
-import { SolanaCommitment } from '../base';
+import { SolanaCommitment } from '../base.js';
 
 export interface GetSlotOptions {
   commitment?: SolanaCommitment;

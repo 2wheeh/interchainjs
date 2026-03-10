@@ -1,1 +1,1 @@
-export * from './unconfirmed-txs-response';
+export * from './unconfirmed-txs-response.js';

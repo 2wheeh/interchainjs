@@ -2,7 +2,7 @@
  * Request for getHighestSnapshotSlot (no parameters)
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface GetHighestSnapshotSlotRequest extends BaseSolanaRequest {}
 export type EncodedGetHighestSnapshotSlotRequest = [];

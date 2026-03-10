@@ -2,7 +2,7 @@
  * Request for getBlockProduction
  */
 
-import { BaseSolanaRequest, SolanaCommitment } from '../base';
+import { BaseSolanaRequest, SolanaCommitment } from '../base.js';
 
 export interface GetBlockProductionOptions {
   range?: {

@@ -1,4 +1,4 @@
-import { AbiFunctionItem } from '../utils/ContractEncoder';
+import { AbiFunctionItem } from '../utils/ContractEncoder.js';
 
 /**
  * Event data structure

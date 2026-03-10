@@ -2,8 +2,8 @@
  * EpochSchedule response
  */
 
-import { createCodec, BaseCodec } from '../../codec';
-import { ensureNumber, ensureBoolean } from '../../codec/converters';
+import { createCodec, BaseCodec } from '../../codec/index.js';
+import { ensureNumber, ensureBoolean } from '../../codec/converters.js';
 
 export interface EpochScheduleResponse {
   slotsPerEpoch: number;

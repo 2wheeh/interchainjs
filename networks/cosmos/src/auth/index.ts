@@ -1,1 +1,1 @@
-export { createCosmosConfig } from './config';
+export { createCosmosConfig } from './config.js';

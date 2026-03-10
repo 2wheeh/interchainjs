@@ -1,8 +1,9 @@
+import { vi } from 'vitest';
 import { abciQuery } from './rpc';
 import { ProtocolError, AbciError } from '@interchainjs/types';
 
 // Mock fetch globally
-const mockFetch = jest.fn();
+const mockFetch = vi.fn();
 global.fetch = mockFetch as any;
 
 describe('abciQuery', () => {

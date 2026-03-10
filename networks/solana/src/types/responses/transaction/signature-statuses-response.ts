@@ -2,7 +2,7 @@
  * SignatureStatuses response types and codec
  */
 
-import { createCodec, ensureNumber, ensureString, ensureBoolean } from '../../codec';
+import { createCodec, ensureNumber, ensureString, ensureBoolean } from '../../codec/index.js';
 
 export interface SignatureStatus {
   readonly slot: number;

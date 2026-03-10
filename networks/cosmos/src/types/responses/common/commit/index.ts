@@ -2,6 +2,6 @@
  * Export all types from commit
  */
 
-export * from './commit-signature';
-export * from './commit';
-export * from './commit-response';
+export * from './commit-signature.js';
+export * from './commit.js';
+export * from './commit-response.js';

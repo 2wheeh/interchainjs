@@ -1,7 +1,7 @@
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { EthereumWorkflowBuilderContext } from '../context';
-import { EthereumSignArgs, EthereumTransactionType, TransactionOptions } from '../../signers/types';
-import { TransactionParams } from '../../types/requests';
+import { EthereumWorkflowBuilderContext } from '../context.js';
+import { EthereumSignArgs, EthereumTransactionType, TransactionOptions } from '../../signers/types.js';
+import { TransactionParams } from '../../types/requests/index.js';
 
 /**
  * Staging keys created by InputValidationPlugin

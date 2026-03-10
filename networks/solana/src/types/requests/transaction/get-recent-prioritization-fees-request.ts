@@ -2,7 +2,7 @@
  * Request for getRecentPrioritizationFees
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface GetRecentPrioritizationFeesRequest extends BaseSolanaRequest {
   addresses?: string[]; // array of pubkeys to filter by

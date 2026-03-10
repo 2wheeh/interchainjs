@@ -1,4 +1,4 @@
-import { EthereumSecp256k1Signature } from '../crypto';
+import { EthereumSecp256k1Signature } from '../crypto/index.js';
 
 /**
  * Ethereum signature format function type

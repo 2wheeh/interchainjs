@@ -1,5 +1,5 @@
-import { PublicKey, TransactionInstruction } from '../../types';
-import { PROGRAM_IDS } from '../token/constants';
+import { PublicKey, TransactionInstruction } from '../../types/index.js';
+import { PROGRAM_IDS } from '../token/constants.js';
 
 const { SYSTEM: SYSTEM_PROGRAM_ID } = PROGRAM_IDS;
 

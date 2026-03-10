@@ -1,1 +1,1 @@
-export * from './solana-event-client';
+export * from './solana-event-client.js';

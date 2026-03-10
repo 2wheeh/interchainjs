@@ -2,11 +2,11 @@
  * Validator type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, ensureString, base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, ensureString, base64ToBytes } from '../../../codec/converters.js';
 
 // Import nested types
-import { PublicKey, PublicKeyCodec } from './public-key';
+import { PublicKey, PublicKeyCodec } from './public-key.js';
 
 export interface Validator {
   readonly address: Uint8Array;

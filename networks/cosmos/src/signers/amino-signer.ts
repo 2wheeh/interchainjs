@@ -4,17 +4,17 @@ import { SignMode, TxRaw } from '@interchainjs/cosmos-types';
 import {
   CosmosSignArgs,
   EncodedMessage
-} from './types';
-import { AminoWorkflow } from '../workflows/amino-workflow';
-import { BaseCosmosSigner } from './base-signer';
+} from './types.js';
+import { AminoWorkflow } from '../workflows/amino-workflow.js';
+import { BaseCosmosSigner } from './base-signer.js';
 import {
   CosmosSignerConfig,
   CosmosSignedTransaction,
   CosmosBroadcastOptions,
   OfflineSigner
-} from './types';
-import { ISigningClient, AminoConverter } from '../types/signing-client';
-import { mergeSignerOptions } from './config';
+} from './types.js';
+import { ISigningClient, AminoConverter } from '../types/signing-client.js';
+import { mergeSignerOptions } from './config.js';
 
 /**
  * Amino (JSON) signer for Cosmos transactions

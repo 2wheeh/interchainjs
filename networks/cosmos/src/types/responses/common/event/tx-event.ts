@@ -1,5 +1,5 @@
-import { createCodec } from '../../../codec';
-import { base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { base64ToBytes } from '../../../codec/converters.js';
 
 export interface TxEvent {
   readonly tx: Uint8Array;

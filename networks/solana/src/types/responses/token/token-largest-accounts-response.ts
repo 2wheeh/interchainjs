@@ -2,8 +2,8 @@
  * Token largest accounts response types and codec
  */
 
-import { createCodec, ensureString, ensureNumber, apiToBigInt, normalizePubkey } from '../../codec';
-import { TokenAmount, TokenAmountCodec } from './token-account-balance-response';
+import { createCodec, ensureString, ensureNumber, apiToBigInt, normalizePubkey } from '../../codec/index.js';
+import { TokenAmount, TokenAmountCodec } from './token-account-balance-response.js';
 
 export interface TokenLargestAccount extends TokenAmount {
   readonly address: string;

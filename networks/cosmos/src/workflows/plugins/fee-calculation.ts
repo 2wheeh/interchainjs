@@ -1,12 +1,12 @@
 import { Fee, TxBody, SignerInfo } from '@interchainjs/cosmos-types';
 import { BaseWorkflowBuilderPlugin, StdFee } from '@interchainjs/types';
-import { DocOptions } from '../../signers/types';
-import { CosmosWorkflowBuilderContext } from '../context';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
-import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding';
-import { SIGNER_INFO_STAGING_KEYS } from './signer-info';
+import { DocOptions } from '../../signers/types.js';
+import { CosmosWorkflowBuilderContext } from '../context.js';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
+import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding.js';
+import { SIGNER_INFO_STAGING_KEYS } from './signer-info.js';
 import { Price } from '@interchainjs/types';
-import { calculateFee } from '../../utils/fee';
+import { calculateFee } from '../../utils/fee.js';
 
 /**
  * Staging keys created by FeeCalculationPlugin

@@ -1,6 +1,6 @@
-import { PublicKey, TransactionInstruction, TransactionMessage } from './types/solana-types';
-import { Keypair } from './keypair';
-import { encodeSolanaCompactLength, concatUint8Arrays } from './utils';
+import { PublicKey, TransactionInstruction, TransactionMessage } from './types/solana-types.js';
+import { Keypair } from './keypair.js';
+import { encodeSolanaCompactLength, concatUint8Arrays } from './utils/index.js';
 import * as bs58 from 'bs58';
 
 export class Transaction {

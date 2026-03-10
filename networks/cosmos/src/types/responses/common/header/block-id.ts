@@ -2,8 +2,8 @@
  * BlockId type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString, ensureBytes, ensureDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString, ensureBytes, ensureDate } from '../../../codec/converters.js';
 
 export interface BlockId {
   readonly hash: Uint8Array;

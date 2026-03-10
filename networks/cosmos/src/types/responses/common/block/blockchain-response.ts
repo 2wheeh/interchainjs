@@ -2,9 +2,9 @@
  * BlockchainResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, createArrayConverter } from '../../../codec/converters';
-import { BlockMeta, BlockMetaCodec } from './block-meta';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, createArrayConverter } from '../../../codec/converters.js';
+import { BlockMeta, BlockMetaCodec } from './block-meta.js';
 
 export interface BlockchainResponse {
   readonly lastHeight: number;

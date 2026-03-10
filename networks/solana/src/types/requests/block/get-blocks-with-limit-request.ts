@@ -2,7 +2,7 @@
  * Request for getBlocksWithLimit
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base';
+import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base.js';
 
 export interface GetBlocksWithLimitRequest extends BaseSolanaRequest<SolanaCommitmentOptions> {
   readonly startSlot: number | bigint;

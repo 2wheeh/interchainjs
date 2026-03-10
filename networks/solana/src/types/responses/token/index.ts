@@ -2,7 +2,7 @@
  * Export all token response types
  */
 
-export * from './token-accounts-by-owner-response';
-export * from './token-account-balance-response';
-export * from './token-supply-response';
-export * from './token-largest-accounts-response';
+export * from './token-accounts-by-owner-response.js';
+export * from './token-account-balance-response.js';
+export * from './token-supply-response.js';
+export * from './token-largest-accounts-response.js';

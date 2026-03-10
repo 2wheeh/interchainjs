@@ -1,9 +1,9 @@
 import { HttpEndpoint, Rpc, ProtocolError, AbciError, ParseError } from '@interchainjs/types';
-import { toHttpEndpoint } from './endpoint';
-import { fromBase64, toBase64, toHex } from './encoding';
-import { randomId } from './random';
+import { toHttpEndpoint } from './endpoint.js';
+import { fromBase64, toBase64, toHex } from './encoding.js';
+import { randomId } from './random.js';
 
-export { getPrefix } from './chain';
+export { getPrefix } from './chain.js';
 
 /**
  * create rpc client for query

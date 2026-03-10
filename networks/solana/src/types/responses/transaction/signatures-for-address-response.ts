@@ -2,7 +2,7 @@
  * SignaturesForAddress response types and codec
  */
 
-import { createCodec, ensureNumber, ensureString } from '../../codec';
+import { createCodec, ensureNumber, ensureString } from '../../codec/index.js';
 
 export interface SignatureForAddressInfo {
   readonly signature: string;

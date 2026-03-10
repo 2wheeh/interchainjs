@@ -1,7 +1,7 @@
 import { ICryptoBytes, StdFee, Message, IWallet, isIWallet, StdSignDoc } from '@interchainjs/types';
 import { BaseCryptoBytes } from '@interchainjs/utils';
 import { Tx, TxBody, SignerInfo, AuthInfo, SignDoc, Any, TxResponse } from '@interchainjs/cosmos-types';
-import { TxResponse as QueryTxResponse } from '../types';
+import { TxResponse as QueryTxResponse } from '../types/index.js';
 import {
   CosmosSignerConfig,
   CosmosBroadcastOptions,
@@ -17,12 +17,12 @@ import {
   DirectSignResponse,
   AminoSignResponse,
   DocOptions
-} from './types';
-import { ISigningClient, Encoder } from '../types/signing-client';
+} from './types.js';
+import { ISigningClient, Encoder } from '../types/signing-client.js';
 import { getSimulate, SimulationResponse } from '@interchainjs/cosmos-types';
 import { toHex } from '@interchainjs/utils';
 import deepmerge from 'deepmerge';
-import { createCosmosSignerConfig } from './config';
+import { createCosmosSignerConfig } from './config.js';
 import * as fs from 'fs';
 import * as path from 'path';
 

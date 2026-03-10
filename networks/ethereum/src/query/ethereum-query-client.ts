@@ -1,9 +1,9 @@
 // networks/ethereum/src/query/ethereum-query-client.ts
 
 import { IRpcClient, NetworkError, TimeoutError } from '@interchainjs/types';
-import { IEthereumQueryClient } from '../types/ethereum-client-interfaces';
-import { IEthereumProtocolAdapter } from '../adapters/base';
-import { EthereumRpcMethod, BlockTag, ProtocolInfo } from '../types/protocol';
+import { IEthereumQueryClient } from '../types/ethereum-client-interfaces.js';
+import { IEthereumProtocolAdapter } from '../adapters/base.js';
+import { EthereumRpcMethod, BlockTag, ProtocolInfo } from '../types/protocol.js';
 import {
   EthereumBlock,
   EthereumTransaction,
@@ -11,7 +11,7 @@ import {
   Log,
   FeeHistory,
   SyncStatus
-} from '../types/responses';
+} from '../types/responses/index.js';
 import {
   TransactionParams,
   LogFilter,
@@ -21,7 +21,7 @@ import {
   BalanceParams,
   EstimateGasParams,
   FeeHistoryParams
-} from '../types/requests';
+} from '../types/requests/index.js';
 
 /**
  * Ethereum Query Client Implementation

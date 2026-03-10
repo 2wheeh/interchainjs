@@ -2,13 +2,13 @@
  * Export all block-related response types
  */
 
-export * from './latest-blockhash-response';
-export * from './block-response';
-export * from './blocks-response';
-export * from './block-time-response';
-export * from './slot-leader-response';
-export * from './slot-leaders-response';
+export * from './latest-blockhash-response.js';
+export * from './block-response.js';
+export * from './blocks-response.js';
+export * from './block-time-response.js';
+export * from './slot-leader-response.js';
+export * from './slot-leaders-response.js';
 
 // Batch 5
-export * from './block-commitment-response';
-export * from './block-production-response';
+export * from './block-commitment-response.js';
+export * from './block-production-response.js';

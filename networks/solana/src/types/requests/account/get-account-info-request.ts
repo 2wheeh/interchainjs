@@ -2,8 +2,8 @@
  * GetAccountInfo request types and encoder
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions, SolanaDataSliceOptions } from '../base';
-import { normalizePubkey } from '../../codec';
+import { BaseSolanaRequest, SolanaCommitmentOptions, SolanaEncodingOptions, SolanaDataSliceOptions } from '../base.js';
+import { normalizePubkey } from '../../codec/index.js';
 
 export interface GetAccountInfoRequest extends BaseSolanaRequest<GetAccountInfoOptions> {
   readonly pubkey: string;

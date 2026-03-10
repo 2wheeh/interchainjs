@@ -2,8 +2,8 @@
  * Response type for getVoteAccounts RPC method
  */
 
-import { createCodec, ensureNumber } from '../../codec';
-import { apiToBigInt } from '../../codec/converters';
+import { createCodec, ensureNumber } from '../../codec/index.js';
+import { apiToBigInt } from '../../codec/converters.js';
 
 export interface EpochCreditEntry { epoch: number; credits: number; previousCredits: number; }
 

@@ -2,10 +2,10 @@
  * BroadcastTxSyncResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString, maybeBase64ToBytes, apiToBigInt, createArrayConverter } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString, maybeBase64ToBytes, apiToBigInt, createArrayConverter } from '../../../codec/converters.js';
 import { fromHex } from '@interchainjs/utils';
-import { Event, EventCodec } from '../tx/event';
+import { Event, EventCodec } from '../tx/event.js';
 
 // Types
 export interface BroadcastTxSyncResponse {

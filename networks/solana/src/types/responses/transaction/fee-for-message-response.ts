@@ -2,7 +2,7 @@
  * FeeForMessage response types and codec
  */
 
-import { createCodec, ensureNumber } from '../../codec';
+import { createCodec, ensureNumber } from '../../codec/index.js';
 
 export interface FeeForMessageResponse {
   readonly context: {

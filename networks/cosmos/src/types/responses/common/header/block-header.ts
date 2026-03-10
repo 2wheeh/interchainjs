@@ -2,12 +2,12 @@
  * BlockHeader type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString, ensureBytes, ensureDate } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString, ensureBytes, ensureDate } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { BlockVersion, BlockVersionCodec } from './block-version';
-import { BlockId, BlockIdCodec } from './block-id';
+import { BlockVersion, BlockVersionCodec } from './block-version.js';
+import { BlockId, BlockIdCodec } from './block-id.js';
 
 export interface BlockHeader {
   readonly version: BlockVersion;

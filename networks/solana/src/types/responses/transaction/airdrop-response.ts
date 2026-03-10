@@ -2,7 +2,7 @@
  * Airdrop response types and codec
  */
 
-import { normalizeSignature } from '../../codec';
+import { normalizeSignature } from '../../codec/index.js';
 
 // Simple string response for airdrop signature
 export type AirdropResponse = string;

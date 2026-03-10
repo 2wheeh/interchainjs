@@ -2,8 +2,8 @@
  * GetSignatureStatuses request types and encoder
  */
 
-import { BaseSolanaRequest } from '../base';
-import { normalizeSignature } from '../../codec';
+import { BaseSolanaRequest } from '../base.js';
+import { normalizeSignature } from '../../codec/index.js';
 
 export interface GetSignatureStatusesRequest extends BaseSolanaRequest<GetSignatureStatusesOptions> {
   readonly signatures: string[];

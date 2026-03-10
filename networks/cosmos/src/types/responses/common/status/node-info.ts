@@ -2,8 +2,8 @@
  * NodeInfo type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes, ensureString } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes, ensureString } from '../../../codec/converters.js';
 
 // Response types
 export interface NodeInfo {

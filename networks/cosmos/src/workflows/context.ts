@@ -1,5 +1,5 @@
 import { WorkflowBuilderContext, IWorkflowBuilderContext } from '@interchainjs/types';
-import { ICosmosSigner } from '../signers/types';
+import { ICosmosSigner } from '../signers/types.js';
 
 /**
  * Workflow builder context interface for cosmos

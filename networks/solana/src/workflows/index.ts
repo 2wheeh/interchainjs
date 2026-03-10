@@ -2,7 +2,7 @@
  * Export all workflow components
  */
 
-export * from './context';
-export * from './solana-workflow-builder';
-export * from './solana-std-workflow';
-export * from './plugins';
+export * from './context.js';
+export * from './solana-workflow-builder.js';
+export * from './solana-std-workflow.js';
+export * from './plugins/index.js';

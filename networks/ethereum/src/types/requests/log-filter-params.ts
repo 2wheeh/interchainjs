@@ -1,6 +1,6 @@
 // networks/ethereum/src/types/requests/log-filter-params.ts
 
-import { BlockTag } from '../protocol';
+import { BlockTag } from '../protocol.js';
 
 /**
  * Log filter parameters for eth_getLogs

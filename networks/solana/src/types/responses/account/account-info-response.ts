@@ -2,7 +2,7 @@
  * AccountInfo response types and codec
  */
 
-import { createCodec, ensureBoolean, ensureNumber, apiToBigInt, normalizePubkey, decodeAccountData } from '../../codec';
+import { createCodec, ensureBoolean, ensureNumber, apiToBigInt, normalizePubkey, decodeAccountData } from '../../codec/index.js';
 
 export interface AccountInfoResponse {
   readonly lamports: bigint;

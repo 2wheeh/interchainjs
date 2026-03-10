@@ -1,12 +1,12 @@
 import { WorkflowBuilder, IWorkflowBuilderPlugin, WorkflowBuilderOptions } from '@interchainjs/types';
-import { ISolanaSigner, SolanaSignArgs, SolanaSignedTransaction } from '../signers/types';
-import { SolanaWorkflowBuilderContext } from './context';
+import { ISolanaSigner, SolanaSignArgs, SolanaSignedTransaction } from '../signers/types.js';
+import { SolanaWorkflowBuilderContext } from './context.js';
 import {
   InputValidationPlugin,
   TransactionBuildingPlugin,
   SignaturePlugin,
   FinalResultPlugin
-} from './plugins';
+} from './plugins/index.js';
 
 export interface SolanaWorkflowBuilderOptions extends WorkflowBuilderOptions {
   /**

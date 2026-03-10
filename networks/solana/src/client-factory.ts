@@ -3,12 +3,12 @@
  */
 
 import { HttpRpcClient, HttpEndpoint, WebSocketRpcClient, WebSocketEndpoint, ReconnectOptions } from '@interchainjs/utils';
-import { SolanaQueryClient } from './query/index';
-import { createSolanaAdapter, ISolanaProtocolAdapter } from './adapters/index';
-import { ISolanaQueryClient } from './types/solana-client-interfaces';
-import { ISolanaEventClient } from './types/solana-event-interfaces';
-import { SolanaEventClient } from './events';
-import { SolanaProtocolVersion } from './types/protocol';
+import { SolanaQueryClient } from './query/index.js';
+import { createSolanaAdapter, ISolanaProtocolAdapter } from './adapters/index.js';
+import { ISolanaQueryClient } from './types/solana-client-interfaces.js';
+import { ISolanaEventClient } from './types/solana-event-interfaces.js';
+import { SolanaEventClient } from './events/index.js';
+import { SolanaProtocolVersion } from './types/protocol.js';
 
 export interface SolanaClientOptions {
   protocolVersion?: SolanaProtocolVersion;

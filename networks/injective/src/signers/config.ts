@@ -1,4 +1,4 @@
-import { PRESET_INJECTIVE_SIGNATURE_FORMATS } from './signature-processor';
+import { PRESET_INJECTIVE_SIGNATURE_FORMATS } from './signature-processor.js';
 import deepmerge from 'deepmerge';
 import { CosmosCryptoSecp256k1PubKey as Secp256k1PubKey } from '@interchainjs/cosmos-types';
 import { EncodedMessage, DocOptions, CosmosSignerConfig } from '@interchainjs/cosmos';

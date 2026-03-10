@@ -1,5 +1,5 @@
-import { ISolanaSigner, SolanaSignArgs, SolanaSignedTransaction } from '../signers/types';
-import { SolanaWorkflowBuilder, SolanaWorkflowBuilderOptions } from './solana-workflow-builder';
+import { ISolanaSigner, SolanaSignArgs, SolanaSignedTransaction } from '../signers/types.js';
+import { SolanaWorkflowBuilder, SolanaWorkflowBuilderOptions } from './solana-workflow-builder.js';
 
 /**
  * Standard workflow for Solana transactions

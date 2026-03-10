@@ -1,3 +1,4 @@
+import { vi } from 'vitest';
 /**
  * Integration tests for Solana module
  */
@@ -9,10 +10,10 @@ import { SolanaProtocolVersion } from '../types/protocol';
 function defaultHttpRpcClientImplementation(endpoint: any, _options: any) {
   return {
     endpoint: typeof endpoint === 'string' ? endpoint : endpoint.url,
-    connect: jest.fn(),
-    disconnect: jest.fn(),
-    isConnected: jest.fn().mockReturnValue(true),
-    call: jest.fn().mockImplementation((method: string) => {
+    connect: vi.fn(),
+    disconnect: vi.fn(),
+    isConnected: vi.fn().mockReturnValue(true),
+    call: vi.fn().mockImplementation((method: string) => {
       switch (method) {
         case 'getHealth':
           return Promise.resolve('ok');
@@ -29,8 +30,8 @@ function defaultHttpRpcClientImplementation(endpoint: any, _options: any) {
 }
 
 // Mock HttpRpcClient for integration tests
-jest.mock('@interchainjs/utils', () => ({
-  HttpRpcClient: jest.fn().mockImplementation(defaultHttpRpcClientImplementation)
+vi.mock('@interchainjs/utils', () => ({
+  HttpRpcClient: vi.fn().mockImplementation(defaultHttpRpcClientImplementation)
 }));
 
 const resetHttpRpcClientMock = () => {
@@ -39,7 +40,7 @@ const resetHttpRpcClientMock = () => {
 };
 
 afterEach(() => {
-  jest.clearAllMocks();
+  vi.clearAllMocks();
   resetHttpRpcClientMock();
 });
 
@@ -112,10 +113,10 @@ describe('Solana Integration Tests', () => {
 
       HttpRpcClient.mockImplementation((endpoint: any, _options: any) => ({
         endpoint: typeof endpoint === 'string' ? endpoint : endpoint.url,
-        connect: jest.fn().mockResolvedValue(undefined),
-        disconnect: jest.fn().mockResolvedValue(undefined),
-        isConnected: jest.fn().mockReturnValue(true),
-        call: jest.fn().mockRejectedValue(new Error('Network error'))
+        connect: vi.fn().mockResolvedValue(undefined),
+        disconnect: vi.fn().mockResolvedValue(undefined),
+        isConnected: vi.fn().mockReturnValue(true),
+        call: vi.fn().mockRejectedValue(new Error('Network error'))
       }));
 
       try {

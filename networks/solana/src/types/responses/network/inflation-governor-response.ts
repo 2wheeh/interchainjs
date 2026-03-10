@@ -2,7 +2,7 @@
  * Response type for getInflationGovernor RPC method
  */
 
-import { createCodec, ensureNumber } from '../../codec';
+import { createCodec, ensureNumber } from '../../codec/index.js';
 
 export interface InflationGovernorResponse {
   initial: number;

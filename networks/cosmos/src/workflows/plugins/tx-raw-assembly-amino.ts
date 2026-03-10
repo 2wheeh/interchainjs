@@ -1,10 +1,10 @@
 import { TxRaw, AuthInfo, Fee } from '@interchainjs/cosmos-types';
 import { BaseWorkflowBuilderPlugin, StdSignDoc } from '@interchainjs/types';
-import { CosmosTx } from '../../signers/types';
-import { CosmosWorkflowBuilderContext } from '../context';
-import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding';
-import { AMINO_SIGNATURE_STAGING_KEYS } from './amino-signature';
-import { SIGNER_INFO_STAGING_KEYS } from './signer-info';
+import { CosmosTx } from '../../signers/types.js';
+import { CosmosWorkflowBuilderContext } from '../context.js';
+import { MESSAGE_ENCODING_STAGING_KEYS } from './message-encoding.js';
+import { AMINO_SIGNATURE_STAGING_KEYS } from './amino-signature.js';
+import { SIGNER_INFO_STAGING_KEYS } from './signer-info.js';
 
 /**
  * Input parameters for TxRawAssemblyAminoPlugin

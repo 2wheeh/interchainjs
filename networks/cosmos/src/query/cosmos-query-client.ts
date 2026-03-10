@@ -1,57 +1,57 @@
 // networks/cosmos/src/query/cosmos-query-client.ts
 import { IRpcClient } from '@interchainjs/types';
-import { ICosmosQueryClient } from '../types/cosmos-client-interfaces';
-import { RpcMethod, ProtocolInfo } from '../types/protocol';
-import { StatusResponse as ChainStatus } from '../types/responses/common/status';
-import { Block } from '../types/responses/common/block/block';
-import { TxResponse } from '../types/responses/common/tx';
-import { ValidatorsResponse as ValidatorSet } from '../types/responses/common/validators';
-import { BlockSearchResponse as SearchBlocksResult } from '../types/responses/common/block-search';
-import { TxSearchResponse as SearchTxsResult } from '../types/responses/common/tx-search';
-import { BlockchainResponse } from '../types/responses/common/block/blockchain-response';
-import { BlockHeader } from '../types/responses/common/header/block-header';
-import { Commit } from '../types/responses/common/commit/commit';
-import { UnconfirmedTxsResponse as UnconfirmedTxs } from '../types/responses/common/unconfirmed-txs';
-import { ConsensusParams } from '../types/responses/common/consensus-params/consensus-params';
-import { HealthResponse as HealthResult } from '../types/responses/common/health';
-import { NumUnconfirmedTxsResponse as NumUnconfirmedTxs } from '../types/responses/common/num-unconfirmed-txs';
-import { AbciInfoResponse as AbciInfo } from '../types/responses/common/abci/abci-info-response';
-import { NetInfoResponse as NetInfo } from '../types/responses/common/net-info';
-import { AbciQueryResponse as AbciQueryResult } from '../types/responses/common/abci/abci-query-response';
-import { ConsensusStateResponse as ConsensusState } from '../types/responses/common/consensus-state';
-import { TxEvent, BlockEvent } from '../types/responses/common/event';
+import { ICosmosQueryClient } from '../types/cosmos-client-interfaces.js';
+import { RpcMethod, ProtocolInfo } from '../types/protocol.js';
+import { StatusResponse as ChainStatus } from '../types/responses/common/status/index.js';
+import { Block } from '../types/responses/common/block/block.js';
+import { TxResponse } from '../types/responses/common/tx/index.js';
+import { ValidatorsResponse as ValidatorSet } from '../types/responses/common/validators/index.js';
+import { BlockSearchResponse as SearchBlocksResult } from '../types/responses/common/block-search/index.js';
+import { TxSearchResponse as SearchTxsResult } from '../types/responses/common/tx-search/index.js';
+import { BlockchainResponse } from '../types/responses/common/block/blockchain-response.js';
+import { BlockHeader } from '../types/responses/common/header/block-header.js';
+import { Commit } from '../types/responses/common/commit/commit.js';
+import { UnconfirmedTxsResponse as UnconfirmedTxs } from '../types/responses/common/unconfirmed-txs/index.js';
+import { ConsensusParams } from '../types/responses/common/consensus-params/consensus-params.js';
+import { HealthResponse as HealthResult } from '../types/responses/common/health/index.js';
+import { NumUnconfirmedTxsResponse as NumUnconfirmedTxs } from '../types/responses/common/num-unconfirmed-txs/index.js';
+import { AbciInfoResponse as AbciInfo } from '../types/responses/common/abci/abci-info-response.js';
+import { NetInfoResponse as NetInfo } from '../types/responses/common/net-info/index.js';
+import { AbciQueryResponse as AbciQueryResult } from '../types/responses/common/abci/abci-query-response.js';
+import { ConsensusStateResponse as ConsensusState } from '../types/responses/common/consensus-state/index.js';
+import { TxEvent, BlockEvent } from '../types/responses/common/event/index.js';
 import {
   BroadcastTxSyncResponse
-} from '../types/responses/common/broadcast-tx-sync';
-import { GenesisResponse as Genesis } from '../types/responses/common/genesis';
-import { GenesisChunkedResponse as GenesisChunk } from '../types/responses/common/genesis-chunked';
+} from '../types/responses/common/broadcast-tx-sync/index.js';
+import { GenesisResponse as Genesis } from '../types/responses/common/genesis/index.js';
+import { GenesisChunkedResponse as GenesisChunk } from '../types/responses/common/genesis-chunked/index.js';
 import {
   ConsensusStateDumpResponse
-} from '../types/responses/common/consensus';
+} from '../types/responses/common/consensus/index.js';
 import {
   BroadcastTxAsyncResponse
-} from '../types/responses/common/broadcast-tx-async';
+} from '../types/responses/common/broadcast-tx-async/index.js';
 import {
   BroadcastTxCommitResponse
-} from '../types/responses/common/broadcast-tx-commit';
-import { BlockResultsResponse as BlockResults } from '../types/responses/common/block/block-results-response';
-import { TxData } from '../types/responses/common/block/tx-data';
-import { CheckTxParams, TxParams, TxSearchParams, UnconfirmedTxsParams } from '../types/requests/common/tx';
-import { CheckTxResponse } from '../types/responses/common/tx';
-import { BlockParams, BlockByHashParams, BlockResultsParams, BlockSearchParams } from '../types/requests/common/block';
-import { BlockchainParams } from '../types/requests/common/blockchain';
-import { ConsensusParamsParams } from '../types/requests/common/consensus';
-import { HeaderParams, HeaderByHashParams } from '../types/requests/common/block';
-import { AbciQueryParams } from '../types/requests/common/abci';
-import { CommitParams } from '../types/requests/common/commit';
-import { ValidatorsParams } from '../types/requests/common/validators';
-import { BroadcastTxParams } from '../types/requests/common/tx';
-import { GenesisChunkedParams } from '../types/requests/common/genesis-chunked';
-import { ICosmosProtocolAdapter } from '../adapters/base';
+} from '../types/responses/common/broadcast-tx-commit/index.js';
+import { BlockResultsResponse as BlockResults } from '../types/responses/common/block/block-results-response.js';
+import { TxData } from '../types/responses/common/block/tx-data.js';
+import { CheckTxParams, TxParams, TxSearchParams, UnconfirmedTxsParams } from '../types/requests/common/tx/index.js';
+import { CheckTxResponse } from '../types/responses/common/tx/index.js';
+import { BlockParams, BlockByHashParams, BlockResultsParams, BlockSearchParams } from '../types/requests/common/block/index.js';
+import { BlockchainParams } from '../types/requests/common/blockchain.js';
+import { ConsensusParamsParams } from '../types/requests/common/consensus/index.js';
+import { HeaderParams, HeaderByHashParams } from '../types/requests/common/block/index.js';
+import { AbciQueryParams } from '../types/requests/common/abci/index.js';
+import { CommitParams } from '../types/requests/common/commit/index.js';
+import { ValidatorsParams } from '../types/requests/common/validators/index.js';
+import { BroadcastTxParams } from '../types/requests/common/tx/index.js';
+import { GenesisChunkedParams } from '../types/requests/common/genesis-chunked/index.js';
+import { ICosmosProtocolAdapter } from '../adapters/base.js';
 import { BaseAccount, getAccount } from '@interchainjs/cosmos-types';
-import { accountFromAny, type PubkeyDecoderMap } from '../utils';
+import { accountFromAny, type PubkeyDecoderMap } from '../utils/index.js';
 import { encodePubkey } from '@interchainjs/pubkey';
-import { EncodedMessage } from '../signers';
+import { EncodedMessage } from '../signers/index.js';
 
 
 

@@ -2,9 +2,9 @@
  * ConsensusParamsParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
-import { EncodedConsensusParamsParams } from './encoded-consensus-params-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
+import { EncodedConsensusParamsParams } from './encoded-consensus-params-params.js';
 
 export interface ConsensusParamsParams {
   readonly height?: number;

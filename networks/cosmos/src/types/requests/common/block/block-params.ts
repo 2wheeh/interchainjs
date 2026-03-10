@@ -2,9 +2,9 @@
  * Block request parameters
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber } from '../../../codec/converters';
-import { EncodedBlockParams } from './encoded-block-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber } from '../../../codec/converters.js';
+import { EncodedBlockParams } from './encoded-block-params.js';
 
 export interface BlockParams {
   readonly height?: number;

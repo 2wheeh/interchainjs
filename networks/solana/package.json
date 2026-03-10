@@ -30,7 +30,7 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "makage build",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "dev": "tsc --watch",
     "starship:start": "npx @starship-ci/cli@3.14.1 start --config starship/configs/config.yaml && bash starship/port-forward.sh",
@@ -38,13 +38,13 @@
     "starship:all": "pnpm starship:start",
     "starship:clean": "pnpm starship:stop",
     "starship:test": "jest --config ./jest.starship.config.js --verbose --bail",
-    "test": "jest",
+    "test": "vitest run",
     "test:keypair": "jest starship/__tests__/keypair.test.ts",
     "test:token": "jest starship/__tests__/token.test.ts",
     "test:ws": "jest starship/__tests__/websocket.test.ts",
     "test:integration": "jest starship/__tests__/integration.test.ts",
     "test:spl": "jest starship/__tests__/spl.test.ts",
-    "prepack": "makage build"
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "keywords": [
     "solana",
@@ -74,5 +74,6 @@
     "makage": "^0.1.12",
     "ts-jest": "^29.4.0",
     "typescript": "^5.8.3"
-  }
+  },
+  "type": "module"
 }

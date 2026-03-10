@@ -2,11 +2,11 @@
  * SignedHeader type and creator
  */
 
-import { createCodec } from '../../../codec';
+import { createCodec } from '../../../codec/index.js';
 
 // Import nested types
-import { BlockHeader, BlockHeaderCodec } from '../header/block-header';
-import { Commit, CommitCodec } from '../commit/commit';
+import { BlockHeader, BlockHeaderCodec } from '../header/block-header.js';
+import { Commit, CommitCodec } from '../commit/commit.js';
 
 export interface SignedHeader {
   readonly header?: BlockHeader;

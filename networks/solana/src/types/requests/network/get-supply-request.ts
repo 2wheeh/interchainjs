@@ -2,7 +2,7 @@
  * Request parameters for getSupply RPC method
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base';
+import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base.js';
 
 /**
  * Request parameters for getSupply RPC method

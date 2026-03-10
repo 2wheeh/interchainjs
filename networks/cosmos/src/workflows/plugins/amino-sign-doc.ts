@@ -3,11 +3,11 @@ import {
   CosmosAminoDoc,
   CosmosMessage,
   AminoMessage
-} from '../../signers/types';
-import { CosmosWorkflowBuilderContext } from '../context';
+} from '../../signers/types.js';
+import { CosmosWorkflowBuilderContext } from '../context.js';
 import { fromUtf8 } from '@interchainjs/utils';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
-import { FEE_CALCULATION_STAGING_KEYS } from './fee-calculation';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
+import { FEE_CALCULATION_STAGING_KEYS } from './fee-calculation.js';
 
 /**
  * Staging keys created by AminoSignDocPlugin

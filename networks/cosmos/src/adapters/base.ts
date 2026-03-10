@@ -1,62 +1,62 @@
 import { apiToNumber as encApiToNumber, apiToBigInt as encApiToBigInt, maybeFromBase64 as encMaybeFromBase64, safeFromBase64 as encSafeFromBase64, maybeFromHex as encMaybeFromHex } from '@interchainjs/encoding';
 import { snakeToCamel, snakeCaseRecursive } from '@interchainjs/utils';
-import { RpcMethod, ProtocolVersion, ProtocolInfo, ProtocolCapabilities } from '../types/protocol';
+import { RpcMethod, ProtocolVersion, ProtocolInfo, ProtocolCapabilities } from '../types/protocol.js';
 import {
   AbciInfoResponse
-} from '../types/responses/common/abci/abci-info-response';
+} from '../types/responses/common/abci/abci-info-response.js';
 import {
   AbciQueryResponse
-} from '../types/responses/common/abci/abci-query-response';
-import { createAbciInfoResponse } from '../types/responses/common/abci/abci-info-response';
-import { createAbciQueryResponse } from '../types/responses/common/abci/abci-query-response';
+} from '../types/responses/common/abci/abci-query-response.js';
+import { createAbciInfoResponse } from '../types/responses/common/abci/abci-info-response.js';
+import { createAbciQueryResponse } from '../types/responses/common/abci/abci-query-response.js';
 import {
   CommitResponse,
   createCommitResponse
-} from '../types/responses/common/commit';
+} from '../types/responses/common/commit/index.js';
 import {
   HealthResponse,
   createHealthResponse
-} from '../types/responses/common/health';
+} from '../types/responses/common/health/index.js';
 import {
   NumUnconfirmedTxsResponse,
   createNumUnconfirmedTxsResponse
-} from '../types/responses/common/num-unconfirmed-txs';
+} from '../types/responses/common/num-unconfirmed-txs/index.js';
 import {
   StatusResponse,
   createStatusResponse
-} from '../types/responses/common/status';
+} from '../types/responses/common/status/index.js';
 import {
   NetInfoResponse,
   createNetInfoResponse
-} from '../types/responses/common/net-info';
+} from '../types/responses/common/net-info/index.js';
 import {
   GenesisChunkedResponse,
   createGenesisChunkedResponse
-} from '../types/responses/common/genesis-chunked';
+} from '../types/responses/common/genesis-chunked/index.js';
 import {
   GenesisResponse,
   createGenesisResponse
-} from '../types/responses/common/genesis';
+} from '../types/responses/common/genesis/index.js';
 import {
   HeaderResponse,
   createHeaderResponse
-} from '../types/responses/common/header';
+} from '../types/responses/common/header/index.js';
 import {
   ConsensusParamsResponse,
   createConsensusParamsResponse
-} from '../types/responses/common/consensus-params';
+} from '../types/responses/common/consensus-params/index.js';
 import {
   ConsensusStateResponse,
   createConsensusStateResponse
-} from '../types/responses/common/consensus-state';
+} from '../types/responses/common/consensus-state/index.js';
 import {
   ConsensusStateDumpResponse,
   createConsensusStateDumpResponse
-} from '../types/responses/common/consensus';
+} from '../types/responses/common/consensus/index.js';
 import {
   ValidatorsResponse,
   createValidatorsResponse
-} from '../types/responses/common/validators';
+} from '../types/responses/common/validators/index.js';
 import {
   BlockResponse,
   createBlockResponse,
@@ -64,22 +64,22 @@ import {
   createBlockchainResponse,
   BlockResultsResponse,
   createBlockResultsResponse
-} from '../types/responses/common/block';
+} from '../types/responses/common/block/index.js';
 import {
   AbciQueryParams,
   EncodedAbciQueryParams,
   encodeAbciQueryParams
-} from '../types/requests/common/abci';
+} from '../types/requests/common/abci/index.js';
 import {
   CommitParams,
   EncodedCommitParams,
   encodeCommitParams
-} from '../types/requests/common/commit';
+} from '../types/requests/common/commit/index.js';
 import {
   GenesisChunkedParams,
   EncodedGenesisChunkedParams,
   encodeGenesisChunkedParams
-} from '../types/requests/common/genesis-chunked';
+} from '../types/requests/common/genesis-chunked/index.js';
 import {
   BlockParams,
   EncodedBlockParams,
@@ -99,59 +99,59 @@ import {
   HeaderByHashParams,
   EncodedHeaderByHashParams,
   encodeHeaderByHashParams
-} from '../types/requests/common/block';
+} from '../types/requests/common/block/index.js';
 import {
   BlockchainParams,
   EncodedBlockchainParams,
   encodeBlockchainParams
-} from '../types/requests/common/blockchain';
+} from '../types/requests/common/blockchain.js';
 import {
   TxResponse,
   createTxResponse
-} from '../types/responses/common/tx';
+} from '../types/responses/common/tx/index.js';
 import {
   TxSearchResponse,
   createTxSearchResponse
-} from '../types/responses/common/tx-search';
+} from '../types/responses/common/tx-search/index.js';
 import {
   UnconfirmedTxsResponse,
   createUnconfirmedTxsResponse
-} from '../types/responses/common/unconfirmed-txs';
+} from '../types/responses/common/unconfirmed-txs/index.js';
 import {
   BlockSearchResponse,
   createBlockSearchResponse
-} from '../types/responses/common/block-search';
+} from '../types/responses/common/block-search/index.js';
 import {
   BroadcastTxSyncResponse,
   createBroadcastTxSyncResponse
-} from '../types/responses/common/broadcast-tx-sync';
+} from '../types/responses/common/broadcast-tx-sync/index.js';
 import {
   BroadcastTxAsyncResponse,
   createBroadcastTxAsyncResponse
-} from '../types/responses/common/broadcast-tx-async';
+} from '../types/responses/common/broadcast-tx-async/index.js';
 import {
   BroadcastTxCommitResponse,
   createBroadcastTxCommitResponse
-} from '../types/responses/common/broadcast-tx-commit';
+} from '../types/responses/common/broadcast-tx-commit/index.js';
 import {
   CheckTxResponse,
   createCheckTxResponse
-} from '../types/responses/common/tx';
+} from '../types/responses/common/tx/index.js';
 import {
   ValidatorsParams,
   EncodedValidatorsParams,
   encodeValidatorsParams
-} from '../types/requests/common/validators';
+} from '../types/requests/common/validators/index.js';
 import {
   ConsensusParamsParams,
   EncodedConsensusParamsParams,
   encodeConsensusParamsParams
-} from '../types/requests/common/consensus';
+} from '../types/requests/common/consensus/index.js';
 import {
   ConsensusStateParams,
   EncodedConsensusStateParams,
   encodeConsensusStateParams
-} from '../types/requests/common/consensus-state';
+} from '../types/requests/common/consensus-state/index.js';
 import {
   CheckTxParams,
   EncodedCheckTxParams,
@@ -165,14 +165,14 @@ import {
   UnconfirmedTxsParams,
   EncodedUnconfirmedTxsParams,
   encodeUnconfirmedTxsParams
-} from '../types/requests/common/tx';
+} from '../types/requests/common/tx/index.js';
 
 // Import broadcast types from the common tx module
 import {
   BroadcastTxParams,
   EncodedBroadcastTxParams,
   encodeBroadcastTxParams
-} from '../types/requests/common/tx';
+} from '../types/requests/common/tx/index.js';
 
 
 

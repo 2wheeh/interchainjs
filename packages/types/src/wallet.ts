@@ -1,4 +1,4 @@
-import { ICryptoBytes } from './auth';
+import { ICryptoBytes } from './auth.js';
 
 /**
  * BaseWalletAccount is a base class for wallet account

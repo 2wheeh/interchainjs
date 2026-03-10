@@ -2,7 +2,7 @@
  * VersionResponse type for Solana getVersion RPC method
  */
 
-import { createCodec, ensureString, ensureNumber } from '../../codec';
+import { createCodec, ensureString, ensureNumber } from '../../codec/index.js';
 
 export interface VersionResponse {
   readonly 'solana-core': string;

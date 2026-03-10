@@ -1,3 +1,4 @@
+import { vi } from 'vitest';
 /**
  * Tests for Solana client factory
  */
@@ -6,12 +7,12 @@ import { SolanaClientFactory, createSolanaQueryClient } from '../client-factory'
 import { SolanaProtocolVersion } from '../types/protocol';
 
 // Mock HttpRpcClient
-jest.mock('@interchainjs/utils', () => ({
-  HttpRpcClient: jest.fn().mockImplementation((endpoint, options) => ({
+vi.mock('@interchainjs/utils', () => ({
+  HttpRpcClient: vi.fn().mockImplementation((endpoint, options) => ({
     endpoint: typeof endpoint === 'string' ? endpoint : endpoint.url,
-    connect: jest.fn(),
-    disconnect: jest.fn(),
-    call: jest.fn().mockResolvedValue({
+    connect: vi.fn(),
+    disconnect: vi.fn(),
+    call: vi.fn().mockResolvedValue({
       'solana-core': '1.18.22',
       'feature-set': 2891131721
     })
@@ -22,7 +23,7 @@ describe('SolanaClientFactory', () => {
   const testEndpoint = 'https://api.mainnet-beta.solana.com';
 
   beforeEach(() => {
-    jest.clearAllMocks();
+    vi.clearAllMocks();
   });
 
   describe('createQueryClient', () => {

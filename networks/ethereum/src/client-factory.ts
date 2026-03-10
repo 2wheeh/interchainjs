@@ -1,9 +1,9 @@
 // networks/ethereum/src/client-factory.ts
 
 import { HttpRpcClient, WebSocketRpcClient, HttpEndpoint, WebSocketEndpoint, ReconnectOptions } from '@interchainjs/utils';
-import { EthereumQueryClient } from './query';
-import { EthereumAdapter } from './adapters';
-import { IEthereumQueryClient } from './types/ethereum-client-interfaces';
+import { EthereumQueryClient } from './query/index.js';
+import { EthereumAdapter } from './adapters/index.js';
+import { IEthereumQueryClient } from './types/ethereum-client-interfaces.js';
 
 export interface ClientOptions {
   timeout?: number;

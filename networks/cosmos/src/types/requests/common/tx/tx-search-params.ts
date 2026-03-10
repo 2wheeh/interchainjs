@@ -2,9 +2,9 @@
  * TxSearchParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
-import { ensureString, ensureBoolean, ensureNumber } from '../../../codec/converters';
-import { EncodedTxSearchParams } from './encoded-tx-search-params';
+import { createCodec } from '../../../codec/index.js';
+import { ensureString, ensureBoolean, ensureNumber } from '../../../codec/converters.js';
+import { EncodedTxSearchParams } from './encoded-tx-search-params.js';
 
 export interface TxSearchParams {
   readonly query: string;

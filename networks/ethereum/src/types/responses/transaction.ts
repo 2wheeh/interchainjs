@@ -1,6 +1,6 @@
 // networks/ethereum/src/types/responses/transaction.ts
 
-import { AccessListEntry } from '../requests/transaction-params';
+import { AccessListEntry } from '../requests/transaction-params.js';
 
 /**
  * Ethereum transaction structure

@@ -2,8 +2,8 @@
  * HeightVoteSet type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureString, createArrayConverter } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureString, createArrayConverter } from '../../../codec/converters.js';
 
 export interface VoteSet {
   readonly round: number;

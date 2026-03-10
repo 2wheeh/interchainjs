@@ -1,11 +1,11 @@
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { CosmosWorkflowBuilderContext } from '../context';
+import { CosmosWorkflowBuilderContext } from '../context.js';
 import { SignDoc } from '@interchainjs/cosmos-types';
 import { BaseCryptoBytes } from '@interchainjs/utils';
 import { fromBase64 } from '@interchainjs/encoding';
-import { CosmosDirectDoc, CosmosAminoDoc, CosmosSignerConfig } from '../../signers/types';
-import { DIRECT_SIGN_DOC_STAGING_KEYS } from './direct-sign-doc';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
+import { CosmosDirectDoc, CosmosAminoDoc, CosmosSignerConfig } from '../../signers/types.js';
+import { DIRECT_SIGN_DOC_STAGING_KEYS } from './direct-sign-doc.js';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
 import { resolveHashFunction, resolveSignatureFormat } from '@interchainjs/auth';
 
 /**

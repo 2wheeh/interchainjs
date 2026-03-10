@@ -1,4 +1,4 @@
-import { fromBase64, fromHex } from './index';
+import { fromBase64, fromHex } from './index.js';
 
 export function apiToNumber(value: string | number | undefined | null): number {
   if (value === undefined || value === null) return 0;

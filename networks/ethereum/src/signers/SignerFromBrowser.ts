@@ -1,8 +1,8 @@
 import { keccak256 } from 'ethereum-cryptography/keccak';
 import { bytesToHex, hexToBytes, utf8ToBytes } from 'ethereum-cryptography/utils';
-import type { TransactionReceipt } from '../types/responses/receipt';
-import type { TransactionParams } from '../types/requests/transaction-params';
-import type { AbiFunctionItem } from '../utils/ContractEncoder';
+import type { TransactionReceipt } from '../types/responses/receipt.js';
+import type { TransactionParams } from '../types/requests/transaction-params.js';
+import type { AbiFunctionItem } from '../utils/ContractEncoder.js';
 
 /**
  * Minimal EIP-1193 provider interface (MetaMask, etc.)

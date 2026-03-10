@@ -2,8 +2,8 @@
  * CheckTxResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBigInt } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBigInt } from '../../../codec/converters.js';
 import { fromBase64 } from '@interchainjs/encoding';
 
 // Types

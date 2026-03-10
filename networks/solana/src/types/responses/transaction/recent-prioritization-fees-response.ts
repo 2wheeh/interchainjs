@@ -2,8 +2,8 @@
  * Recent Prioritization Fees response
  */
 
-import { createCodec, BaseCodec } from '../../codec';
-import { ensureNumber } from '../../codec/converters';
+import { createCodec, BaseCodec } from '../../codec/index.js';
+import { ensureNumber } from '../../codec/converters.js';
 
 export interface PrioritizationFeeItem {
   slot: number;

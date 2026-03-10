@@ -2,7 +2,7 @@
  * Request for minimumLedgerSlot (no parameters)
  */
 
-import { BaseSolanaRequest } from '../base';
+import { BaseSolanaRequest } from '../base.js';
 
 export interface MinimumLedgerSlotRequest extends BaseSolanaRequest {}
 export type EncodedMinimumLedgerSlotRequest = [];

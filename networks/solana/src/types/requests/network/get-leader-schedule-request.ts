@@ -2,7 +2,7 @@
  * Request for getLeaderSchedule
  */
 
-import { BaseSolanaRequest, SolanaCommitment } from '../base';
+import { BaseSolanaRequest, SolanaCommitment } from '../base.js';
 
 export interface GetLeaderScheduleOptions {
   commitment?: SolanaCommitment;

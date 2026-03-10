@@ -3,7 +3,7 @@ import { ICosmosWalletConfig } from '@interchainjs/cosmos';
 import { Secp256k1HDWallet } from '@interchainjs/cosmos';
 import * as bip39 from 'bip39';
 import { PrivateKey } from '@interchainjs/auth';
-import { createInjectiveEthConfig } from '../auth/config';
+import { createInjectiveEthConfig } from '../auth/config.js';
 import deepmerge from 'deepmerge';
 
 /**

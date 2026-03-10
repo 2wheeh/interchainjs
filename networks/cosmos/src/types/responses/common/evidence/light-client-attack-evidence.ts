@@ -2,12 +2,12 @@
  * LightClientAttackEvidence type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { apiToNumber, timestampToDate, createArrayConverter } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { apiToNumber, timestampToDate, createArrayConverter } from '../../../codec/converters.js';
 
 // Import nested types
-import { LightBlock, LightBlockCodec } from './light-block';
-import { Validator, ValidatorCodec } from './validator';
+import { LightBlock, LightBlockCodec } from './light-block.js';
+import { Validator, ValidatorCodec } from './validator.js';
 
 export interface LightClientAttackEvidence {
   readonly conflictingBlock?: LightBlock;

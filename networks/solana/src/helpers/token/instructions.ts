@@ -1,10 +1,10 @@
-import { PublicKey, TransactionInstruction } from '../../types';
+import { PublicKey, TransactionInstruction } from '../../types/index.js';
 import {
   TOKEN_PROGRAM_ID,
   TokenInstruction,
   AuthorityType,
   SYSVAR_RENT
-} from './constants';
+} from './constants.js';
 import {
   TransferParams,
   TransferCheckedParams,
@@ -14,7 +14,7 @@ import {
   BurnCheckedParams,
   ApproveParams,
   ApproveCheckedParams
-} from './types';
+} from './types.js';
 
 const enum Sizes {
   U64 = 8

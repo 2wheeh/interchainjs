@@ -5,11 +5,11 @@ import {
   IEIP1559EthereumSigner,
   EIP1559TransactionSignArgs,
   EthereumSignArgs
-} from './types';
-import { BaseEthereumSigner } from './base-signer';
-import { TransactionParams } from '../types/requests';
-import { EIP1559Workflow } from '../workflows/eip1559-workflow';
-import { mergeEthereumSignerOptions } from './config';
+} from './types.js';
+import { BaseEthereumSigner } from './base-signer.js';
+import { TransactionParams } from '../types/requests/index.js';
+import { EIP1559Workflow } from '../workflows/eip1559-workflow.js';
+import { mergeEthereumSignerOptions } from './config.js';
 
 /**
  * EIP-1559 Ethereum signer for modern transactions

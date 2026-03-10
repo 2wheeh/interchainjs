@@ -1,8 +1,8 @@
 import { AuthInfo, SignerInfo, Fee } from '@interchainjs/cosmos-types';
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { CosmosWorkflowBuilderContext } from '../context';
-import { SIGNER_INFO_STAGING_KEYS } from './signer-info';
-import { FEE_CALCULATION_STAGING_KEYS } from './fee-calculation';
+import { CosmosWorkflowBuilderContext } from '../context.js';
+import { SIGNER_INFO_STAGING_KEYS } from './signer-info.js';
+import { FEE_CALCULATION_STAGING_KEYS } from './fee-calculation.js';
 
 /**
  * Staging keys created by AuthInfoPlugin

@@ -30,11 +30,11 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "makage build",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "lint": "eslint . --fix",
-    "test": "jest --config ./jest.config.js --verbose --bail",
-    "prepack": "makage build"
+    "test": "vitest run",
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "dependencies": {
     "@interchainjs/crypto": "workspace:*",
@@ -58,5 +58,6 @@
     "secp256k1",
     "ed25519",
     "wallet"
-  ]
+  ],
+  "type": "module"
 }

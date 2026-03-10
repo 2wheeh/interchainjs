@@ -2,7 +2,7 @@
  * GetTransactionCount request types and encoder
  */
 
-import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base';
+import { BaseSolanaRequest, SolanaCommitmentOptions } from '../base.js';
 
 export interface GetTransactionCountRequest extends BaseSolanaRequest<GetTransactionCountOptions> {}
 

@@ -2,8 +2,8 @@
  * Solana 1.18 adapter implementation
  */
 
-import { BaseSolanaAdapter } from './base';
-import { SolanaRpcMethod, SolanaProtocolVersion, SolanaProtocolCapabilities } from '../types/protocol';
+import { BaseSolanaAdapter } from './base.js';
+import { SolanaRpcMethod, SolanaProtocolVersion, SolanaProtocolCapabilities } from '../types/protocol.js';
 
 export class Solana118Adapter extends BaseSolanaAdapter {
   constructor() {

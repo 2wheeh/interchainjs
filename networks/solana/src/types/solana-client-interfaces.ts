@@ -56,7 +56,7 @@ import {
   GetBlocksWithLimitRequest,
   IsBlockhashValidRequest,
   GetRecentPrioritizationFeesRequest
-} from './requests';
+} from './requests/index.js';
 import {
   VersionResponse,
   SupplyResponse,
@@ -101,8 +101,8 @@ import {
   BlockCommitmentResponse,
   BlockProductionResponse,
   RecentPrioritizationFeesResponse
-} from './responses';
-import { SolanaProtocolInfo } from './protocol';
+} from './responses/index.js';
+import { SolanaProtocolInfo } from './protocol.js';
 
 export interface ISolanaQueryClient extends IQueryClient {
   // Protocol info

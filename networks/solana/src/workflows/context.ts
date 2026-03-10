@@ -1,5 +1,5 @@
 import { WorkflowBuilderContext, IWorkflowBuilderContext } from '@interchainjs/types';
-import { ISolanaSigner } from '../signers/types';
+import { ISolanaSigner } from '../signers/types.js';
 
 /**
  * Workflow builder context interface for Solana

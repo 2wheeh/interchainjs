@@ -2,7 +2,7 @@
  * CheckTxParams type and encoder
  */
 
-import { createCodec } from '../../../codec';
+import { createCodec } from '../../../codec/index.js';
 
 // Types
 export interface CheckTxParams {

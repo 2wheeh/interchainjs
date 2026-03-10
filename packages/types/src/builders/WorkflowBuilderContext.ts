@@ -1,4 +1,4 @@
-import { IWorkflowBuilderContext } from "./IWorkflowBuilderContext";
+import { IWorkflowBuilderContext } from "./IWorkflowBuilderContext.js";
 
 /**
  * Default staging key for final results

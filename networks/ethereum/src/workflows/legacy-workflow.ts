@@ -1,5 +1,5 @@
-import { EthereumWorkflowBuilder, EthereumWorkflowBuilderOptions } from './ethereum-workflow-builder';
-import { IEthereumSigner, EthereumSignArgs, EthereumSignedTransaction } from '../signers/types';
+import { EthereumWorkflowBuilder, EthereumWorkflowBuilderOptions } from './ethereum-workflow-builder.js';
+import { IEthereumSigner, EthereumSignArgs, EthereumSignedTransaction } from '../signers/types.js';
 
 /**
  * Legacy workflow for Ethereum transactions

@@ -2,13 +2,13 @@
  * StatusResponse type and creator
  */
 
-import { createCodec } from '../../../codec';
-import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes } from '../../../codec/converters';
+import { createCodec } from '../../../codec/index.js';
+import { ensureNumber, ensureBigInt, ensureBoolean, ensureBytes, ensureDate, base64ToBytes } from '../../../codec/converters.js';
 
 // Import dependencies from same module
-import { NodeInfo, NodeInfoCodec } from './node-info';
-import { SyncInfo, SyncInfoCodec } from './sync-info';
-import { Validator, ValidatorCodec } from './validator';
+import { NodeInfo, NodeInfoCodec } from './node-info.js';
+import { SyncInfo, SyncInfoCodec } from './sync-info.js';
+import { Validator, ValidatorCodec } from './validator.js';
 
 export interface StatusResponse {
   readonly nodeInfo: NodeInfo;

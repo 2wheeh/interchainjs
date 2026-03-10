@@ -1,6 +1,6 @@
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { SolanaSignArgs } from '../../signers/types';
-import { SolanaWorkflowBuilderContext } from '../context';
+import { SolanaSignArgs } from '../../signers/types.js';
+import { SolanaWorkflowBuilderContext } from '../context.js';
 
 // Staging keys for input validation plugin
 export const INPUT_VALIDATION_STAGING_KEYS = {

@@ -1,10 +1,10 @@
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { EthereumWorkflowBuilderContext } from '../context';
-import { TransactionParams } from '../../types/requests';
+import { EthereumWorkflowBuilderContext } from '../context.js';
+import { TransactionParams } from '../../types/requests/index.js';
 import { hexToBytes } from 'ethereum-cryptography/utils';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
-import { SIGNER_INFO_STAGING_KEYS } from './signer-info';
-import { TRANSACTION_BUILDING_STAGING_KEYS } from './transaction-building';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
+import { SIGNER_INFO_STAGING_KEYS } from './signer-info.js';
+import { TRANSACTION_BUILDING_STAGING_KEYS } from './transaction-building.js';
 
 export interface LegacyTransactionBuildingParams {
   transaction: TransactionParams;

@@ -1,6 +1,6 @@
 // networks/ethereum/src/types/requests/block-params.ts
 
-import { BlockTag } from '../protocol';
+import { BlockTag } from '../protocol.js';
 
 /**
  * Parameters for getting a block by number

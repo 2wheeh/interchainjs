@@ -2,7 +2,7 @@
  * Response type for getClusterNodes RPC method
  */
 
-import { createCodec, ensureNumber } from '../../codec';
+import { createCodec, ensureNumber } from '../../codec/index.js';
 
 export interface ClusterNodeInfo {
   pubkey: string;

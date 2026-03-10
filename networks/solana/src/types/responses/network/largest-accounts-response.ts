@@ -2,8 +2,8 @@
  * Response types for getLargestAccounts RPC method
  */
 
-import { BaseCodec, createCodec } from '../../codec/base';
-import { apiToBigInt, ensureNumber } from '../../codec/converters';
+import { BaseCodec, createCodec } from '../../codec/base.js';
+import { apiToBigInt, ensureNumber } from '../../codec/converters.js';
 
 /**
  * Individual account entry in the largest accounts response

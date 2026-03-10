@@ -1,6 +1,6 @@
 // networks/ethereum/src/adapters/ethereum-adapter.ts
 
-import { IEthereumProtocolAdapter } from './base';
+import { IEthereumProtocolAdapter } from './base.js';
 import {
   EthereumBlock,
   EthereumTransaction,
@@ -8,7 +8,7 @@ import {
   Log,
   FeeHistory,
   SyncStatus
-} from '../types/responses';
+} from '../types/responses/index.js';
 import {
   BlockByNumberParams,
   BlockByHashParams,
@@ -17,13 +17,13 @@ import {
   EstimateGasParams,
   LogFilter,
   FeeHistoryParams
-} from '../types/requests';
+} from '../types/requests/index.js';
 import {
   ProtocolInfo,
   EthereumRpcMethod,
   EthereumCapability,
   DEFAULT_ETHEREUM_PROTOCOL_INFO
-} from '../types/protocol';
+} from '../types/protocol.js';
 import {
   normalizeBlockTag,
   normalizeAddress,
@@ -33,7 +33,7 @@ import {
   ensureString,
   ensureNumber,
   ensureBoolean
-} from '../types/codec';
+} from '../types/codec/index.js';
 
 /**
  * Ethereum protocol adapter implementation

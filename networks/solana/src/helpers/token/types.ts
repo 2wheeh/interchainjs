@@ -1,5 +1,5 @@
-import { PublicKey } from '../../types';
-import { TokenAccountState } from './constants';
+import { PublicKey } from '../../types/index.js';
+import { TokenAccountState } from './constants.js';
 
 export interface TokenMint {
   mintAuthority: PublicKey | null;

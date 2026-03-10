@@ -1,9 +1,9 @@
 import { BaseWorkflowBuilderPlugin } from '@interchainjs/types';
-import { Transaction } from '../../transaction';
-import { PublicKey } from '../../types';
-import { SolanaSignArgs, ISolanaSigner } from '../../signers/types';
-import { SolanaWorkflowBuilderContext } from '../context';
-import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation';
+import { Transaction } from '../../transaction.js';
+import { PublicKey } from '../../types/index.js';
+import { SolanaSignArgs, ISolanaSigner } from '../../signers/types.js';
+import { SolanaWorkflowBuilderContext } from '../context.js';
+import { INPUT_VALIDATION_STAGING_KEYS } from './input-validation.js';
 
 // Staging keys for transaction building plugin
 export const TRANSACTION_BUILDING_STAGING_KEYS = {
