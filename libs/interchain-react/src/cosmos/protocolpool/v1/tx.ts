@@ -1,9 +1,9 @@
-import { Coin, CoinAmino } from "../../base/v1beta1/coin";
-import { Timestamp } from "../../../google/protobuf/timestamp";
-import { Params, ParamsAmino } from "./types";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, toTimestamp, fromTimestamp } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Coin, CoinAmino } from "../../base/v1beta1/coin.js";
+import { Timestamp } from "../../../google/protobuf/timestamp.js";
+import { Params, ParamsAmino } from "./types.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, toTimestamp, fromTimestamp } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 import { Decimal } from "@interchainjs/math";
 /**
  * MsgFundCommunityPool allows an account to directly

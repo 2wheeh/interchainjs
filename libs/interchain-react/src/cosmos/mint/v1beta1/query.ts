@@ -1,7 +1,7 @@
-import { Params, ParamsAmino } from "./mint";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino } from "./mint.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryParamsRequest is the request type for the Query/Params RPC method.
  * @name QueryParamsRequest

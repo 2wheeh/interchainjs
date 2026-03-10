@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgLoadTest } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgLoadTest } from "./tx.js";
 /**
  * LoadTest defines a method for executing a sequence of load test operations.
  * @name loadTest

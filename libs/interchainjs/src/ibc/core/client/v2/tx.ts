@@ -1,7 +1,7 @@
-import { Config, ConfigAmino } from "./config";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers";
-import { GlobalDecoderRegistry } from "../../../../registry";
+import { Config, ConfigAmino } from "./config.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
 /**
  * MsgRegisterCounterparty defines a message to register a counterparty on a client
  * @name MsgRegisterCounterparty

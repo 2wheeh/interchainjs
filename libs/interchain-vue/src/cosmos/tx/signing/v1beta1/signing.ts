@@ -1,8 +1,8 @@
-import { CompactBitArray, CompactBitArrayAmino } from "../../../crypto/multisig/v1beta1/multisig";
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial, isSet, bytesFromBase64, base64FromBytes } from "../../../../helpers";
-import { GlobalDecoderRegistry } from "../../../../registry";
+import { CompactBitArray, CompactBitArrayAmino } from "../../../crypto/multisig/v1beta1/multisig.js";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial, isSet, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
 /**
  * SignMode represents a signing mode with its own security guarantees.
  * 

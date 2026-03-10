@@ -1,8 +1,8 @@
-import { AssetPair, AssetPairAmino, PriceAttestation, PriceAttestationAmino, Params, ParamsAmino } from "./oracle";
-import { BinaryReader, BinaryWriter } from "../../../binary";
+import { AssetPair, AssetPairAmino, PriceAttestation, PriceAttestationAmino, Params, ParamsAmino } from "./oracle.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
 import { Decimal } from "@interchainjs/math";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * MsgRelayProviderPrice defines a SDK message for setting a price through the
  * provider oracle.

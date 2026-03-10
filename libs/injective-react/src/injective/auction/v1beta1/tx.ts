@@ -1,8 +1,8 @@
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { Params, ParamsAmino } from "./auction";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { Params, ParamsAmino } from "./auction.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * Bid defines a SDK message for placing a bid for an auction
  * @name MsgBid

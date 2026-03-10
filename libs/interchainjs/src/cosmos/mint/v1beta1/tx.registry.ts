@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgUpdateParams } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgUpdateParams } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/cosmos.mint.v1beta1.MsgUpdateParams", MsgUpdateParams]];
 export const MessageComposer = {
   encoded: {

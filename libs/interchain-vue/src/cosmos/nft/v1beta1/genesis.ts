@@ -1,7 +1,7 @@
-import { Class, ClassAmino, NFT, NFTAmino } from "./nft";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Class, ClassAmino, NFT, NFTAmino } from "./nft.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * GenesisState defines the nft module's genesis state.
  * @name GenesisState

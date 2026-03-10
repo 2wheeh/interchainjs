@@ -7,20 +7,20 @@
 
 
 
-import { getRpcClient } from './extern'
+import { getRpcClient } from './extern.js'
 import {
   isRpc,
   Rpc,
-} from './helpers'
+} from './helpers.js'
 import {
   ITxArgs,
   EndpointOrRpc,
-} from './helper-func-types'
-import { ISigningClient, isISigningClient } from "@interchainjs/cosmos/types/signing-client";
+} from './helper-func-types.js'
+import { ISigningClient, isISigningClient } from "@interchainjs/cosmos/types/signing-client.js";
 import {
   StdFee,
   DeliverTxResponse,
-} from './types'
+} from './types.js'
 import {
     useQuery,
     useQueryClient,
@@ -31,7 +31,7 @@ import {
 } from '@tanstack/vue-query';
 
 import { HttpEndpoint } from "@interchainjs/types";
-import { Rpc as ProtobufRpcClient } from "./helpers";
+import { Rpc as ProtobufRpcClient } from "./helpers.js";
 
 import {Ref} from 'vue'
 

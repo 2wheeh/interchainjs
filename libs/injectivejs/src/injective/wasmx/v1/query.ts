@@ -1,8 +1,8 @@
-import { Params, ParamsAmino, RegisteredContract, RegisteredContractAmino } from "./wasmx";
-import { GenesisState, GenesisStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino, RegisteredContract, RegisteredContractAmino } from "./wasmx.js";
+import { GenesisState, GenesisStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryWasmxParamsRequest is the request type for the Query/WasmxParams RPC
  * method.

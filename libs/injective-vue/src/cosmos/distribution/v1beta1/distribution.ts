@@ -1,8 +1,8 @@
-import { DecCoin, DecCoinAmino, Coin, CoinAmino } from "../../base/v1beta1/coin";
-import { BinaryReader, BinaryWriter } from "../../../binary";
+import { DecCoin, DecCoinAmino, Coin, CoinAmino } from "../../base/v1beta1/coin.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
 import { Decimal } from "@interchainjs/math";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * Params defines the set of params for the distribution module.
  * @name Params

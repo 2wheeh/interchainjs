@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgUpdateContract, MsgActivateContract, MsgDeactivateContract, MsgExecuteContractCompat, MsgUpdateParams, MsgRegisterContract } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgUpdateContract, MsgActivateContract, MsgDeactivateContract, MsgExecuteContractCompat, MsgUpdateParams, MsgRegisterContract } from "./tx.js";
 /**
  * @name updateRegistryContractParams
  * @package injective.wasmx.v1

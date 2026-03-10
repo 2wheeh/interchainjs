@@ -1,8 +1,8 @@
-import { PageRequest, PageResponse } from "../../base/query/v1beta1/pagination";
-import { Coin } from "../../base/v1beta1/coin";
-import { Params, Metadata, SendEnabled } from "./bank";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
+import { PageRequest, PageResponse } from "../../base/query/v1beta1/pagination.js";
+import { Coin } from "../../base/v1beta1/coin.js";
+import { Params, Metadata, SendEnabled } from "./bank.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * QueryBalanceRequest is the request type for the Query/Balance RPC method.
  * @name QueryBalanceRequest

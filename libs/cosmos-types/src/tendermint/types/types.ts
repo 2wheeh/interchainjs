@@ -1,9 +1,9 @@
-import { Proof } from "../crypto/proof";
-import { Consensus } from "../version/types";
-import { Timestamp } from "../../google/protobuf/timestamp";
-import { BlockIDFlag, ValidatorSet } from "./validator";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers";
+import { Proof } from "../crypto/proof.js";
+import { Consensus } from "../version/types.js";
+import { Timestamp } from "../../google/protobuf/timestamp.js";
+import { BlockIDFlag, ValidatorSet } from "./validator.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers.js";
 /** SignedMsgType is a type of signed message in the consensus. */
 export enum SignedMsgType {
   SIGNED_MSG_TYPE_UNKNOWN = 0,

@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../vue-query";
-import { QueryGrantsRequest, QueryGrantsResponse, QueryGranterGrantsRequest, QueryGranterGrantsResponse, QueryGranteeGrantsRequest, QueryGranteeGrantsResponse } from "./query";
-import { getGrants, getGranterGrants, getGranteeGrants } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../vue-query.js";
+import { QueryGrantsRequest, QueryGrantsResponse, QueryGranterGrantsRequest, QueryGranterGrantsResponse, QueryGranteeGrantsRequest, QueryGranteeGrantsResponse } from "./query.js";
+import { getGrants, getGranterGrants, getGranteeGrants } from "./query.rpc.func.js";
 /**
  * Returns list of `Authorization`, granted to the grantee by the granter.
  * @name useGetGrants

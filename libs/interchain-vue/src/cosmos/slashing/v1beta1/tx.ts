@@ -1,7 +1,7 @@
-import { Params, ParamsAmino } from "./slashing";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino } from "./slashing.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * MsgUnjail defines the Msg/Unjail request type
  * @name MsgUnjail

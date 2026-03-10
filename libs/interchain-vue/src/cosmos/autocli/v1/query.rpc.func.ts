@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../helper-func-types";
-import { AppOptionsRequest, AppOptionsResponse } from "./query";
+import { buildQuery } from "../../../helper-func-types.js";
+import { AppOptionsRequest, AppOptionsResponse } from "./query.js";
 /**
  * AppOptions returns the autocli options for all of the modules in an app.
  * @name getAppOptions

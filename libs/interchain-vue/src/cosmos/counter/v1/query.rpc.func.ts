@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../helper-func-types";
-import { QueryGetCountRequest, QueryGetCountResponse } from "./query";
+import { buildQuery } from "../../../helper-func-types.js";
+import { QueryGetCountRequest, QueryGetCountResponse } from "./query.js";
 /**
  * GetCount queries the parameters of x/Counter module.
  * @name getGetCount

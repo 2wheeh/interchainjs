@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../../react-query";
-import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx";
-import { registerCounterparty, updateClientConfig } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../../react-query.js";
+import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx.js";
+import { registerCounterparty, updateClientConfig } from "./tx.rpc.func.js";
 /**
  * RegisterCounterparty defines a rpc handler method for MsgRegisterCounterparty.
  * @name useRegisterCounterparty

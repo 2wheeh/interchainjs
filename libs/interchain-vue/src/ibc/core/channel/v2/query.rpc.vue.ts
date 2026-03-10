@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../../vue-query";
-import { QueryNextSequenceSendRequest, QueryNextSequenceSendResponse, QueryPacketCommitmentRequest, QueryPacketCommitmentResponse, QueryPacketCommitmentsRequest, QueryPacketCommitmentsResponse, QueryPacketAcknowledgementRequest, QueryPacketAcknowledgementResponse, QueryPacketAcknowledgementsRequest, QueryPacketAcknowledgementsResponse, QueryPacketReceiptRequest, QueryPacketReceiptResponse, QueryUnreceivedPacketsRequest, QueryUnreceivedPacketsResponse, QueryUnreceivedAcksRequest, QueryUnreceivedAcksResponse } from "./query";
-import { getNextSequenceSend, getPacketCommitment, getPacketCommitments, getPacketAcknowledgement, getPacketAcknowledgements, getPacketReceipt, getUnreceivedPackets, getUnreceivedAcks } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../../vue-query.js";
+import { QueryNextSequenceSendRequest, QueryNextSequenceSendResponse, QueryPacketCommitmentRequest, QueryPacketCommitmentResponse, QueryPacketCommitmentsRequest, QueryPacketCommitmentsResponse, QueryPacketAcknowledgementRequest, QueryPacketAcknowledgementResponse, QueryPacketAcknowledgementsRequest, QueryPacketAcknowledgementsResponse, QueryPacketReceiptRequest, QueryPacketReceiptResponse, QueryUnreceivedPacketsRequest, QueryUnreceivedPacketsResponse, QueryUnreceivedAcksRequest, QueryUnreceivedAcksResponse } from "./query.js";
+import { getNextSequenceSend, getPacketCommitment, getPacketCommitments, getPacketAcknowledgement, getPacketAcknowledgements, getPacketReceipt, getUnreceivedPackets, getUnreceivedAcks } from "./query.rpc.func.js";
 /**
  * NextSequenceSend returns the next send sequence for a given channel.
  * @name useGetNextSequenceSend

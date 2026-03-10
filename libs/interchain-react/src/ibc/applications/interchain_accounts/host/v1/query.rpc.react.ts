@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../../../react-query";
-import { QueryParamsRequest, QueryParamsResponse } from "./query";
-import { getParams } from "./query.rpc.func";
+import { buildUseQuery } from "../../../../../react-query.js";
+import { QueryParamsRequest, QueryParamsResponse } from "./query.js";
+import { getParams } from "./query.rpc.func.js";
 /**
  * Params queries all parameters of the ICA host submodule.
  * @name useGetParams

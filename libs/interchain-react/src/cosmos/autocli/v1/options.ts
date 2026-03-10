@@ -1,6 +1,6 @@
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial, isSet } from "../../../helpers";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial, isSet } from "../../../helpers.js";
 /**
  * ModuleOptions describes the CLI options for a Cosmos SDK module.
  * @name ModuleOptions

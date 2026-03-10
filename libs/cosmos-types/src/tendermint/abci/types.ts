@@ -1,10 +1,10 @@
-import { Timestamp } from "../../google/protobuf/timestamp";
-import { ConsensusParams } from "../types/params";
-import { ProofOps } from "../crypto/proof";
-import { PublicKey } from "../crypto/keys";
-import { BlockIDFlag } from "../types/validator";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers";
+import { Timestamp } from "../../google/protobuf/timestamp.js";
+import { ConsensusParams } from "../types/params.js";
+import { ProofOps } from "../crypto/proof.js";
+import { PublicKey } from "../crypto/keys.js";
+import { BlockIDFlag } from "../types/validator.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers.js";
 export enum CheckTxType {
   NEW = 0,
   RECHECK = 1,

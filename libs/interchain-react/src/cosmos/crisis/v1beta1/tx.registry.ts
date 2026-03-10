@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgVerifyInvariant, MsgUpdateParams } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgVerifyInvariant, MsgUpdateParams } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/cosmos.crisis.v1beta1.MsgVerifyInvariant", MsgVerifyInvariant], ["/cosmos.crisis.v1beta1.MsgUpdateParams", MsgUpdateParams]];
 export const MessageComposer = {
   encoded: {

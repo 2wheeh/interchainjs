@@ -1,7 +1,7 @@
-import { Params, ParamsAmino, QueryRequest, QueryRequestAmino } from "./host";
-import { BinaryReader, BinaryWriter } from "../../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../../helpers";
+import { Params, ParamsAmino, QueryRequest, QueryRequestAmino } from "./host.js";
+import { BinaryReader, BinaryWriter } from "../../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../../helpers.js";
 /**
  * MsgUpdateParams defines the payload for Msg/UpdateParams
  * @name MsgUpdateParams

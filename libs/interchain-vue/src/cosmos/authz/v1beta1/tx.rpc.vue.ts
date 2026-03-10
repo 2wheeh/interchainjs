@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgGrant, MsgExec, MsgRevoke } from "./tx";
-import { grant, exec, revoke } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgGrant, MsgExec, MsgRevoke } from "./tx.js";
+import { grant, exec, revoke } from "./tx.rpc.func.js";
 /**
  * Grant grants the provided authorization to the grantee on the granter's
  * account with the provided expiration time. If there is already a grant

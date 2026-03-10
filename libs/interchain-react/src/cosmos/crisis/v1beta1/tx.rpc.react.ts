@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgVerifyInvariant, MsgUpdateParams } from "./tx";
-import { verifyInvariant, updateParams } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgVerifyInvariant, MsgUpdateParams } from "./tx.js";
+import { verifyInvariant, updateParams } from "./tx.rpc.func.js";
 /**
  * VerifyInvariant defines a method to verify a particular invariant.
  * @name useVerifyInvariant

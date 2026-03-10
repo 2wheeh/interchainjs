@@ -1,7 +1,7 @@
-import { Params, ParamsAmino } from "./txfees";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Params, ParamsAmino } from "./txfees.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * @name GenesisState
  * @package injective.txfees.v1beta1

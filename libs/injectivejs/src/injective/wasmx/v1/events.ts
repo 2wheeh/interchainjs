@@ -1,6 +1,6 @@
-import { FundingMode } from "./proposal";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes, isSet } from "../../../helpers";
+import { FundingMode } from "./proposal.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes, isSet } from "../../../helpers.js";
 /**
  * @name EventContractExecution
  * @package injective.wasmx.v1

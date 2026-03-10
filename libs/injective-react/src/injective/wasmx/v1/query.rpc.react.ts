@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../react-query";
-import { QueryWasmxParamsRequest, QueryWasmxParamsResponse, QueryContractRegistrationInfoRequest, QueryContractRegistrationInfoResponse, QueryModuleStateRequest, QueryModuleStateResponse } from "./query";
-import { getWasmxParams, getContractRegistrationInfo, getWasmxModuleState } from "./query.rpc.func";
+import { buildUseQuery } from "../../../react-query.js";
+import { QueryWasmxParamsRequest, QueryWasmxParamsResponse, QueryContractRegistrationInfoRequest, QueryContractRegistrationInfoResponse, QueryModuleStateRequest, QueryModuleStateResponse } from "./query.js";
+import { getWasmxParams, getContractRegistrationInfo, getWasmxModuleState } from "./query.rpc.func.js";
 /**
  * Retrieves wasmx params
  * @name useGetWasmxParams

@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgSend } from "./tx";
-import { send } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgSend } from "./tx.js";
+import { send } from "./tx.rpc.func.js";
 /**
  * Send defines a method to send a nft from one account to another account.
  * @name useSend

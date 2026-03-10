@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../helper-func-types";
-import { QueryEvidenceRequest, QueryEvidenceResponse, QueryAllEvidenceRequest, QueryAllEvidenceResponse } from "./query";
+import { buildQuery } from "../../../helper-func-types.js";
+import { QueryEvidenceRequest, QueryEvidenceResponse, QueryAllEvidenceRequest, QueryAllEvidenceResponse } from "./query.js";
 /**
  * Evidence queries evidence based on evidence hash.
  * @name getEvidence

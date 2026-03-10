@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgUnjail, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgUnjail, MsgUpdateParams } from "./tx.js";
 /**
  * Unjail defines a method for unjailing a jailed validator, thus returning
  * them into the bonded validator set, so they can begin receiving provisions

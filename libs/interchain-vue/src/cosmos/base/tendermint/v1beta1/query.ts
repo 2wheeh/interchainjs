@@ -1,14 +1,14 @@
-import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../query/v1beta1/pagination";
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { BlockID, BlockIDAmino } from "../../../../tendermint/types/types";
-import { Block as Block1 } from "../../../../tendermint/types/block";
-import { BlockAmino as Block1Amino } from "../../../../tendermint/types/block";
-import { Block as Block2 } from "./types";
-import { BlockAmino as Block2Amino } from "./types";
-import { DefaultNodeInfo, DefaultNodeInfoAmino } from "../../../../tendermint/p2p/types";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers";
+import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../query/v1beta1/pagination.js";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { BlockID, BlockIDAmino } from "../../../../tendermint/types/types.js";
+import { Block as Block1 } from "../../../../tendermint/types/block.js";
+import { BlockAmino as Block1Amino } from "../../../../tendermint/types/block.js";
+import { Block as Block2 } from "./types.js";
+import { BlockAmino as Block2Amino } from "./types.js";
+import { DefaultNodeInfo, DefaultNodeInfoAmino } from "../../../../tendermint/p2p/types.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
 /**
  * GetValidatorSetByHeightRequest is the request type for the Query/GetValidatorSetByHeight RPC method.
  * @name GetValidatorSetByHeightRequest

@@ -1,7 +1,7 @@
-import { CounterpartyInfo, CounterpartyInfoAmino } from "./counterparty";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { CounterpartyInfo, CounterpartyInfoAmino } from "./counterparty.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * GenesisCounterpartyInfo defines the state associating a client with a counterparty.
  * @name GenesisCounterpartyInfo

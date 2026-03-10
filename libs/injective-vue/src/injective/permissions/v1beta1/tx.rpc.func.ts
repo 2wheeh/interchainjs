@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx.js";
 /**
  * @name updateParams
  * @package injective.permissions.v1beta1

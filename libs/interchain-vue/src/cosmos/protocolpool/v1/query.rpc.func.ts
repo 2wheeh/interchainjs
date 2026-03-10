@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../helper-func-types";
-import { QueryCommunityPoolRequest, QueryCommunityPoolResponse, QueryContinuousFundRequest, QueryContinuousFundResponse, QueryContinuousFundsRequest, QueryContinuousFundsResponse, QueryParamsRequest, QueryParamsResponse } from "./query";
+import { buildQuery } from "../../../helper-func-types.js";
+import { QueryCommunityPoolRequest, QueryCommunityPoolResponse, QueryContinuousFundRequest, QueryContinuousFundResponse, QueryContinuousFundsRequest, QueryContinuousFundsResponse, QueryParamsRequest, QueryParamsResponse } from "./query.js";
 /**
  * CommunityPool queries the community pool coins.
  * @name getCommunityPool

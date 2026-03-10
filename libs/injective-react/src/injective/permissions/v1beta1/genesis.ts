@@ -1,8 +1,8 @@
-import { Params, ParamsAmino } from "./params";
-import { Namespace, NamespaceAmino, AddressVoucher, AddressVoucherAmino } from "./permissions";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Params, ParamsAmino } from "./params.js";
+import { Namespace, NamespaceAmino, AddressVoucher, AddressVoucherAmino } from "./permissions.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * GenesisState defines the permissions module's genesis state.
  * @name GenesisState

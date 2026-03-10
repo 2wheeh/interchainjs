@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgSubmitProposal, MsgExecLegacyContent, MsgVote, MsgVoteWeighted, MsgDeposit, MsgUpdateParams, MsgCancelProposal } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgSubmitProposal, MsgExecLegacyContent, MsgVote, MsgVoteWeighted, MsgDeposit, MsgUpdateParams, MsgCancelProposal } from "./tx.js";
 /**
  * SubmitProposal defines a method to create new proposal given the messages.
  * @name submitProposal

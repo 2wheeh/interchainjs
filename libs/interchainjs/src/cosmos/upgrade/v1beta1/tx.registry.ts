@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade", MsgSoftwareUpgrade], ["/cosmos.upgrade.v1beta1.MsgCancelUpgrade", MsgCancelUpgrade]];
 export const MessageComposer = {
   encoded: {

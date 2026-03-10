@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../helper-func-types";
-import { MsgCreateClient, MsgUpdateClient, MsgUpgradeClient, MsgSubmitMisbehaviour, MsgRecoverClient, MsgIBCSoftwareUpgrade, MsgUpdateParams, MsgDeleteClientCreator } from "./tx";
+import { buildTx } from "../../../../helper-func-types.js";
+import { MsgCreateClient, MsgUpdateClient, MsgUpgradeClient, MsgSubmitMisbehaviour, MsgRecoverClient, MsgIBCSoftwareUpgrade, MsgUpdateParams, MsgDeleteClientCreator } from "./tx.js";
 /**
  * CreateClient defines a rpc handler method for MsgCreateClient.
  * @name createClient

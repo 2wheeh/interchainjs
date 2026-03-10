@@ -1,11 +1,11 @@
-import { Params, ParamsAmino } from "./params";
-import { Valset, ValsetAmino, ERC20ToDenom, ERC20ToDenomAmino } from "./types";
-import { MsgValsetConfirm, MsgValsetConfirmAmino, MsgConfirmBatch, MsgConfirmBatchAmino, MsgSetOrchestratorAddresses, MsgSetOrchestratorAddressesAmino } from "./msgs";
-import { OutgoingTxBatch, OutgoingTxBatchAmino, OutgoingTransferTx, OutgoingTransferTxAmino } from "./batch";
-import { Attestation, AttestationAmino } from "./attestation";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Params, ParamsAmino } from "./params.js";
+import { Valset, ValsetAmino, ERC20ToDenom, ERC20ToDenomAmino } from "./types.js";
+import { MsgValsetConfirm, MsgValsetConfirmAmino, MsgConfirmBatch, MsgConfirmBatchAmino, MsgSetOrchestratorAddresses, MsgSetOrchestratorAddressesAmino } from "./msgs.js";
+import { OutgoingTxBatch, OutgoingTxBatchAmino, OutgoingTransferTx, OutgoingTransferTxAmino } from "./batch.js";
+import { Attestation, AttestationAmino } from "./attestation.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * GenesisState struct
  * @name GenesisState

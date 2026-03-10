@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx.js";
 /**
  * SoftwareUpgrade is a governance operation for initiating a software upgrade.
  * @name softwareUpgrade

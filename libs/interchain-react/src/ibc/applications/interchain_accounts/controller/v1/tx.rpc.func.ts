@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../../helper-func-types";
-import { MsgRegisterInterchainAccount, MsgSendTx, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../../../helper-func-types.js";
+import { MsgRegisterInterchainAccount, MsgSendTx, MsgUpdateParams } from "./tx.js";
 /**
  * RegisterInterchainAccount defines a rpc handler for MsgRegisterInterchainAccount.
  * @name registerInterchainAccount

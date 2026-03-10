@@ -1,10 +1,10 @@
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { BridgeValidator, BridgeValidatorAmino } from "./types";
-import { Any, AnyAmino } from "../../../google/protobuf/any";
-import { Params, ParamsAmino } from "./params";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { BridgeValidator, BridgeValidatorAmino } from "./types.js";
+import { Any, AnyAmino } from "../../../google/protobuf/any.js";
+import { Params, ParamsAmino } from "./params.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * MsgSetOrchestratorAddresses
  * this message allows validators to delegate their voting responsibilities

@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgAuthorizeCircuitBreaker, MsgTripCircuitBreaker, MsgResetCircuitBreaker } from "./tx";
-import { authorizeCircuitBreaker, tripCircuitBreaker, resetCircuitBreaker } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgAuthorizeCircuitBreaker, MsgTripCircuitBreaker, MsgResetCircuitBreaker } from "./tx.js";
+import { authorizeCircuitBreaker, tripCircuitBreaker, resetCircuitBreaker } from "./tx.rpc.func.js";
 /**
  * AuthorizeCircuitBreaker allows a super-admin to grant (or revoke) another
  * account's circuit breaker permissions.

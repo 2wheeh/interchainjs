@@ -1,8 +1,8 @@
-import { Params, ParamsAmino } from "./params";
-import { DenomAuthorityMetadata, DenomAuthorityMetadataAmino } from "./authorityMetadata";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Params, ParamsAmino } from "./params.js";
+import { DenomAuthorityMetadata, DenomAuthorityMetadataAmino } from "./authorityMetadata.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * GenesisState defines the tokenfactory module's genesis state.
  * @name GenesisState

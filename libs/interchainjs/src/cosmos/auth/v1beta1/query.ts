@@ -1,10 +1,10 @@
-import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../base/query/v1beta1/pagination";
-import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any";
-import { Params, ParamsAmino, BaseAccount, BaseAccountProtoMsg, BaseAccountAmino, ModuleAccount, ModuleAccountProtoMsg } from "./auth";
-import { EthAccount, EthAccountProtoMsg } from "../../../injective/types/v1beta1/account";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
+import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../base/query/v1beta1/pagination.js";
+import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any.js";
+import { Params, ParamsAmino, BaseAccount, BaseAccountProtoMsg, BaseAccountAmino, ModuleAccount, ModuleAccountProtoMsg } from "./auth.js";
+import { EthAccount, EthAccountProtoMsg } from "../../../injective/types/v1beta1/account.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
 /**
  * QueryAccountsRequest is the request type for the Query/Accounts RPC method.
  * @name QueryAccountsRequest

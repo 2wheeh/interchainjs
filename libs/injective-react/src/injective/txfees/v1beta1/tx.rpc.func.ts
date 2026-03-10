@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgUpdateParams } from "./tx.js";
 /**
  * @name updateParams
  * @package injective.txfees.v1beta1

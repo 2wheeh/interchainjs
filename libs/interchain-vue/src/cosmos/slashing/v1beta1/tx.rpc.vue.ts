@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgUnjail, MsgUpdateParams } from "./tx";
-import { unjail, updateParams } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgUnjail, MsgUpdateParams } from "./tx.js";
+import { unjail, updateParams } from "./tx.rpc.func.js";
 /**
  * Unjail defines a method for unjailing a jailed validator, thus returning
  * them into the bonded validator set, so they can begin receiving provisions

@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../../react-query";
-import { MsgSendPacket, MsgRecvPacket, MsgTimeout, MsgAcknowledgement } from "./tx";
-import { sendPacket, recvPacket, timeout, acknowledgement } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../../react-query.js";
+import { MsgSendPacket, MsgRecvPacket, MsgTimeout, MsgAcknowledgement } from "./tx.js";
+import { sendPacket, recvPacket, timeout, acknowledgement } from "./tx.rpc.func.js";
 /**
  * SendPacket defines a rpc handler method for MsgSendPacket.
  * @name useSendPacket

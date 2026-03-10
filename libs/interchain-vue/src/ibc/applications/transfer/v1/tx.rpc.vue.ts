@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../../vue-query";
-import { MsgTransfer, MsgUpdateParams } from "./tx";
-import { transfer, updateParams } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../../vue-query.js";
+import { MsgTransfer, MsgUpdateParams } from "./tx.js";
+import { transfer, updateParams } from "./tx.rpc.func.js";
 /**
  * Transfer defines a rpc handler method for MsgTransfer.
  * @name useTransfer

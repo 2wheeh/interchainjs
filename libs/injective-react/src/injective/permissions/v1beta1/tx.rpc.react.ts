@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx";
-import { updateParams, createNamespace, updateNamespace, updateActorRoles, claimVoucher } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx.js";
+import { updateParams, createNamespace, updateNamespace, updateActorRoles, claimVoucher } from "./tx.rpc.func.js";
 /**
  * @name useUpdateParams
  * @package injective.permissions.v1beta1

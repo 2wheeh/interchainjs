@@ -1,8 +1,8 @@
-import { CounterpartyInfo, CounterpartyInfoAmino } from "./counterparty";
-import { Config, ConfigAmino } from "./config";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial } from "../../../../helpers";
-import { GlobalDecoderRegistry } from "../../../../registry";
+import { CounterpartyInfo, CounterpartyInfoAmino } from "./counterparty.js";
+import { Config, ConfigAmino } from "./config.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial } from "../../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
 /**
  * QueryCounterpartyInfoRequest is the request type for the Query/CounterpartyInfo RPC
  * method

@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgSubmitEvidence } from "./tx";
-import { submitEvidence } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgSubmitEvidence } from "./tx.js";
+import { submitEvidence } from "./tx.rpc.func.js";
 /**
  * SubmitEvidence submits an arbitrary Evidence of misbehavior such as equivocation or
  * counterfactual signing.

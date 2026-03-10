@@ -1,9 +1,9 @@
-import { Order } from "../../../../core/channel/v1/channel";
-import { InterchainAccountPacketData, InterchainAccountPacketDataAmino } from "../../v1/packet";
-import { Params, ParamsAmino } from "./controller";
-import { isSet, DeepPartial } from "../../../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../../registry";
+import { Order } from "../../../../core/channel/v1/channel.js";
+import { InterchainAccountPacketData, InterchainAccountPacketDataAmino } from "../../v1/packet.js";
+import { Params, ParamsAmino } from "./controller.js";
+import { isSet, DeepPartial } from "../../../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../../registry.js";
 /**
  * MsgRegisterInterchainAccount defines the payload for Msg/RegisterAccount
  * @name MsgRegisterInterchainAccount

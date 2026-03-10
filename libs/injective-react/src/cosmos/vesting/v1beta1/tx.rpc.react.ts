@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgCreateVestingAccount, MsgCreatePermanentLockedAccount, MsgCreatePeriodicVestingAccount } from "./tx";
-import { createVestingAccount, createPermanentLockedAccount, createPeriodicVestingAccount } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgCreateVestingAccount, MsgCreatePermanentLockedAccount, MsgCreatePeriodicVestingAccount } from "./tx.js";
+import { createVestingAccount, createPermanentLockedAccount, createPeriodicVestingAccount } from "./tx.rpc.func.js";
 /**
  * CreateVestingAccount defines a method that enables creating a vesting
  * account.

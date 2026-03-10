@@ -1,8 +1,8 @@
-import { Vote, LightBlock } from "./types";
-import { Timestamp } from "../../google/protobuf/timestamp";
-import { Validator } from "./validator";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers";
+import { Vote, LightBlock } from "./types.js";
+import { Timestamp } from "../../google/protobuf/timestamp.js";
+import { Validator } from "./validator.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers.js";
 /**
  * @name Evidence
  * @package tendermint.types

@@ -1,6 +1,6 @@
-import { BinaryReader, BinaryWriter } from "../../../binary";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
 import { Decimal } from "@interchainjs/math";
-import { DeepPartial } from "../../../helpers";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * @name Params
  * @package injective.txfees.v1beta1

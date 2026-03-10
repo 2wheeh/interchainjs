@@ -1,8 +1,8 @@
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { OracleType } from "../../oracle/v1beta1/oracle";
-import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { OracleType } from "../../oracle/v1beta1/oracle.js";
+import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 import { Decimal } from "@interchainjs/math";
 export enum AtomicMarketOrderAccessLevel {
   Nobody = 0,

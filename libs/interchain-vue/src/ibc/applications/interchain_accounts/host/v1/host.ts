@@ -1,5 +1,5 @@
-import { BinaryReader, BinaryWriter } from "../../../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../../helpers";
+import { BinaryReader, BinaryWriter } from "../../../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../../helpers.js";
 /**
  * Params defines the set of on-chain interchain accounts parameters.
  * The following parameters may be used to disable the host submodule.

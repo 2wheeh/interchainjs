@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgCreateInsuranceFund, MsgUnderwrite, MsgRequestRedemption, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgCreateInsuranceFund, MsgUnderwrite, MsgRequestRedemption, MsgUpdateParams } from "./tx.js";
 /**
  * CreateInsuranceFund defines a method for creating an insurance fund
  * @name createInsuranceFund

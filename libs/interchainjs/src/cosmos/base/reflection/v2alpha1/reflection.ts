@@ -1,6 +1,6 @@
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * AppDescriptor describes a cosmos-sdk based application
  * @name AppDescriptor

@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../../vue-query";
-import { QueryCounterpartyInfoRequest, QueryCounterpartyInfoResponse, QueryConfigRequest, QueryConfigResponse } from "./query";
-import { getCounterpartyInfo, getConfig } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../../vue-query.js";
+import { QueryCounterpartyInfoRequest, QueryCounterpartyInfoResponse, QueryConfigRequest, QueryConfigResponse } from "./query.js";
+import { getCounterpartyInfo, getConfig } from "./query.rpc.func.js";
 /**
  * CounterpartyInfo queries an IBC light counter party info.
  * @name useGetCounterpartyInfo

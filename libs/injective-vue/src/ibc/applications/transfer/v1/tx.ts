@@ -1,8 +1,8 @@
-import { Coin, CoinAmino } from "../../../../cosmos/base/v1beta1/coin";
-import { Height, HeightAmino, Params, ParamsAmino } from "../../../core/client/v1/client";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { Coin, CoinAmino } from "../../../../cosmos/base/v1beta1/coin.js";
+import { Height, HeightAmino, Params, ParamsAmino } from "../../../core/client/v1/client.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * MsgTransfer defines a msg to transfer fungible tokens (i.e Coins) between
  * ICS20 enabled chains. See ICS Spec here:

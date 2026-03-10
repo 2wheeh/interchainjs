@@ -1,9 +1,9 @@
-import { Timestamp } from "../../../google/protobuf/timestamp";
-import { Duration, DurationAmino } from "../../../google/protobuf/duration";
-import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { toTimestamp, fromTimestamp, DeepPartial, isSet } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Timestamp } from "../../../google/protobuf/timestamp.js";
+import { Duration, DurationAmino } from "../../../google/protobuf/duration.js";
+import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { toTimestamp, fromTimestamp, DeepPartial, isSet } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /** VoteOption enumerates the valid vote options for a given proposal. */
 export enum VoteOption {
   /**

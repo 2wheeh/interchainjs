@@ -1,1 +1,1 @@
-export * from "./types/v1beta1/account";
+export * from "./types/v1beta1/account.js";

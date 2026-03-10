@@ -1,12 +1,12 @@
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { OracleType } from "../../oracle/v1beta1/oracle";
-import { SpotOrder, SpotOrderAmino, DerivativeOrder, DerivativeOrderAmino, MarketStatus, GrantAuthorization, GrantAuthorizationAmino, PositionDelta, PositionDeltaAmino } from "./exchange";
-import { Params, ParamsAmino } from "../../../cosmos/distribution/v1beta1/distribution";
-import { BatchExchangeModificationProposal, BatchExchangeModificationProposalAmino } from "./proposal";
-import { BinaryReader, BinaryWriter } from "../../../binary";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { OracleType } from "../../oracle/v1beta1/oracle.js";
+import { SpotOrder, SpotOrderAmino, DerivativeOrder, DerivativeOrderAmino, MarketStatus, GrantAuthorization, GrantAuthorizationAmino, PositionDelta, PositionDeltaAmino } from "./exchange.js";
+import { Params, ParamsAmino } from "../../../cosmos/distribution/v1beta1/distribution.js";
+import { BatchExchangeModificationProposal, BatchExchangeModificationProposalAmino } from "./proposal.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
 import { Decimal } from "@interchainjs/math";
-import { DeepPartial, isSet, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { DeepPartial, isSet, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * @name MsgUpdateSpotMarket
  * @package injective.exchange.v1beta1

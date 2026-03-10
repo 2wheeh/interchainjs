@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgSend, MsgMultiSend, MsgUpdateParams, MsgSetSendEnabled } from "./tx";
-import { send, multiSend, updateParams, setSendEnabled } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgSend, MsgMultiSend, MsgUpdateParams, MsgSetSendEnabled } from "./tx.js";
+import { send, multiSend, updateParams, setSendEnabled } from "./tx.rpc.func.js";
 /**
  * Send defines a method for sending coins from one account to another account.
  * @name useSend

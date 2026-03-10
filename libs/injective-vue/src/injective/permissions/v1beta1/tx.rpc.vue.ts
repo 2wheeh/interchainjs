@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx";
-import { updateParams, createNamespace, updateNamespace, updateActorRoles, claimVoucher } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx.js";
+import { updateParams, createNamespace, updateNamespace, updateActorRoles, claimVoucher } from "./tx.rpc.func.js";
 /**
  * @name useUpdateParams
  * @package injective.permissions.v1beta1

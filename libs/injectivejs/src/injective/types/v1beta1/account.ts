@@ -1,7 +1,7 @@
-import { BaseAccount, BaseAccountAmino } from "../../../cosmos/auth/v1beta1/auth";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
+import { BaseAccount, BaseAccountAmino } from "../../../cosmos/auth/v1beta1/auth.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
 /**
  * EthAccount implements the authtypes.AccountI interface and embeds an
  * authtypes.BaseAccount type. It is compatible with the auth AccountKeeper.

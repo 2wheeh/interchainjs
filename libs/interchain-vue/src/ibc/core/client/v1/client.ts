@@ -1,7 +1,7 @@
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * IdentifiedClientState defines a client state with an additional client
  * identifier field.

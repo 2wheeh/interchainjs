@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../vue-query";
-import { FileDescriptorsRequest, FileDescriptorsResponse } from "./reflection";
-import { getFileDescriptors } from "./reflection.rpc.func";
+import { buildUseVueQuery } from "../../../vue-query.js";
+import { FileDescriptorsRequest, FileDescriptorsResponse } from "./reflection.js";
+import { getFileDescriptors } from "./reflection.rpc.func.js";
 /**
  * FileDescriptors queries all the file descriptors in the app in order
  * to enable easier generation of dynamic clients.

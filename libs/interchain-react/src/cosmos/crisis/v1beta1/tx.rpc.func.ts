@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgVerifyInvariant, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgVerifyInvariant, MsgUpdateParams } from "./tx.js";
 /**
  * VerifyInvariant defines a method to verify a particular invariant.
  * @name verifyInvariant

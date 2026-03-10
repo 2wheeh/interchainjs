@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../react-query";
-import { QueryCommunityPoolRequest, QueryCommunityPoolResponse, QueryContinuousFundRequest, QueryContinuousFundResponse, QueryContinuousFundsRequest, QueryContinuousFundsResponse, QueryParamsRequest, QueryParamsResponse } from "./query";
-import { getCommunityPool, getContinuousFund, getContinuousFunds, getParams } from "./query.rpc.func";
+import { buildUseQuery } from "../../../react-query.js";
+import { QueryCommunityPoolRequest, QueryCommunityPoolResponse, QueryContinuousFundRequest, QueryContinuousFundResponse, QueryContinuousFundsRequest, QueryContinuousFundsResponse, QueryParamsRequest, QueryParamsResponse } from "./query.js";
+import { getCommunityPool, getContinuousFund, getContinuousFunds, getParams } from "./query.rpc.func.js";
 /**
  * CommunityPool queries the community pool coins.
  * @name useGetCommunityPool

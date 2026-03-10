@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgIncreaseCounter } from "./tx";
-import { increaseCount } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgIncreaseCounter } from "./tx.js";
+import { increaseCount } from "./tx.rpc.func.js";
 /**
  * IncreaseCount increments the counter by the specified amount.
  * @name useIncreaseCount

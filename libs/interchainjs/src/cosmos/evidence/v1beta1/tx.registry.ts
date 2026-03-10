@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgSubmitEvidence } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgSubmitEvidence } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/cosmos.evidence.v1beta1.MsgSubmitEvidence", MsgSubmitEvidence]];
 export const MessageComposer = {
   encoded: {

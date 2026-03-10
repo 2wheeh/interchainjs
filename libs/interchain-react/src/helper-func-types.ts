@@ -6,10 +6,10 @@
 
 
 import { HttpEndpoint } from "@interchainjs/types";
-import { BinaryReader, BinaryWriter } from "./binary";
-import { getRpcClient } from "./extern";
-import { isRpc, Rpc } from "./helpers";
-import { TelescopeGeneratedCodec, DeliverTxResponse, Message, StdFee } from "./types";
+import { BinaryReader, BinaryWriter } from "./binary.js";
+import { getRpcClient } from "./extern.js";
+import { isRpc, Rpc } from "./helpers.js";
+import { TelescopeGeneratedCodec, DeliverTxResponse, Message, StdFee } from "./types.js";
 import { toConverters, toEncoders } from "@interchainjs/cosmos";
 import { ISigningClient } from "@interchainjs/cosmos";
 

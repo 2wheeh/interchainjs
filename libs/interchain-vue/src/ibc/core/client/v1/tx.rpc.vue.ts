@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../../vue-query";
-import { MsgCreateClient, MsgUpdateClient, MsgUpgradeClient, MsgSubmitMisbehaviour, MsgRecoverClient, MsgIBCSoftwareUpgrade, MsgUpdateParams, MsgDeleteClientCreator } from "./tx";
-import { createClient, updateClient, upgradeClient, submitMisbehaviour, recoverClient, iBCSoftwareUpgrade, updateClientParams, deleteClientCreator } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../../vue-query.js";
+import { MsgCreateClient, MsgUpdateClient, MsgUpgradeClient, MsgSubmitMisbehaviour, MsgRecoverClient, MsgIBCSoftwareUpgrade, MsgUpdateParams, MsgDeleteClientCreator } from "./tx.js";
+import { createClient, updateClient, upgradeClient, submitMisbehaviour, recoverClient, iBCSoftwareUpgrade, updateClientParams, deleteClientCreator } from "./tx.rpc.func.js";
 /**
  * CreateClient defines a rpc handler method for MsgCreateClient.
  * @name useCreateClient

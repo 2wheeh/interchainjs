@@ -1,9 +1,9 @@
-import { Vote, VoteAmino, LightBlock, LightBlockAmino } from "./types";
-import { Timestamp } from "../../google/protobuf/timestamp";
-import { Validator, ValidatorAmino } from "./validator";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { GlobalDecoderRegistry } from "../../registry";
-import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers";
+import { Vote, VoteAmino, LightBlock, LightBlockAmino } from "./types.js";
+import { Timestamp } from "../../google/protobuf/timestamp.js";
+import { Validator, ValidatorAmino } from "./validator.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { GlobalDecoderRegistry } from "../../registry.js";
+import { DeepPartial, toTimestamp, fromTimestamp } from "../../helpers.js";
 /**
  * @name Evidence
  * @package tendermint.types

@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../react-query";
-import { AppOptionsRequest, AppOptionsResponse } from "./query";
-import { getAppOptions } from "./query.rpc.func";
+import { buildUseQuery } from "../../../react-query.js";
+import { AppOptionsRequest, AppOptionsResponse } from "./query.js";
+import { getAppOptions } from "./query.rpc.func.js";
 /**
  * AppOptions returns the autocli options for all of the modules in an app.
  * @name useGetAppOptions

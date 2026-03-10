@@ -1,5 +1,5 @@
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial } from "../../../../helpers";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * ListAllInterfacesRequest is the request type of the ListAllInterfaces RPC.
  * @name ListAllInterfacesRequest

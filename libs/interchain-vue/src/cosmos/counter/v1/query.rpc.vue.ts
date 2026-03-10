@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../vue-query";
-import { QueryGetCountRequest, QueryGetCountResponse } from "./query";
-import { getGetCount } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../vue-query.js";
+import { QueryGetCountRequest, QueryGetCountResponse } from "./query.js";
+import { getGetCount } from "./query.rpc.func.js";
 /**
  * GetCount queries the parameters of x/Counter module.
  * @name useGetGetCount

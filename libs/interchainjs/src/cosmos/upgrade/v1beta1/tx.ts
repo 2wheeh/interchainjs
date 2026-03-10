@@ -1,7 +1,7 @@
-import { Plan, PlanAmino } from "./upgrade";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Plan, PlanAmino } from "./upgrade.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * MsgSoftwareUpgrade is the Msg/SoftwareUpgrade request type.
  * @name MsgSoftwareUpgrade

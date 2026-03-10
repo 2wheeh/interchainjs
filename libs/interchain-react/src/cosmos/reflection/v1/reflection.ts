@@ -1,7 +1,7 @@
-import { FileDescriptorProto, FileDescriptorProtoAmino } from "../../../google/protobuf/descriptor";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { FileDescriptorProto, FileDescriptorProtoAmino } from "../../../google/protobuf/descriptor.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * FileDescriptorsRequest is the Query/FileDescriptors request type.
  * @name FileDescriptorsRequest

@@ -1,6 +1,6 @@
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
 /**
  * Snapshot contains Tendermint state sync snapshot info.
  * @name Snapshot

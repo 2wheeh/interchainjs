@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../../types";
-import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx";
+import { TelescopeGeneratedType } from "../../../../types.js";
+import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/ibc.lightclients.wasm.v1.MsgStoreCode", MsgStoreCode], ["/ibc.lightclients.wasm.v1.MsgRemoveChecksum", MsgRemoveChecksum], ["/ibc.lightclients.wasm.v1.MsgMigrateContract", MsgMigrateContract]];
 export const MessageComposer = {
   encoded: {

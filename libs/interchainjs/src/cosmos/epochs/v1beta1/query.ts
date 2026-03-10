@@ -1,7 +1,7 @@
-import { EpochInfo, EpochInfoAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { EpochInfo, EpochInfoAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryEpochInfosRequest defines the gRPC request structure for
  * querying all epoch info.

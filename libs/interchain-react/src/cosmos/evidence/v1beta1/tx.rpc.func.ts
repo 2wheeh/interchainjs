@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgSubmitEvidence } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgSubmitEvidence } from "./tx.js";
 /**
  * SubmitEvidence submits an arbitrary Evidence of misbehavior such as equivocation or
  * counterfactual signing.

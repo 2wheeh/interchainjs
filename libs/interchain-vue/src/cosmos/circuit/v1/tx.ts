@@ -1,7 +1,7 @@
-import { Permissions, PermissionsAmino } from "./types";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Permissions, PermissionsAmino } from "./types.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * MsgAuthorizeCircuitBreaker defines the Msg/AuthorizeCircuitBreaker request type.
  * @name MsgAuthorizeCircuitBreaker

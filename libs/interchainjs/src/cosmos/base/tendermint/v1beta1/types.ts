@@ -1,10 +1,10 @@
-import { Data, DataAmino, Commit, CommitAmino, BlockID, BlockIDAmino } from "../../../../tendermint/types/types";
-import { EvidenceList, EvidenceListAmino } from "../../../../tendermint/types/evidence";
-import { Consensus, ConsensusAmino } from "../../../../tendermint/version/types";
-import { Timestamp } from "../../../../google/protobuf/timestamp";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, toTimestamp, fromTimestamp, bytesFromBase64, base64FromBytes } from "../../../../helpers";
+import { Data, DataAmino, Commit, CommitAmino, BlockID, BlockIDAmino } from "../../../../tendermint/types/types.js";
+import { EvidenceList, EvidenceListAmino } from "../../../../tendermint/types/evidence.js";
+import { Consensus, ConsensusAmino } from "../../../../tendermint/version/types.js";
+import { Timestamp } from "../../../../google/protobuf/timestamp.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, toTimestamp, fromTimestamp, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
 /**
  * Block is tendermint type Block, with the Header proposer address
  * field converted to bech32 string.

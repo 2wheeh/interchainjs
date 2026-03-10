@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgSend, MsgMultiSend, MsgUpdateParams, MsgSetSendEnabled } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgSend, MsgMultiSend, MsgUpdateParams, MsgSetSendEnabled } from "./tx.js";
 /**
  * Send defines a method for sending coins from one account to another account.
  * @name send

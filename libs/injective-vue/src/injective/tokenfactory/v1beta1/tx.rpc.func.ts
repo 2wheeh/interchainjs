@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgCreateDenom, MsgMint, MsgBurn, MsgChangeAdmin, MsgSetDenomMetadata, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgCreateDenom, MsgMint, MsgBurn, MsgChangeAdmin, MsgSetDenomMetadata, MsgUpdateParams } from "./tx.js";
 /**
  * @name createDenom
  * @package injective.tokenfactory.v1beta1

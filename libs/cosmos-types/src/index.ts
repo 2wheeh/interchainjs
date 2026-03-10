@@ -4,13 +4,13 @@
     * and run the transpile command or npm scripts command that is used to regenerate this bundle.
   */
  
-export * from "./tendermint/bundle";
-export * from "./injective/bundle";
-export * from "./google/bundle";
-export * from "./cosmos_proto/bundle";
-export * from "./cosmos/bundle";
-export * from "./helper-func-types";
-export * from "./varint";
-export * from "./utf8";
-export * from "./binary";
-export * from "./types";
+export * from "./cosmos_proto/bundle.js";
+export * from "./cosmos/bundle.js";
+export * from "./google/bundle.js";
+export * from "./injective/bundle.js";
+export * from "./tendermint/bundle.js";
+export * from "./helper-func-types.js";
+export * from "./varint.js";
+export * from "./utf8.js";
+export * from "./binary.js";
+export * from "./types.js";

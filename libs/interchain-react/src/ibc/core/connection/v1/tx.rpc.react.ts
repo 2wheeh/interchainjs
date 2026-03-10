@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../../react-query";
-import { MsgConnectionOpenInit, MsgConnectionOpenTry, MsgConnectionOpenAck, MsgConnectionOpenConfirm, MsgUpdateParams } from "./tx";
-import { connectionOpenInit, connectionOpenTry, connectionOpenAck, connectionOpenConfirm, updateConnectionParams } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../../react-query.js";
+import { MsgConnectionOpenInit, MsgConnectionOpenTry, MsgConnectionOpenAck, MsgConnectionOpenConfirm, MsgUpdateParams } from "./tx.js";
+import { connectionOpenInit, connectionOpenTry, connectionOpenAck, connectionOpenConfirm, updateConnectionParams } from "./tx.rpc.func.js";
 /**
  * ConnectionOpenInit defines a rpc handler method for MsgConnectionOpenInit.
  * @name useConnectionOpenInit

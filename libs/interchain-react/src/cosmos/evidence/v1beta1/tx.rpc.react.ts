@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgSubmitEvidence } from "./tx";
-import { submitEvidence } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgSubmitEvidence } from "./tx.js";
+import { submitEvidence } from "./tx.rpc.func.js";
 /**
  * SubmitEvidence submits an arbitrary Evidence of misbehavior such as equivocation or
  * counterfactual signing.

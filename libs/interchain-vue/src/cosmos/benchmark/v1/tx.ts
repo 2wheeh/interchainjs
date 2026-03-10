@@ -1,7 +1,7 @@
-import { Op, OpAmino } from "./benchmark";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Op, OpAmino } from "./benchmark.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * MsgLoadTestOps defines a message containing a sequence of load test operations.
  * @name MsgLoadTest

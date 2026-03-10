@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../../helper-func-types";
-import { ListAllInterfacesRequest, ListAllInterfacesResponse, ListImplementationsRequest, ListImplementationsResponse } from "./reflection";
+import { buildQuery } from "../../../../helper-func-types.js";
+import { ListAllInterfacesRequest, ListAllInterfacesResponse, ListImplementationsRequest, ListImplementationsResponse } from "./reflection.js";
 /**
  * ListAllInterfaces lists all the interfaces registered in the interface
  * registry.

@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgFundCommunityPool, MsgCommunityPoolSpend, MsgCreateContinuousFund, MsgCancelContinuousFund, MsgUpdateParams } from "./tx";
-import { fundCommunityPool, communityPoolSpend, createContinuousFund, cancelContinuousFund, updateParams } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgFundCommunityPool, MsgCommunityPoolSpend, MsgCreateContinuousFund, MsgCancelContinuousFund, MsgUpdateParams } from "./tx.js";
+import { fundCommunityPool, communityPoolSpend, createContinuousFund, cancelContinuousFund, updateParams } from "./tx.rpc.func.js";
 /**
  * FundCommunityPool defines a method to allow an account to directly
  * fund the community pool.

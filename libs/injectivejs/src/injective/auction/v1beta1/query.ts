@@ -1,9 +1,9 @@
-import { Params, ParamsAmino, LastAuctionResult, LastAuctionResultAmino } from "./auction";
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { GenesisState, GenesisStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino, LastAuctionResult, LastAuctionResultAmino } from "./auction.js";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { GenesisState, GenesisStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryAuctionParamsRequest is the request type for the Query/AuctionParams RPC
  * method.

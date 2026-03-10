@@ -1,7 +1,7 @@
-import { Header, Data, Commit } from "./types";
-import { EvidenceList } from "./evidence";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { DeepPartial } from "../../helpers";
+import { Header, Data, Commit } from "./types.js";
+import { EvidenceList } from "./evidence.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { DeepPartial } from "../../helpers.js";
 /**
  * @name Block
  * @package tendermint.types

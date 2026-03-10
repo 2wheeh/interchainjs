@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgSend } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgSend } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/cosmos.nft.v1beta1.MsgSend", MsgSend]];
 export const MessageComposer = {
   encoded: {

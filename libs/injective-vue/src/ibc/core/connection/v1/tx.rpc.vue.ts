@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../../vue-query";
-import { MsgConnectionOpenInit, MsgConnectionOpenTry, MsgConnectionOpenAck, MsgConnectionOpenConfirm, MsgUpdateParams } from "./tx";
-import { connectionOpenInit, connectionOpenTry, connectionOpenAck, connectionOpenConfirm, updateConnectionParams } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../../vue-query.js";
+import { MsgConnectionOpenInit, MsgConnectionOpenTry, MsgConnectionOpenAck, MsgConnectionOpenConfirm, MsgUpdateParams } from "./tx.js";
+import { connectionOpenInit, connectionOpenTry, connectionOpenAck, connectionOpenConfirm, updateConnectionParams } from "./tx.rpc.func.js";
 /**
  * ConnectionOpenInit defines a rpc handler method for MsgConnectionOpenInit.
  * @name useConnectionOpenInit

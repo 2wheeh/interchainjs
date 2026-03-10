@@ -1,9 +1,9 @@
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { ConnectionEnd, ConnectionEndAmino } from "../../../core/connection/v1/connection";
-import { Channel, ChannelAmino } from "../../../core/channel/v1/channel";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes, isSet } from "../../../../helpers";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { ConnectionEnd, ConnectionEndAmino } from "../../../core/connection/v1/connection.js";
+import { Channel, ChannelAmino } from "../../../core/channel/v1/channel.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes, isSet } from "../../../../helpers.js";
 /**
  * DataType defines the type of solo machine proof being created. This is done
  * to preserve uniqueness of different data sign byte encodings.

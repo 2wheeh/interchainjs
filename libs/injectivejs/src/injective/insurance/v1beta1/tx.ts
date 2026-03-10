@@ -1,9 +1,9 @@
-import { OracleType } from "../../oracle/v1beta1/oracle";
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { Params, ParamsAmino } from "./insurance";
-import { isSet, DeepPartial } from "../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { OracleType } from "../../oracle/v1beta1/oracle.js";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { Params, ParamsAmino } from "./insurance.js";
+import { isSet, DeepPartial } from "../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * MsgCreateInsuranceFund a message to create an insurance fund for a derivative
  * market.

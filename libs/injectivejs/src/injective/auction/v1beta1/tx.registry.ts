@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgBid, MsgUpdateParams } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgBid, MsgUpdateParams } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/injective.auction.v1beta1.MsgBid", MsgBid], ["/injective.auction.v1beta1.MsgUpdateParams", MsgUpdateParams]];
 export const MessageComposer = {
   encoded: {

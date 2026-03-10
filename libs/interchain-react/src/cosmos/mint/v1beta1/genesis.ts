@@ -1,7 +1,7 @@
-import { Minter, MinterAmino, Params, ParamsAmino } from "./mint";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Minter, MinterAmino, Params, ParamsAmino } from "./mint.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * GenesisState defines the mint module's genesis state.
  * @name GenesisState

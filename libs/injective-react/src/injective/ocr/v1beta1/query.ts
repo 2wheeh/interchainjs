@@ -1,9 +1,9 @@
-import { Params, ParamsAmino, FeedConfigInfo, FeedConfigInfoAmino, FeedConfig, FeedConfigAmino, EpochAndRound, EpochAndRoundAmino, Transmission, TransmissionAmino } from "./ocr";
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { GenesisState, GenesisStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino, FeedConfigInfo, FeedConfigInfoAmino, FeedConfig, FeedConfigAmino, EpochAndRound, EpochAndRoundAmino, Transmission, TransmissionAmino } from "./ocr.js";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { GenesisState, GenesisStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * @name QueryParamsRequest
  * @package injective.ocr.v1beta1

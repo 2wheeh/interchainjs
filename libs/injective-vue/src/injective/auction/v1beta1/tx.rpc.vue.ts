@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgBid, MsgUpdateParams } from "./tx";
-import { bid, updateParams } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgBid, MsgUpdateParams } from "./tx.js";
+import { bid, updateParams } from "./tx.rpc.func.js";
 /**
  * Bid defines a method for placing a bid for an auction
  * @name useBid

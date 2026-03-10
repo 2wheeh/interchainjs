@@ -1,8 +1,8 @@
-import { Channel, ChannelAmino, Packet, PacketAmino } from "./channel";
-import { Height, HeightAmino } from "../../client/v1/client";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes, isSet } from "../../../../helpers";
+import { Channel, ChannelAmino, Packet, PacketAmino } from "./channel.js";
+import { Height, HeightAmino } from "../../client/v1/client.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes, isSet } from "../../../../helpers.js";
 /** ResponseResultType defines the possible outcomes of the execution of a message */
 export enum ResponseResultType {
   /** RESPONSE_RESULT_TYPE_UNSPECIFIED - Default zero value enumeration */

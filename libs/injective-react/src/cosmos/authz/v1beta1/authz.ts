@@ -1,10 +1,10 @@
-import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any";
-import { Timestamp } from "../../../google/protobuf/timestamp";
-import { ContractExecutionCompatAuthorization, ContractExecutionCompatAuthorizationProtoMsg } from "../../../injective/wasmx/v1/authz";
-import { StoreCodeAuthorization, StoreCodeAuthorizationProtoMsg, ContractExecutionAuthorization, ContractExecutionAuthorizationProtoMsg, ContractMigrationAuthorization, ContractMigrationAuthorizationProtoMsg } from "../../../cosmwasm/wasm/v1/authz";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, toTimestamp, fromTimestamp } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any.js";
+import { Timestamp } from "../../../google/protobuf/timestamp.js";
+import { StoreCodeAuthorization, StoreCodeAuthorizationProtoMsg, ContractExecutionAuthorization, ContractExecutionAuthorizationProtoMsg, ContractMigrationAuthorization, ContractMigrationAuthorizationProtoMsg } from "../../../cosmwasm/wasm/v1/authz.js";
+import { ContractExecutionCompatAuthorization, ContractExecutionCompatAuthorizationProtoMsg } from "../../../injective/wasmx/v1/authz.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, toTimestamp, fromTimestamp } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * GenericAuthorization gives the grantee unrestricted permissions to execute
  * the provided method on behalf of the granter's account.
@@ -48,7 +48,7 @@ export interface GenericAuthorizationAminoMsg {
  * @see proto type: cosmos.authz.v1beta1.Grant
  */
 export interface Grant {
-  authorization?: GenericAuthorization | ContractExecutionCompatAuthorization | StoreCodeAuthorization | ContractExecutionAuthorization | ContractMigrationAuthorization | Any | undefined;
+  authorization?: GenericAuthorization | StoreCodeAuthorization | ContractExecutionAuthorization | ContractMigrationAuthorization | ContractExecutionCompatAuthorization | Any | undefined;
   /**
    * time when the grant will expire and will be pruned. If null, then the grant
    * doesn't have a time expiration (other conditions  in `authorization`
@@ -61,7 +61,7 @@ export interface GrantProtoMsg {
   value: Uint8Array;
 }
 export type GrantEncoded = Omit<Grant, "authorization"> & {
-  authorization?: GenericAuthorizationProtoMsg | ContractExecutionCompatAuthorizationProtoMsg | StoreCodeAuthorizationProtoMsg | ContractExecutionAuthorizationProtoMsg | ContractMigrationAuthorizationProtoMsg | AnyProtoMsg | undefined;
+  authorization?: GenericAuthorizationProtoMsg | StoreCodeAuthorizationProtoMsg | ContractExecutionAuthorizationProtoMsg | ContractMigrationAuthorizationProtoMsg | ContractExecutionCompatAuthorizationProtoMsg | AnyProtoMsg | undefined;
 };
 /**
  * Grant gives permissions to execute
@@ -93,7 +93,7 @@ export interface GrantAminoMsg {
 export interface GrantAuthorization {
   granter: string;
   grantee: string;
-  authorization?: GenericAuthorization | ContractExecutionCompatAuthorization | StoreCodeAuthorization | ContractExecutionAuthorization | ContractMigrationAuthorization | Any | undefined;
+  authorization?: GenericAuthorization | StoreCodeAuthorization | ContractExecutionAuthorization | ContractMigrationAuthorization | ContractExecutionCompatAuthorization | Any | undefined;
   expiration?: Date;
 }
 export interface GrantAuthorizationProtoMsg {
@@ -101,7 +101,7 @@ export interface GrantAuthorizationProtoMsg {
   value: Uint8Array;
 }
 export type GrantAuthorizationEncoded = Omit<GrantAuthorization, "authorization"> & {
-  authorization?: GenericAuthorizationProtoMsg | ContractExecutionCompatAuthorizationProtoMsg | StoreCodeAuthorizationProtoMsg | ContractExecutionAuthorizationProtoMsg | ContractMigrationAuthorizationProtoMsg | AnyProtoMsg | undefined;
+  authorization?: GenericAuthorizationProtoMsg | StoreCodeAuthorizationProtoMsg | ContractExecutionAuthorizationProtoMsg | ContractMigrationAuthorizationProtoMsg | ContractExecutionCompatAuthorizationProtoMsg | AnyProtoMsg | undefined;
 };
 /**
  * GrantAuthorization extends a grant with both the addresses of the grantee and granter.
@@ -342,10 +342,10 @@ export const Grant = {
       return;
     }
     GenericAuthorization.registerTypeUrl();
-    ContractExecutionCompatAuthorization.registerTypeUrl();
     StoreCodeAuthorization.registerTypeUrl();
     ContractExecutionAuthorization.registerTypeUrl();
     ContractMigrationAuthorization.registerTypeUrl();
+    ContractExecutionCompatAuthorization.registerTypeUrl();
   }
 };
 function createBaseGrantAuthorization(): GrantAuthorization {
@@ -471,10 +471,10 @@ export const GrantAuthorization = {
       return;
     }
     GenericAuthorization.registerTypeUrl();
-    ContractExecutionCompatAuthorization.registerTypeUrl();
     StoreCodeAuthorization.registerTypeUrl();
     ContractExecutionAuthorization.registerTypeUrl();
     ContractMigrationAuthorization.registerTypeUrl();
+    ContractExecutionCompatAuthorization.registerTypeUrl();
   }
 };
 function createBaseGrantQueueItem(): GrantQueueItem {

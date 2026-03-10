@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgIncreaseCounter } from "./tx";
-import { increaseCount } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgIncreaseCounter } from "./tx.js";
+import { increaseCount } from "./tx.rpc.func.js";
 /**
  * IncreaseCount increments the counter by the specified amount.
  * @name useIncreaseCount

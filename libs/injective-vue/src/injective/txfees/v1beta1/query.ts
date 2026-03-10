@@ -1,8 +1,8 @@
-import { Params, ParamsAmino } from "./txfees";
-import { BinaryReader, BinaryWriter } from "../../../binary";
+import { Params, ParamsAmino } from "./txfees.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
 import { Decimal } from "@interchainjs/math";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * @name EipBaseFee
  * @package injective.txfees.v1beta1

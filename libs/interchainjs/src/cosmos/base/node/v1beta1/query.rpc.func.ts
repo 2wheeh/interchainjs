@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../../helper-func-types";
-import { ConfigRequest, ConfigResponse, StatusRequest, StatusResponse } from "./query";
+import { buildQuery } from "../../../../helper-func-types.js";
+import { ConfigRequest, ConfigResponse, StatusRequest, StatusResponse } from "./query.js";
 /**
  * Config queries for the operator configuration.
  * @name getConfig

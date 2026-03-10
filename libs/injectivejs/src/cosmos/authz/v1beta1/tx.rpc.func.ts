@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgGrant, MsgExec, MsgRevoke } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgGrant, MsgExec, MsgRevoke } from "./tx.js";
 /**
  * Grant grants the provided authorization to the grantee on the granter's
  * account with the provided expiration time. If there is already a grant

@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../../../react-query";
-import { QueryInterchainAccountRequest, QueryInterchainAccountResponse, QueryParamsRequest, QueryParamsResponse } from "./query";
-import { getInterchainAccount, getParams } from "./query.rpc.func";
+import { buildUseQuery } from "../../../../../react-query.js";
+import { QueryInterchainAccountRequest, QueryInterchainAccountResponse, QueryParamsRequest, QueryParamsResponse } from "./query.js";
+import { getInterchainAccount, getParams } from "./query.rpc.func.js";
 /**
  * InterchainAccount returns the interchain account address for a given owner address on a given connection
  * @name useGetInterchainAccount

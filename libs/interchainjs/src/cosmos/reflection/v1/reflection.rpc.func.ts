@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../helper-func-types";
-import { FileDescriptorsRequest, FileDescriptorsResponse } from "./reflection";
+import { buildQuery } from "../../../helper-func-types.js";
+import { FileDescriptorsRequest, FileDescriptorsResponse } from "./reflection.js";
 /**
  * FileDescriptors queries all the file descriptors in the app in order
  * to enable easier generation of dynamic clients.

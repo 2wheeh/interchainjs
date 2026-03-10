@@ -6,8 +6,8 @@
 
 
 import { HttpEndpoint } from "@interchainjs/types";
-import { BinaryReader, BinaryWriter } from "./binary";
-import { isRpc, Rpc } from "./helpers";
+import { BinaryReader, BinaryWriter } from "./binary.js";
+import { isRpc, Rpc } from "./helpers.js";
 
 export interface QueryBuilderOptions<TReq, TRes> {
   encode: (request: TReq, writer?: BinaryWriter) => BinaryWriter

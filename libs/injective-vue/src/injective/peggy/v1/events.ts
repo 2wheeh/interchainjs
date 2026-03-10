@@ -1,8 +1,8 @@
-import { ClaimType } from "./attestation";
-import { BridgeValidator, BridgeValidatorAmino } from "./types";
-import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { ClaimType } from "./attestation.js";
+import { BridgeValidator, BridgeValidatorAmino } from "./types.js";
+import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * @name EventAttestationObserved
  * @package injective.peggy.v1

@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgUpdateParams, MsgCreateNamespace, MsgUpdateNamespace, MsgUpdateActorRoles, MsgClaimVoucher } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/injective.permissions.v1beta1.MsgUpdateParams", MsgUpdateParams], ["/injective.permissions.v1beta1.MsgCreateNamespace", MsgCreateNamespace], ["/injective.permissions.v1beta1.MsgUpdateNamespace", MsgUpdateNamespace], ["/injective.permissions.v1beta1.MsgUpdateActorRoles", MsgUpdateActorRoles], ["/injective.permissions.v1beta1.MsgClaimVoucher", MsgClaimVoucher]];
 export const MessageComposer = {
   encoded: {

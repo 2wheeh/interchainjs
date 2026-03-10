@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgSend } from "./tx";
-import { send } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgSend } from "./tx.js";
+import { send } from "./tx.rpc.func.js";
 /**
  * Send defines a method to send a nft from one account to another account.
  * @name useSend

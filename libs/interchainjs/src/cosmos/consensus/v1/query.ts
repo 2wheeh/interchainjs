@@ -1,7 +1,7 @@
-import { ConsensusParams, ConsensusParamsAmino } from "../../../tendermint/types/params";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { ConsensusParams, ConsensusParamsAmino } from "../../../tendermint/types/params.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryParamsRequest defines the request type for querying x/consensus parameters.
  * @name QueryParamsRequest

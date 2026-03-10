@@ -1,8 +1,8 @@
-import { AccessConfig, AccessConfigAmino, Params, ParamsAmino } from "./types";
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
+import { AccessConfig, AccessConfigAmino, Params, ParamsAmino } from "./types.js";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
 import { fromBase64, toBase64, toUtf8, fromUtf8 } from "@interchainjs/encoding";
 /**
  * MsgStoreCode submit Wasm code to the system

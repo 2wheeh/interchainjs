@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../vue-query";
-import { QueryConfigRequest, QueryConfigResponse } from "./query";
-import { getConfig } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../vue-query.js";
+import { QueryConfigRequest, QueryConfigResponse } from "./query.js";
+import { getConfig } from "./query.rpc.func.js";
 /**
  * Config returns the current app config.
  * @name useGetConfig

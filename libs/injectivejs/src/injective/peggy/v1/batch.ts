@@ -1,7 +1,7 @@
-import { ERC20Token, ERC20TokenAmino } from "./attestation";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { ERC20Token, ERC20TokenAmino } from "./attestation.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * OutgoingTxBatch represents a batch of transactions going from Peggy to ETH
  * @name OutgoingTxBatch

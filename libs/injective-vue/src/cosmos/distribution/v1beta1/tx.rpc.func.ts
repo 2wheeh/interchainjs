@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgSetWithdrawAddress, MsgWithdrawDelegatorReward, MsgWithdrawValidatorCommission, MsgFundCommunityPool, MsgUpdateParams, MsgCommunityPoolSpend, MsgDepositValidatorRewardsPool } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgSetWithdrawAddress, MsgWithdrawDelegatorReward, MsgWithdrawValidatorCommission, MsgFundCommunityPool, MsgUpdateParams, MsgCommunityPoolSpend, MsgDepositValidatorRewardsPool } from "./tx.js";
 /**
  * SetWithdrawAddress defines a method to change the withdraw address
  * for a delegator (or validator self-delegation).

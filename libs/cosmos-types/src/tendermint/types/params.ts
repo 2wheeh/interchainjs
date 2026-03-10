@@ -1,6 +1,6 @@
-import { Duration } from "../../google/protobuf/duration";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { DeepPartial } from "../../helpers";
+import { Duration } from "../../google/protobuf/duration.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { DeepPartial } from "../../helpers.js";
 /**
  * ConsensusParams contains consensus critical parameters that determine the
  * validity of blocks.

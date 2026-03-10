@@ -1,8 +1,8 @@
-import { AccessConfig, AccessConfigAmino } from "../../../cosmwasm/wasm/v1/types";
-import { FundingMode } from "./proposal";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial, isSet } from "../../../helpers";
+import { AccessConfig, AccessConfigAmino } from "../../../cosmwasm/wasm/v1/types.js";
+import { FundingMode } from "./proposal.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial, isSet } from "../../../helpers.js";
 /**
  * @name Params
  * @package injective.wasmx.v1

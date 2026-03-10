@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../helper-func-types";
-import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx";
+import { buildTx } from "../../../../helper-func-types.js";
+import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx.js";
 /**
  * StoreCode defines a rpc handler method for MsgStoreCode.
  * @name storeCode

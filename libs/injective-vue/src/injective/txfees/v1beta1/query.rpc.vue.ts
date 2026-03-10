@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../vue-query";
-import { QueryParamsRequest, QueryParamsResponse, QueryEipBaseFeeRequest, QueryEipBaseFeeResponse } from "./query";
-import { getParams, getGetEipBaseFee } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../vue-query.js";
+import { QueryParamsRequest, QueryParamsResponse, QueryEipBaseFeeRequest, QueryEipBaseFeeResponse } from "./query.js";
+import { getParams, getGetEipBaseFee } from "./query.rpc.func.js";
 /**
  * Params defines a gRPC query method that returns the tokenfactory module's
  * parameters.

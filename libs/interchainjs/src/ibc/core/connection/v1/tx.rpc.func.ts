@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../helper-func-types";
-import { MsgConnectionOpenInit, MsgConnectionOpenTry, MsgConnectionOpenAck, MsgConnectionOpenConfirm, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../../helper-func-types.js";
+import { MsgConnectionOpenInit, MsgConnectionOpenTry, MsgConnectionOpenAck, MsgConnectionOpenConfirm, MsgUpdateParams } from "./tx.js";
 /**
  * ConnectionOpenInit defines a rpc handler method for MsgConnectionOpenInit.
  * @name connectionOpenInit

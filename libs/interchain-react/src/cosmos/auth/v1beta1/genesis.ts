@@ -1,7 +1,7 @@
-import { Params, ParamsAmino } from "./auth";
-import { Any, AnyAmino } from "../../../google/protobuf/any";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
+import { Params, ParamsAmino } from "./auth.js";
+import { Any, AnyAmino } from "../../../google/protobuf/any.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * GenesisState defines the auth module's genesis state.
  * @name GenesisState

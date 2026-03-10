@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../../react-query";
-import { ConfigRequest, ConfigResponse, StatusRequest, StatusResponse } from "./query";
-import { getConfig, getStatus } from "./query.rpc.func";
+import { buildUseQuery } from "../../../../react-query.js";
+import { ConfigRequest, ConfigResponse, StatusRequest, StatusResponse } from "./query.js";
+import { getConfig, getStatus } from "./query.rpc.func.js";
 /**
  * Config queries for the operator configuration.
  * @name useGetConfig

@@ -1,6 +1,6 @@
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
 /**
  * Type defines a classification of message issued from a controller chain to its associated interchain accounts
  * host

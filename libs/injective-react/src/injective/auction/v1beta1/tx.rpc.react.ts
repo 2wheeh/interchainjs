@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgBid, MsgUpdateParams } from "./tx";
-import { bid, updateParams } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgBid, MsgUpdateParams } from "./tx.js";
+import { bid, updateParams } from "./tx.rpc.func.js";
 /**
  * Bid defines a method for placing a bid for an auction
  * @name useBid

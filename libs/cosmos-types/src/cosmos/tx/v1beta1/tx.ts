@@ -1,10 +1,10 @@
-import { Any } from "../../../google/protobuf/any";
-import { Timestamp } from "../../../google/protobuf/timestamp";
-import { SignMode } from "../signing/v1beta1/signing";
-import { CompactBitArray } from "../../crypto/multisig/v1beta1/multisig";
-import { Coin } from "../../base/v1beta1/coin";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, toTimestamp, fromTimestamp } from "../../../helpers";
+import { Any } from "../../../google/protobuf/any.js";
+import { Timestamp } from "../../../google/protobuf/timestamp.js";
+import { SignMode } from "../signing/v1beta1/signing.js";
+import { CompactBitArray } from "../../crypto/multisig/v1beta1/multisig.js";
+import { Coin } from "../../base/v1beta1/coin.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, toTimestamp, fromTimestamp } from "../../../helpers.js";
 /**
  * Tx is the standard type used for broadcasting transactions.
  * @name Tx

@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../../../helper-func-types";
-import { QueryInterchainAccountRequest, QueryInterchainAccountResponse, QueryParamsRequest, QueryParamsResponse } from "./query";
+import { buildQuery } from "../../../../../helper-func-types.js";
+import { QueryInterchainAccountRequest, QueryInterchainAccountResponse, QueryParamsRequest, QueryParamsResponse } from "./query.js";
 /**
  * InterchainAccount returns the interchain account address for a given owner address on a given connection
  * @name getInterchainAccount

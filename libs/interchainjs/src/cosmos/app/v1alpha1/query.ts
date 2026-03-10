@@ -1,7 +1,7 @@
-import { Config, ConfigAmino } from "./config";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Config, ConfigAmino } from "./config.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryConfigRequest is the Query/Config request type.
  * @name QueryConfigRequest

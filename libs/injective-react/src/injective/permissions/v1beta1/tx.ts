@@ -1,8 +1,8 @@
-import { Params, ParamsAmino } from "../../../cosmos/bank/v1beta1/bank";
-import { Namespace, NamespaceAmino, Role, RoleAmino, RoleManager, RoleManagerAmino, PolicyStatus, PolicyStatusAmino, PolicyManagerCapability, PolicyManagerCapabilityAmino, RoleActors, RoleActorsAmino } from "./permissions";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { Params, ParamsAmino } from "../../../cosmos/bank/v1beta1/bank.js";
+import { Namespace, NamespaceAmino, Role, RoleAmino, RoleManager, RoleManagerAmino, PolicyStatus, PolicyStatusAmino, PolicyManagerCapability, PolicyManagerCapabilityAmino, RoleActors, RoleActorsAmino } from "./permissions.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * @name MsgUpdateParams
  * @package injective.permissions.v1beta1

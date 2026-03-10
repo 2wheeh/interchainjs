@@ -1,10 +1,10 @@
-import { Proof, ProofAmino } from "../crypto/proof";
-import { Consensus, ConsensusAmino } from "../version/types";
-import { Timestamp } from "../../google/protobuf/timestamp";
-import { BlockIDFlag, ValidatorSet, ValidatorSetAmino } from "./validator";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes, toTimestamp, fromTimestamp, isSet } from "../../helpers";
-import { GlobalDecoderRegistry } from "../../registry";
+import { Proof, ProofAmino } from "../crypto/proof.js";
+import { Consensus, ConsensusAmino } from "../version/types.js";
+import { Timestamp } from "../../google/protobuf/timestamp.js";
+import { BlockIDFlag, ValidatorSet, ValidatorSetAmino } from "./validator.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes, toTimestamp, fromTimestamp, isSet } from "../../helpers.js";
+import { GlobalDecoderRegistry } from "../../registry.js";
 /** SignedMsgType is a type of signed message in the consensus. */
 export enum SignedMsgType {
   SIGNED_MSG_TYPE_UNKNOWN = 0,

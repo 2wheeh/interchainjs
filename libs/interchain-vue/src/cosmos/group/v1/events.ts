@@ -1,7 +1,7 @@
-import { ProposalExecutorResult, ProposalStatus, TallyResult, TallyResultAmino } from "./types";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, isSet } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { ProposalExecutorResult, ProposalStatus, TallyResult, TallyResultAmino } from "./types.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, isSet } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * EventCreateGroup is an event emitted when a group is created.
  * @name EventCreateGroup

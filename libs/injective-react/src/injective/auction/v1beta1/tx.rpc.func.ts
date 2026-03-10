@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgBid, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgBid, MsgUpdateParams } from "./tx.js";
 /**
  * Bid defines a method for placing a bid for an auction
  * @name bid

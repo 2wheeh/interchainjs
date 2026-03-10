@@ -30,10 +30,10 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "makage build",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "lint": "eslint . --fix",
-    "prepack": "makage build"
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "dependencies": {
     "@interchainjs/encoding": "workspace:^",
@@ -48,5 +48,6 @@
   ],
   "devDependencies": {
     "makage": "^0.1.12"
-  }
+  },
+  "type": "module"
 }

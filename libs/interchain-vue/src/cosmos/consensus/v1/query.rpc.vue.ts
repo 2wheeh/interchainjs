@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../vue-query";
-import { QueryParamsRequest, QueryParamsResponse } from "./query";
-import { getParams } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../vue-query.js";
+import { QueryParamsRequest, QueryParamsResponse } from "./query.js";
+import { getParams } from "./query.rpc.func.js";
 /**
  * Params queries the parameters of x/consensus module.
  * @name useGetParams

@@ -1,9 +1,9 @@
-import { Params, ParamsAmino, InsuranceFund, InsuranceFundAmino } from "./insurance";
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { GenesisState, GenesisStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino, InsuranceFund, InsuranceFundAmino } from "./insurance.js";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { GenesisState, GenesisStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryInsuranceParamsRequest is the request type for the Query/InsuranceParams
  * RPC method.

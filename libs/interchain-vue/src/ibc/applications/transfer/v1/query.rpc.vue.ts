@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../../vue-query";
-import { QueryParamsRequest, QueryParamsResponse, QueryDenomsRequest, QueryDenomsResponse, QueryDenomRequest, QueryDenomResponse, QueryDenomHashRequest, QueryDenomHashResponse, QueryEscrowAddressRequest, QueryEscrowAddressResponse, QueryTotalEscrowForDenomRequest, QueryTotalEscrowForDenomResponse } from "./query";
-import { getParams, getDenoms, getDenom, getDenomHash, getEscrowAddress, getTotalEscrowForDenom } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../../vue-query.js";
+import { QueryParamsRequest, QueryParamsResponse, QueryDenomsRequest, QueryDenomsResponse, QueryDenomRequest, QueryDenomResponse, QueryDenomHashRequest, QueryDenomHashResponse, QueryEscrowAddressRequest, QueryEscrowAddressResponse, QueryTotalEscrowForDenomRequest, QueryTotalEscrowForDenomResponse } from "./query.js";
+import { getParams, getDenoms, getDenom, getDenomHash, getEscrowAddress, getTotalEscrowForDenom } from "./query.rpc.func.js";
 /**
  * Params queries all parameters of the ibc-transfer module.
  * @name useGetParams

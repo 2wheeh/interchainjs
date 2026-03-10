@@ -1,7 +1,7 @@
-import { ContinuousFund, ContinuousFundAmino, Params, ParamsAmino } from "./types";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { ContinuousFund, ContinuousFundAmino, Params, ParamsAmino } from "./types.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * GenesisState defines the protocolpool module's genesis state.
  * @name GenesisState

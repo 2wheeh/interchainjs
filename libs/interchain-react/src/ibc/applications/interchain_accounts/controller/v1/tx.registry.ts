@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../../../types";
-import { MsgRegisterInterchainAccount, MsgSendTx, MsgUpdateParams } from "./tx";
+import { TelescopeGeneratedType } from "../../../../../types.js";
+import { MsgRegisterInterchainAccount, MsgSendTx, MsgUpdateParams } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/ibc.applications.interchain_accounts.controller.v1.MsgRegisterInterchainAccount", MsgRegisterInterchainAccount], ["/ibc.applications.interchain_accounts.controller.v1.MsgSendTx", MsgSendTx], ["/ibc.applications.interchain_accounts.controller.v1.MsgUpdateParams", MsgUpdateParams]];
 export const MessageComposer = {
   encoded: {

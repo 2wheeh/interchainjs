@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../../types";
-import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx";
+import { TelescopeGeneratedType } from "../../../../types.js";
+import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/ibc.core.client.v2.MsgRegisterCounterparty", MsgRegisterCounterparty], ["/ibc.core.client.v2.MsgUpdateClientConfig", MsgUpdateClientConfig]];
 export const MessageComposer = {
   encoded: {

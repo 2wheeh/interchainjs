@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../helper-func-types";
-import { MsgTransfer, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../../helper-func-types.js";
+import { MsgTransfer, MsgUpdateParams } from "./tx.js";
 /**
  * Transfer defines a rpc handler method for MsgTransfer.
  * @name transfer

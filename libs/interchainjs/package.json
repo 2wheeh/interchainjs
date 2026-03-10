@@ -30,7 +30,7 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "makage build",
+    "build": "makage build && node ../../scripts/fix-dist-type.mjs",
     "build:dev": "makage build",
     "lint": "eslint . --fix",
     "starship": "starship --config ./starship/configs/config.yaml",
@@ -40,7 +40,7 @@
     "starship:watch": "jest --watch --config ./jest.starship.config.js",
     "starship:all": "pnpm starship start",
     "starship:clean": "pnpm starship stop",
-    "prepack": "makage build"
+    "prepack": "makage build && node ../../scripts/fix-dist-type.mjs"
   },
   "dependencies": {
     "@interchainjs/cosmos": "workspace:*",
@@ -68,5 +68,6 @@
     "transaction",
     "cosmjs",
     "wallet"
-  ]
+  ],
+  "type": "module"
 }

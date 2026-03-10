@@ -1,9 +1,9 @@
-import { Denom, DenomAmino } from "./token";
-import { Params, ParamsAmino } from "./transfer";
-import { Coin, CoinAmino } from "../../../../cosmos/base/v1beta1/coin";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { Denom, DenomAmino } from "./token.js";
+import { Params, ParamsAmino } from "./transfer.js";
+import { Coin, CoinAmino } from "../../../../cosmos/base/v1beta1/coin.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * GenesisState defines the ibc-transfer genesis state
  * @name GenesisState

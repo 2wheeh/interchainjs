@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../../../vue-query";
-import { MsgRegisterInterchainAccount, MsgSendTx, MsgUpdateParams } from "./tx";
-import { registerInterchainAccount, sendTx, updateParams } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../../../vue-query.js";
+import { MsgRegisterInterchainAccount, MsgSendTx, MsgUpdateParams } from "./tx.js";
+import { registerInterchainAccount, sendTx, updateParams } from "./tx.rpc.func.js";
 /**
  * RegisterInterchainAccount defines a rpc handler for MsgRegisterInterchainAccount.
  * @name useRegisterInterchainAccount

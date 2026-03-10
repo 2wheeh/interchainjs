@@ -1,9 +1,9 @@
-import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../../../cosmos/base/query/v1beta1/pagination";
-import { Height, HeightAmino } from "../../client/v1/client";
-import { PacketState, PacketStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers";
-import { GlobalDecoderRegistry } from "../../../../registry";
+import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../../../cosmos/base/query/v1beta1/pagination.js";
+import { Height, HeightAmino } from "../../client/v1/client.js";
+import { PacketState, PacketStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
 /**
  * QueryNextSequenceSendRequest is the request type for the Query/QueryNextSequenceSend RPC method
  * @name QueryNextSequenceSendRequest

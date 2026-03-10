@@ -1,7 +1,7 @@
-import { ModuleOptions, ModuleOptionsAmino } from "./options";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, isSet } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { ModuleOptions, ModuleOptionsAmino } from "./options.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, isSet } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * AppOptionsRequest is the RemoteInfoService/AppOptions request type.
  * @name AppOptionsRequest

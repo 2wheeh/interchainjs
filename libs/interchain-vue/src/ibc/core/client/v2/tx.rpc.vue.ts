@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../../vue-query";
-import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx";
-import { registerCounterparty, updateClientConfig } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../../vue-query.js";
+import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx.js";
+import { registerCounterparty, updateClientConfig } from "./tx.rpc.func.js";
 /**
  * RegisterCounterparty defines a rpc handler method for MsgRegisterCounterparty.
  * @name useRegisterCounterparty

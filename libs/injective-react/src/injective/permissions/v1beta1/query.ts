@@ -1,10 +1,10 @@
-import { Params, ParamsAmino } from "./params";
-import { Namespace, NamespaceAmino, RoleManager, RoleManagerAmino, PolicyStatus, PolicyStatusAmino, PolicyManagerCapability, PolicyManagerCapabilityAmino, AddressVoucher, AddressVoucherAmino } from "./permissions";
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { GenesisState, GenesisStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino } from "./params.js";
+import { Namespace, NamespaceAmino, RoleManager, RoleManagerAmino, PolicyStatus, PolicyStatusAmino, PolicyManagerCapability, PolicyManagerCapabilityAmino, AddressVoucher, AddressVoucherAmino } from "./permissions.js";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { GenesisState, GenesisStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryParamsRequest is the request type for the Query/Params RPC method.
  * @name QueryParamsRequest

@@ -1,7 +1,7 @@
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, isSet } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, isSet } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /** each Action enum value should be a power of two */
 export enum Action {
   /** UNSPECIFIED - 0 is reserved for ACTION_UNSPECIFIED */

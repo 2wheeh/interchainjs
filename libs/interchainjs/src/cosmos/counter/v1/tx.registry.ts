@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgIncreaseCounter } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgIncreaseCounter } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/cosmos.counter.v1.MsgIncreaseCounter", MsgIncreaseCounter]];
 export const MessageComposer = {
   encoded: {

@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../../types";
-import { MsgTransfer, MsgUpdateParams } from "./tx";
+import { TelescopeGeneratedType } from "../../../../types.js";
+import { MsgTransfer, MsgUpdateParams } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/ibc.applications.transfer.v1.MsgTransfer", MsgTransfer], ["/ibc.applications.transfer.v1.MsgUpdateParams", MsgUpdateParams]];
 export const MessageComposer = {
   encoded: {

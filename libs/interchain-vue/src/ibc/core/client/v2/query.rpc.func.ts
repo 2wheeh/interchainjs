@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../../helper-func-types";
-import { QueryCounterpartyInfoRequest, QueryCounterpartyInfoResponse, QueryConfigRequest, QueryConfigResponse } from "./query";
+import { buildQuery } from "../../../../helper-func-types.js";
+import { QueryCounterpartyInfoRequest, QueryCounterpartyInfoResponse, QueryConfigRequest, QueryConfigResponse } from "./query.js";
 /**
  * CounterpartyInfo queries an IBC light counter party info.
  * @name getCounterpartyInfo

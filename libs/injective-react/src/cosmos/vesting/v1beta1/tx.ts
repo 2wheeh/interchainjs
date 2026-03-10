@@ -1,8 +1,8 @@
-import { Coin, CoinAmino } from "../../base/v1beta1/coin";
-import { Period, PeriodAmino } from "./vesting";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Coin, CoinAmino } from "../../base/v1beta1/coin.js";
+import { Period, PeriodAmino } from "./vesting.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * MsgCreateVestingAccount defines a message that enables creating a vesting
  * account.

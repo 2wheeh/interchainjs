@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../../vue-query";
-import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx";
-import { storeCode, removeChecksum, migrateContract } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../../vue-query.js";
+import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx.js";
+import { storeCode, removeChecksum, migrateContract } from "./tx.rpc.func.js";
 /**
  * StoreCode defines a rpc handler method for MsgStoreCode.
  * @name useStoreCode

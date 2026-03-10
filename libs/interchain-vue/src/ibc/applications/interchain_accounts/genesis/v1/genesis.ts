@@ -1,10 +1,10 @@
-import { Params as Params1 } from "../../controller/v1/controller";
-import { ParamsAmino as Params1Amino } from "../../controller/v1/controller";
-import { Params as Params2 } from "../../host/v1/host";
-import { ParamsAmino as Params2Amino } from "../../host/v1/host";
-import { BinaryReader, BinaryWriter } from "../../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../../registry";
-import { DeepPartial } from "../../../../../helpers";
+import { Params as Params1 } from "../../controller/v1/controller.js";
+import { ParamsAmino as Params1Amino } from "../../controller/v1/controller.js";
+import { Params as Params2 } from "../../host/v1/host.js";
+import { ParamsAmino as Params2Amino } from "../../host/v1/host.js";
+import { BinaryReader, BinaryWriter } from "../../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../../registry.js";
+import { DeepPartial } from "../../../../../helpers.js";
 /**
  * GenesisState defines the interchain accounts genesis state
  * @name GenesisState

@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../../vue-query";
-import { ListAllInterfacesRequest, ListAllInterfacesResponse, ListImplementationsRequest, ListImplementationsResponse } from "./reflection";
-import { getListAllInterfaces, getListImplementations } from "./reflection.rpc.func";
+import { buildUseVueQuery } from "../../../../vue-query.js";
+import { ListAllInterfacesRequest, ListAllInterfacesResponse, ListImplementationsRequest, ListImplementationsResponse } from "./reflection.js";
+import { getListAllInterfaces, getListImplementations } from "./reflection.rpc.func.js";
 /**
  * ListAllInterfaces lists all the interfaces registered in the interface
  * registry.

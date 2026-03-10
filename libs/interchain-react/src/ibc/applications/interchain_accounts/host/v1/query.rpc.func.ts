@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../../../helper-func-types";
-import { QueryParamsRequest, QueryParamsResponse } from "./query";
+import { buildQuery } from "../../../../../helper-func-types.js";
+import { QueryParamsRequest, QueryParamsResponse } from "./query.js";
 /**
  * Params queries all parameters of the ICA host submodule.
  * @name getParams

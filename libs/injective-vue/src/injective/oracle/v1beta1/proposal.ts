@@ -1,7 +1,7 @@
-import { BandOracleRequest, BandOracleRequestAmino, BandIBCParams, BandIBCParamsAmino } from "./oracle";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { BandOracleRequest, BandOracleRequestAmino, BandIBCParams, BandIBCParamsAmino } from "./oracle.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * @name GrantBandOraclePrivilegeProposal
  * @package injective.oracle.v1beta1

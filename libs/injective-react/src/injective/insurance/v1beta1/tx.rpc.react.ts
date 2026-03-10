@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgCreateInsuranceFund, MsgUnderwrite, MsgRequestRedemption, MsgUpdateParams } from "./tx";
-import { createInsuranceFund, underwrite, requestRedemption, updateParams } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgCreateInsuranceFund, MsgUnderwrite, MsgRequestRedemption, MsgUpdateParams } from "./tx.js";
+import { createInsuranceFund, underwrite, requestRedemption, updateParams } from "./tx.rpc.func.js";
 /**
  * CreateInsuranceFund defines a method for creating an insurance fund
  * @name useCreateInsuranceFund

@@ -4,8 +4,8 @@
 * and run the transpile command or npm scripts command that is used to regenerate this bundle.
 */
 
-import { IBinaryReader, IBinaryWriter } from "./binary";
-import { Any } from "./google/protobuf/any";
+import { IBinaryReader, IBinaryWriter } from "./binary.js";
+import { Any } from "./google/protobuf/any.js";
 
 import { HttpEndpoint } from "@interchainjs/types";
 

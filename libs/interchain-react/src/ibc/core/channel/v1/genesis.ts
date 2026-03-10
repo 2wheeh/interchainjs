@@ -1,7 +1,7 @@
-import { IdentifiedChannel, IdentifiedChannelAmino, PacketState, PacketStateAmino } from "./channel";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial } from "../../../../helpers";
-import { GlobalDecoderRegistry } from "../../../../registry";
+import { IdentifiedChannel, IdentifiedChannelAmino, PacketState, PacketStateAmino } from "./channel.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial } from "../../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
 /**
  * GenesisState defines the ibc channel submodule's genesis state.
  * @name GenesisState

@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx";
-import { softwareUpgrade, cancelUpgrade } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx.js";
+import { softwareUpgrade, cancelUpgrade } from "./tx.rpc.func.js";
 /**
  * SoftwareUpgrade is a governance operation for initiating a software upgrade.
  * @name useSoftwareUpgrade

@@ -1,9 +1,9 @@
-import { Counterparty, CounterpartyAmino, Version, VersionAmino } from "./connection";
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { Height, HeightAmino, Params, ParamsAmino } from "../../client/v1/client";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers";
+import { Counterparty, CounterpartyAmino, Version, VersionAmino } from "./connection.js";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { Height, HeightAmino, Params, ParamsAmino } from "../../client/v1/client.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
 /**
  * MsgConnectionOpenInit defines the msg sent by an account on Chain A to
  * initialize a connection with Chain B.

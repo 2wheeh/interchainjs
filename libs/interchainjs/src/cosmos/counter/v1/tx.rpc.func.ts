@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgIncreaseCounter } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgIncreaseCounter } from "./tx.js";
 /**
  * IncreaseCount increments the counter by the specified amount.
  * @name increaseCount

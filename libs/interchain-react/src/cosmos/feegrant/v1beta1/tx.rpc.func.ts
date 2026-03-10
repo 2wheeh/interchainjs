@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgGrantAllowance, MsgRevokeAllowance, MsgPruneAllowances } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgGrantAllowance, MsgRevokeAllowance, MsgPruneAllowances } from "./tx.js";
 /**
  * GrantAllowance grants fee allowance to the grantee on the granter's
  * account with the provided expiration time.

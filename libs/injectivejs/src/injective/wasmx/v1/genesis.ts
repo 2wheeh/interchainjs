@@ -1,7 +1,7 @@
-import { RegisteredContract, RegisteredContractAmino, Params, ParamsAmino } from "./wasmx";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial } from "../../../helpers";
+import { RegisteredContract, RegisteredContractAmino, Params, ParamsAmino } from "./wasmx.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial } from "../../../helpers.js";
 /**
  * @name RegisteredContractWithAddress
  * @package injective.wasmx.v1

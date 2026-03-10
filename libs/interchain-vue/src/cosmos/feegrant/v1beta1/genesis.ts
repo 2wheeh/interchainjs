@@ -1,7 +1,7 @@
-import { Grant, GrantAmino } from "./feegrant";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Grant, GrantAmino } from "./feegrant.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * GenesisState contains a set of fee allowances, persisted from the store
  * @name GenesisState

@@ -1,13 +1,13 @@
-import { Duration, DurationAmino } from "../../../../google/protobuf/duration";
-import { Height, HeightAmino } from "../../../core/client/v1/client";
-import { ProofSpec, ProofSpecAmino } from "../../../../cosmos/ics23/v1/proofs";
-import { Timestamp } from "../../../../google/protobuf/timestamp";
-import { MerkleRoot, MerkleRootAmino } from "../../../core/commitment/v1/commitment";
-import { SignedHeader, SignedHeaderAmino } from "../../../../tendermint/types/types";
-import { ValidatorSet, ValidatorSetAmino } from "../../../../tendermint/types/validator";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, toTimestamp, fromTimestamp, bytesFromBase64, base64FromBytes } from "../../../../helpers";
+import { Duration, DurationAmino } from "../../../../google/protobuf/duration.js";
+import { Height, HeightAmino } from "../../../core/client/v1/client.js";
+import { ProofSpec, ProofSpecAmino } from "../../../../cosmos/ics23/v1/proofs.js";
+import { Timestamp } from "../../../../google/protobuf/timestamp.js";
+import { MerkleRoot, MerkleRootAmino } from "../../../core/commitment/v1/commitment.js";
+import { SignedHeader, SignedHeaderAmino } from "../../../../tendermint/types/types.js";
+import { ValidatorSet, ValidatorSetAmino } from "../../../../tendermint/types/validator.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, toTimestamp, fromTimestamp, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
 /**
  * ClientState from Tendermint tracks the current validator set, latest height,
  * and a possible frozen height.

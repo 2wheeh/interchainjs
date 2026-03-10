@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgCreateVestingAccount, MsgCreatePermanentLockedAccount, MsgCreatePeriodicVestingAccount } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgCreateVestingAccount, MsgCreatePermanentLockedAccount, MsgCreatePeriodicVestingAccount } from "./tx.js";
 /**
  * CreateVestingAccount defines a method that enables creating a vesting
  * account.

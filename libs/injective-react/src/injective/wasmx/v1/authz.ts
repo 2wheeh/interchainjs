@@ -1,7 +1,7 @@
-import { ContractGrant, ContractGrantAmino } from "../../../cosmwasm/wasm/v1/authz";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { ContractGrant, ContractGrantAmino } from "../../../cosmwasm/wasm/v1/authz.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * ContractExecutionAuthorization defines authorization for wasm execute.
  * Since: wasmd 0.30

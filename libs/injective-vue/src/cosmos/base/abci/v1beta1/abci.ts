@@ -1,9 +1,9 @@
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { Event, EventAmino } from "../../../../tendermint/abci/types";
-import { Block, BlockAmino } from "../../../../tendermint/types/block";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { Event, EventAmino } from "../../../../tendermint/abci/types.js";
+import { Block, BlockAmino } from "../../../../tendermint/types/block.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../../helpers.js";
 /**
  * TxResponse defines a structure containing relevant tx data and metadata. The
  * tags are stringified and the log is JSON decoded.

@@ -1,9 +1,9 @@
-import { Params, ParamsAmino } from "./params";
-import { DenomAuthorityMetadata, DenomAuthorityMetadataAmino } from "./authorityMetadata";
-import { GenesisState, GenesisStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino } from "./params.js";
+import { DenomAuthorityMetadata, DenomAuthorityMetadataAmino } from "./authorityMetadata.js";
+import { GenesisState, GenesisStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * QueryParamsRequest is the request type for the Query/Params RPC method.
  * @name QueryParamsRequest

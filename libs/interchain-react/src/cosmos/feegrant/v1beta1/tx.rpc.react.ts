@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgGrantAllowance, MsgRevokeAllowance, MsgPruneAllowances } from "./tx";
-import { grantAllowance, revokeAllowance, pruneAllowances } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgGrantAllowance, MsgRevokeAllowance, MsgPruneAllowances } from "./tx.js";
+import { grantAllowance, revokeAllowance, pruneAllowances } from "./tx.rpc.func.js";
 /**
  * GrantAllowance grants fee allowance to the grantee on the granter's
  * account with the provided expiration time.

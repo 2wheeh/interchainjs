@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgUpdateParams } from "./tx.js";
 /**
  * UpdateParams defines a governance operation for updating the x/mint module
  * parameters. The authority is defaults to the x/gov module account.

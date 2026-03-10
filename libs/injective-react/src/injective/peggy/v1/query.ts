@@ -1,12 +1,12 @@
-import { Params, ParamsAmino } from "./params";
-import { Valset, ValsetAmino, LastClaimEvent, LastClaimEventAmino } from "./types";
-import { MsgValsetConfirm, MsgValsetConfirmAmino, MsgConfirmBatch, MsgConfirmBatchAmino } from "./msgs";
-import { BatchFees, BatchFeesAmino } from "./pool";
-import { OutgoingTxBatch, OutgoingTxBatchAmino, OutgoingTransferTx, OutgoingTransferTxAmino } from "./batch";
-import { GenesisState, GenesisStateAmino } from "./genesis";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino } from "./params.js";
+import { Valset, ValsetAmino, LastClaimEvent, LastClaimEventAmino } from "./types.js";
+import { MsgValsetConfirm, MsgValsetConfirmAmino, MsgConfirmBatch, MsgConfirmBatchAmino } from "./msgs.js";
+import { BatchFees, BatchFeesAmino } from "./pool.js";
+import { OutgoingTxBatch, OutgoingTxBatchAmino, OutgoingTransferTx, OutgoingTransferTxAmino } from "./batch.js";
+import { GenesisState, GenesisStateAmino } from "./genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * @name QueryParamsRequest
  * @package injective.peggy.v1

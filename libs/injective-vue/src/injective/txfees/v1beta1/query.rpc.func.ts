@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../helper-func-types";
-import { QueryParamsRequest, QueryParamsResponse, QueryEipBaseFeeRequest, QueryEipBaseFeeResponse } from "./query";
+import { buildQuery } from "../../../helper-func-types.js";
+import { QueryParamsRequest, QueryParamsResponse, QueryEipBaseFeeRequest, QueryEipBaseFeeResponse } from "./query.js";
 /**
  * Params defines a gRPC query method that returns the tokenfactory module's
  * parameters.

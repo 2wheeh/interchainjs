@@ -1,10 +1,10 @@
-import { Duration, DurationAmino } from "../../../google/protobuf/duration";
-import { OracleType } from "../../oracle/v1beta1/oracle";
-import { Timestamp } from "../../../google/protobuf/timestamp";
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial, isSet, toTimestamp, fromTimestamp } from "../../../helpers";
+import { Duration, DurationAmino } from "../../../google/protobuf/duration.js";
+import { OracleType } from "../../oracle/v1beta1/oracle.js";
+import { Timestamp } from "../../../google/protobuf/timestamp.js";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial, isSet, toTimestamp, fromTimestamp } from "../../../helpers.js";
 /**
  * @name Params
  * @package injective.insurance.v1beta1

@@ -1,8 +1,8 @@
-import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, isSet, bytesFromBase64, base64FromBytes } from "../../../helpers";
+import { Coin, CoinAmino } from "../../../cosmos/base/v1beta1/coin.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, isSet, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
 import { Decimal } from "@interchainjs/math";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 export enum OracleType {
   Unspecified = 0,
   Band = 1,

@@ -1,16 +1,16 @@
-import { GenesisState as GenesisState1 } from "../../client/v1/genesis";
-import { GenesisStateAmino as GenesisState1Amino } from "../../client/v1/genesis";
-import { GenesisState as GenesisState2 } from "../../connection/v1/genesis";
-import { GenesisStateAmino as GenesisState2Amino } from "../../connection/v1/genesis";
-import { GenesisState as GenesisState3 } from "../../channel/v1/genesis";
-import { GenesisStateAmino as GenesisState3Amino } from "../../channel/v1/genesis";
-import { GenesisState as GenesisState4 } from "../../client/v2/genesis";
-import { GenesisStateAmino as GenesisState4Amino } from "../../client/v2/genesis";
-import { GenesisState as GenesisState5 } from "../../channel/v2/genesis";
-import { GenesisStateAmino as GenesisState5Amino } from "../../channel/v2/genesis";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { GenesisState as GenesisState1 } from "../../client/v1/genesis.js";
+import { GenesisStateAmino as GenesisState1Amino } from "../../client/v1/genesis.js";
+import { GenesisState as GenesisState2 } from "../../connection/v1/genesis.js";
+import { GenesisStateAmino as GenesisState2Amino } from "../../connection/v1/genesis.js";
+import { GenesisState as GenesisState3 } from "../../channel/v1/genesis.js";
+import { GenesisStateAmino as GenesisState3Amino } from "../../channel/v1/genesis.js";
+import { GenesisState as GenesisState4 } from "../../client/v2/genesis.js";
+import { GenesisStateAmino as GenesisState4Amino } from "../../client/v2/genesis.js";
+import { GenesisState as GenesisState5 } from "../../channel/v2/genesis.js";
+import { GenesisStateAmino as GenesisState5Amino } from "../../channel/v2/genesis.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * GenesisState defines the ibc module's genesis state.
  * @name GenesisState

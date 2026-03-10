@@ -1,7 +1,7 @@
-import { MerklePrefix, MerklePrefixAmino } from "../../commitment/v1/commitment";
-import { isSet, DeepPartial } from "../../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
+import { MerklePrefix, MerklePrefixAmino } from "../../commitment/v1/commitment.js";
+import { isSet, DeepPartial } from "../../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
 /**
  * State defines if a connection is in one of the following states:
  * INIT, TRYOPEN, OPEN or UNINITIALIZED.

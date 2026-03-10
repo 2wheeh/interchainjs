@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgLoadTest } from "./tx";
-import { loadTest } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgLoadTest } from "./tx.js";
+import { loadTest } from "./tx.rpc.func.js";
 /**
  * LoadTest defines a method for executing a sequence of load test operations.
  * @name useLoadTest

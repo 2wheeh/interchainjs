@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../helper-func-types";
-import { QueryConfigRequest, QueryConfigResponse } from "./query";
+import { buildQuery } from "../../../helper-func-types.js";
+import { QueryConfigRequest, QueryConfigResponse } from "./query.js";
 /**
  * Config returns the current app config.
  * @name getConfig

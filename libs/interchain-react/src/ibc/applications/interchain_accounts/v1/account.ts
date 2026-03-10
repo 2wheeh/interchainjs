@@ -1,7 +1,7 @@
-import { BaseAccount, BaseAccountAmino } from "../../../../cosmos/auth/v1beta1/auth";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { BaseAccount, BaseAccountAmino } from "../../../../cosmos/auth/v1beta1/auth.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * An InterchainAccount is defined as a BaseAccount & the address of the account owner on the controller chain
  * @name InterchainAccount

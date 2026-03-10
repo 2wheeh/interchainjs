@@ -1,6 +1,6 @@
-import { Duration, DurationAmino } from "../../../../google/protobuf/duration";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial } from "../../../../helpers";
+import { Duration, DurationAmino } from "../../../../google/protobuf/duration.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * Module is the config object of the group module.
  * @name Module

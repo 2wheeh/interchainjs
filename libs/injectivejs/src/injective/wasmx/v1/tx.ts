@@ -1,8 +1,8 @@
-import { Params, ParamsAmino } from "./wasmx";
-import { ContractRegistrationRequest, ContractRegistrationRequestAmino } from "./proposal";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Params, ParamsAmino } from "./wasmx.js";
+import { ContractRegistrationRequest, ContractRegistrationRequestAmino } from "./proposal.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /**
  * MsgExecuteContractCompat submits the given message data to a smart contract,
  * compatible with EIP712

@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../helper-func-types";
-import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx";
+import { buildTx } from "../../../../helper-func-types.js";
+import { MsgRegisterCounterparty, MsgUpdateClientConfig } from "./tx.js";
 /**
  * RegisterCounterparty defines a rpc handler method for MsgRegisterCounterparty.
  * @name registerCounterparty

@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx";
-import { softwareUpgrade, cancelUpgrade } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgSoftwareUpgrade, MsgCancelUpgrade } from "./tx.js";
+import { softwareUpgrade, cancelUpgrade } from "./tx.rpc.func.js";
 /**
  * SoftwareUpgrade is a governance operation for initiating a software upgrade.
  * @name useSoftwareUpgrade

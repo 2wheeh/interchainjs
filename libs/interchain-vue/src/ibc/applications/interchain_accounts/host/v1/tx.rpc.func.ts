@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../../helper-func-types";
-import { MsgUpdateParams, MsgModuleQuerySafe } from "./tx";
+import { buildTx } from "../../../../../helper-func-types.js";
+import { MsgUpdateParams, MsgModuleQuerySafe } from "./tx.js";
 /**
  * UpdateParams defines a rpc handler for MsgUpdateParams.
  * @name updateParams

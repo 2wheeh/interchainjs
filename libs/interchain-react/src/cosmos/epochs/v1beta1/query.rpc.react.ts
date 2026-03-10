@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../react-query";
-import { QueryEpochInfosRequest, QueryEpochInfosResponse, QueryCurrentEpochRequest, QueryCurrentEpochResponse } from "./query";
-import { getEpochInfos, getCurrentEpoch } from "./query.rpc.func";
+import { buildUseQuery } from "../../../react-query.js";
+import { QueryEpochInfosRequest, QueryEpochInfosResponse, QueryCurrentEpochRequest, QueryCurrentEpochResponse } from "./query.js";
+import { getEpochInfos, getCurrentEpoch } from "./query.rpc.func.js";
 /**
  * EpochInfos provide running epochInfos
  * @name useGetEpochInfos

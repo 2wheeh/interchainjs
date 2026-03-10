@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../../../react-query";
-import { MsgUpdateParams, MsgModuleQuerySafe } from "./tx";
-import { updateParams, moduleQuerySafe } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../../../react-query.js";
+import { MsgUpdateParams, MsgModuleQuerySafe } from "./tx.js";
+import { updateParams, moduleQuerySafe } from "./tx.rpc.func.js";
 /**
  * UpdateParams defines a rpc handler for MsgUpdateParams.
  * @name useUpdateParams

@@ -1,10 +1,10 @@
-import { Tx } from "./tx";
-import { PageRequest, PageResponse } from "../../base/query/v1beta1/pagination";
-import { TxResponse, GasInfo, Result } from "../../base/abci/v1beta1/abci";
-import { BlockID } from "../../../tendermint/types/types";
-import { Block } from "../../../tendermint/types/block";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { DeepPartial } from "../../../helpers";
+import { Tx } from "./tx.js";
+import { PageRequest, PageResponse } from "../../base/query/v1beta1/pagination.js";
+import { TxResponse, GasInfo, Result } from "../../base/abci/v1beta1/abci.js";
+import { BlockID } from "../../../tendermint/types/types.js";
+import { Block } from "../../../tendermint/types/block.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { DeepPartial } from "../../../helpers.js";
 /** OrderBy defines the sorting order */
 export enum OrderBy {
   /**

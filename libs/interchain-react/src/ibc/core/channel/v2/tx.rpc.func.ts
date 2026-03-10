@@ -1,5 +1,5 @@
-import { buildTx } from "../../../../helper-func-types";
-import { MsgSendPacket, MsgRecvPacket, MsgTimeout, MsgAcknowledgement } from "./tx";
+import { buildTx } from "../../../../helper-func-types.js";
+import { MsgSendPacket, MsgRecvPacket, MsgTimeout, MsgAcknowledgement } from "./tx.js";
 /**
  * SendPacket defines a rpc handler method for MsgSendPacket.
  * @name sendPacket

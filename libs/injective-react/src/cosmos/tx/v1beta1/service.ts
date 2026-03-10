@@ -1,11 +1,11 @@
-import { Tx, TxAmino } from "./tx";
-import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../base/query/v1beta1/pagination";
-import { TxResponse, TxResponseAmino, GasInfo, GasInfoAmino, Result, ResultAmino } from "../../base/abci/v1beta1/abci";
-import { BlockID, BlockIDAmino } from "../../../tendermint/types/types";
-import { Block, BlockAmino } from "../../../tendermint/types/block";
-import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { Tx, TxAmino } from "./tx.js";
+import { PageRequest, PageRequestAmino, PageResponse, PageResponseAmino } from "../../base/query/v1beta1/pagination.js";
+import { TxResponse, TxResponseAmino, GasInfo, GasInfoAmino, Result, ResultAmino } from "../../base/abci/v1beta1/abci.js";
+import { BlockID, BlockIDAmino } from "../../../tendermint/types/types.js";
+import { Block, BlockAmino } from "../../../tendermint/types/block.js";
+import { isSet, DeepPartial, bytesFromBase64, base64FromBytes } from "../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /** OrderBy defines the sorting order */
 export enum OrderBy {
   /**

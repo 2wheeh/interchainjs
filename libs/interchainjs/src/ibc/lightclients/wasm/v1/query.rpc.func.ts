@@ -1,5 +1,5 @@
-import { buildQuery } from "../../../../helper-func-types";
-import { QueryChecksumsRequest, QueryChecksumsResponse, QueryCodeRequest, QueryCodeResponse } from "./query";
+import { buildQuery } from "../../../../helper-func-types.js";
+import { QueryChecksumsRequest, QueryChecksumsResponse, QueryCodeRequest, QueryCodeResponse } from "./query.js";
 /**
  * Get all Wasm checksums
  * @name getChecksums

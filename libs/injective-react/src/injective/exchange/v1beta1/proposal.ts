@@ -1,10 +1,10 @@
-import { MarketStatus, DenomDecimals, DenomDecimalsAmino, TradingRewardCampaignInfo, TradingRewardCampaignInfoAmino, CampaignRewardPool, CampaignRewardPoolAmino, FeeDiscountSchedule, FeeDiscountScheduleAmino, MarketFeeMultiplier, MarketFeeMultiplierAmino, DenomMinNotional, DenomMinNotionalAmino } from "./exchange";
-import { OracleType } from "../../oracle/v1beta1/oracle";
-import { CommunityPoolSpendProposal, CommunityPoolSpendProposalAmino } from "../../../cosmos/distribution/v1beta1/distribution";
-import { isSet, DeepPartial } from "../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../binary";
+import { MarketStatus, DenomDecimals, DenomDecimalsAmino, TradingRewardCampaignInfo, TradingRewardCampaignInfoAmino, CampaignRewardPool, CampaignRewardPoolAmino, FeeDiscountSchedule, FeeDiscountScheduleAmino, MarketFeeMultiplier, MarketFeeMultiplierAmino, DenomMinNotional, DenomMinNotionalAmino } from "./exchange.js";
+import { OracleType } from "../../oracle/v1beta1/oracle.js";
+import { CommunityPoolSpendProposal, CommunityPoolSpendProposalAmino } from "../../../cosmos/distribution/v1beta1/distribution.js";
+import { isSet, DeepPartial } from "../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
 import { Decimal } from "@interchainjs/math";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 export enum ExchangeType {
   EXCHANGE_UNSPECIFIED = 0,
   SPOT = 1,

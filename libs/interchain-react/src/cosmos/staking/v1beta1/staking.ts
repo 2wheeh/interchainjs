@@ -1,12 +1,12 @@
-import { Header, HeaderAmino } from "../../../tendermint/types/types";
-import { Timestamp } from "../../../google/protobuf/timestamp";
-import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any";
-import { Duration, DurationAmino } from "../../../google/protobuf/duration";
-import { Coin, CoinAmino } from "../../base/v1beta1/coin";
-import { ValidatorUpdate, ValidatorUpdateAmino } from "../../../tendermint/abci/types";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
-import { DeepPartial, toTimestamp, fromTimestamp, isSet } from "../../../helpers";
+import { Header, HeaderAmino } from "../../../tendermint/types/types.js";
+import { Timestamp } from "../../../google/protobuf/timestamp.js";
+import { Any, AnyProtoMsg, AnyAmino } from "../../../google/protobuf/any.js";
+import { Duration, DurationAmino } from "../../../google/protobuf/duration.js";
+import { Coin, CoinAmino } from "../../base/v1beta1/coin.js";
+import { ValidatorUpdate, ValidatorUpdateAmino } from "../../../tendermint/abci/types.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
+import { DeepPartial, toTimestamp, fromTimestamp, isSet } from "../../../helpers.js";
 import { Decimal } from "@interchainjs/math";
 import { encodePubkey, decodePubkey } from "@interchainjs/pubkey";
 /** BondStatus is the status of a validator. */

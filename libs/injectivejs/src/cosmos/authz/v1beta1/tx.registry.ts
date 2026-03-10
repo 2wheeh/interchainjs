@@ -1,5 +1,5 @@
-import { TelescopeGeneratedType } from "../../../types";
-import { MsgGrant, MsgExec, MsgRevoke } from "./tx";
+import { TelescopeGeneratedType } from "../../../types.js";
+import { MsgGrant, MsgExec, MsgRevoke } from "./tx.js";
 export const registry: ReadonlyArray<[string, TelescopeGeneratedType<any, any, any>]> = [["/cosmos.authz.v1beta1.MsgGrant", MsgGrant], ["/cosmos.authz.v1beta1.MsgExec", MsgExec], ["/cosmos.authz.v1beta1.MsgRevoke", MsgRevoke]];
 export const MessageComposer = {
   encoded: {

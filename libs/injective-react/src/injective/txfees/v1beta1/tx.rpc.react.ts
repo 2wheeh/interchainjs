@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../react-query";
-import { MsgUpdateParams } from "./tx";
-import { updateParams } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../react-query.js";
+import { MsgUpdateParams } from "./tx.js";
+import { updateParams } from "./tx.rpc.func.js";
 /**
  * @name useUpdateParams
  * @package injective.txfees.v1beta1

@@ -1,6 +1,6 @@
-import { isSet, DeepPartial } from "../../../helpers";
-import { BinaryReader, BinaryWriter } from "../../../binary";
-import { GlobalDecoderRegistry } from "../../../registry";
+import { isSet, DeepPartial } from "../../../helpers.js";
+import { BinaryReader, BinaryWriter } from "../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../registry.js";
 /** Level is the permission level. */
 export enum Permissions_Level {
   /**

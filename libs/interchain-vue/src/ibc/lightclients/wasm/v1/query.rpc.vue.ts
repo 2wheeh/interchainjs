@@ -1,6 +1,6 @@
-import { buildUseVueQuery } from "../../../../vue-query";
-import { QueryChecksumsRequest, QueryChecksumsResponse, QueryCodeRequest, QueryCodeResponse } from "./query";
-import { getChecksums, getCode } from "./query.rpc.func";
+import { buildUseVueQuery } from "../../../../vue-query.js";
+import { QueryChecksumsRequest, QueryChecksumsResponse, QueryCodeRequest, QueryCodeResponse } from "./query.js";
+import { getChecksums, getCode } from "./query.rpc.func.js";
 /**
  * Get all Wasm checksums
  * @name useGetChecksums

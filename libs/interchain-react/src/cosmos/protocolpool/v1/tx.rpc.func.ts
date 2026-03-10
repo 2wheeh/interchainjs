@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgFundCommunityPool, MsgCommunityPoolSpend, MsgCreateContinuousFund, MsgCancelContinuousFund, MsgUpdateParams } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgFundCommunityPool, MsgCommunityPoolSpend, MsgCreateContinuousFund, MsgCancelContinuousFund, MsgUpdateParams } from "./tx.js";
 /**
  * FundCommunityPool defines a method to allow an account to directly
  * fund the community pool.

@@ -1,8 +1,8 @@
-import { Header, HeaderAmino, Data, DataAmino, Commit, CommitAmino } from "./types";
-import { EvidenceList, EvidenceListAmino } from "./evidence";
-import { BinaryReader, BinaryWriter } from "../../binary";
-import { GlobalDecoderRegistry } from "../../registry";
-import { DeepPartial } from "../../helpers";
+import { Header, HeaderAmino, Data, DataAmino, Commit, CommitAmino } from "./types.js";
+import { EvidenceList, EvidenceListAmino } from "./evidence.js";
+import { BinaryReader, BinaryWriter } from "../../binary.js";
+import { GlobalDecoderRegistry } from "../../registry.js";
+import { DeepPartial } from "../../helpers.js";
 /**
  * @name Block
  * @package tendermint.types

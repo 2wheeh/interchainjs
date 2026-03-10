@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../react-query";
-import { QueryEvidenceRequest, QueryEvidenceResponse, QueryAllEvidenceRequest, QueryAllEvidenceResponse } from "./query";
-import { getEvidence, getAllEvidence } from "./query.rpc.func";
+import { buildUseQuery } from "../../../react-query.js";
+import { QueryEvidenceRequest, QueryEvidenceResponse, QueryAllEvidenceRequest, QueryAllEvidenceResponse } from "./query.js";
+import { getEvidence, getAllEvidence } from "./query.rpc.func.js";
 /**
  * Evidence queries evidence based on evidence hash.
  * @name useGetEvidence

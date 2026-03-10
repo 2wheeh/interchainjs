@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgSend, MsgMultiSend, MsgUpdateParams, MsgSetSendEnabled } from "./tx";
-import { send, multiSend, updateParams, setSendEnabled } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgSend, MsgMultiSend, MsgUpdateParams, MsgSetSendEnabled } from "./tx.js";
+import { send, multiSend, updateParams, setSendEnabled } from "./tx.rpc.func.js";
 /**
  * Send defines a method for sending coins from one account to another account.
  * @name useSend

@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../../react-query";
-import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx";
-import { storeCode, removeChecksum, migrateContract } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../../react-query.js";
+import { MsgStoreCode, MsgRemoveChecksum, MsgMigrateContract } from "./tx.js";
+import { storeCode, removeChecksum, migrateContract } from "./tx.rpc.func.js";
 /**
  * StoreCode defines a rpc handler method for MsgStoreCode.
  * @name useStoreCode

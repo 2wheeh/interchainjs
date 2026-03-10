@@ -1,7 +1,7 @@
-import { CompactBitArray } from "../../../crypto/multisig/v1beta1/multisig";
-import { Any } from "../../../../google/protobuf/any";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { DeepPartial } from "../../../../helpers";
+import { CompactBitArray } from "../../../crypto/multisig/v1beta1/multisig.js";
+import { Any } from "../../../../google/protobuf/any.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * SignMode represents a signing mode with its own security guarantees.
  * 

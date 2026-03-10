@@ -1,5 +1,5 @@
-import { buildTx } from "../../../helper-func-types";
-import { MsgAuthorizeCircuitBreaker, MsgTripCircuitBreaker, MsgResetCircuitBreaker } from "./tx";
+import { buildTx } from "../../../helper-func-types.js";
+import { MsgAuthorizeCircuitBreaker, MsgTripCircuitBreaker, MsgResetCircuitBreaker } from "./tx.js";
 /**
  * AuthorizeCircuitBreaker allows a super-admin to grant (or revoke) another
  * account's circuit breaker permissions.

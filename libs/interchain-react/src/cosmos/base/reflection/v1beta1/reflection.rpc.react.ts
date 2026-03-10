@@ -1,6 +1,6 @@
-import { buildUseQuery } from "../../../../react-query";
-import { ListAllInterfacesRequest, ListAllInterfacesResponse, ListImplementationsRequest, ListImplementationsResponse } from "./reflection";
-import { getListAllInterfaces, getListImplementations } from "./reflection.rpc.func";
+import { buildUseQuery } from "../../../../react-query.js";
+import { ListAllInterfacesRequest, ListAllInterfacesResponse, ListImplementationsRequest, ListImplementationsResponse } from "./reflection.js";
+import { getListAllInterfaces, getListImplementations } from "./reflection.rpc.func.js";
 /**
  * ListAllInterfaces lists all the interfaces registered in the interface
  * registry.

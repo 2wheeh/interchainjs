@@ -1,6 +1,6 @@
-import { buildUseVueMutation } from "../../../vue-query";
-import { MsgVerifyInvariant, MsgUpdateParams } from "./tx";
-import { verifyInvariant, updateParams } from "./tx.rpc.func";
+import { buildUseVueMutation } from "../../../vue-query.js";
+import { MsgVerifyInvariant, MsgUpdateParams } from "./tx.js";
+import { verifyInvariant, updateParams } from "./tx.rpc.func.js";
 /**
  * VerifyInvariant defines a method to verify a particular invariant.
  * @name useVerifyInvariant

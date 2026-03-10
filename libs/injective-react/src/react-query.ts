@@ -5,20 +5,20 @@
 */
 
 
-  import { getRpcClient } from './extern'
+  import { getRpcClient } from './extern.js'
 import {
   isRpc,
   Rpc,
-} from './helpers'
+} from './helpers.js'
 import {
   ITxArgs,
   EndpointOrRpc,
-} from './helper-func-types'
+} from './helper-func-types.js'
 import { ISigningClient, isISigningClient } from "@interchainjs/cosmos";
 import {
   StdFee,
   DeliverTxResponse,
-} from './types'
+} from './types.js'
 import {
     useQuery,
     useQueryClient,
@@ -29,7 +29,7 @@ import {
 } from '@tanstack/react-query';
 
 import { HttpEndpoint } from "@interchainjs/types";
-import { Rpc as ProtobufRpcClient } from "./helpers";
+import { Rpc as ProtobufRpcClient } from "./helpers.js";
 
 export const DEFAULT_RPC_CLIENT_QUERY_KEY = 'rpcClient';
 export const DEFAULT_RPC_ENDPOINT_QUERY_KEY = 'rpcEndPoint';

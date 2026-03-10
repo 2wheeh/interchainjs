@@ -1,8 +1,8 @@
-import { Any, AnyAmino } from "../../../../google/protobuf/any";
-import { BIP44Params, BIP44ParamsAmino } from "../../hd/v1/hd";
-import { BinaryReader, BinaryWriter } from "../../../../binary";
-import { GlobalDecoderRegistry } from "../../../../registry";
-import { DeepPartial } from "../../../../helpers";
+import { Any, AnyAmino } from "../../../../google/protobuf/any.js";
+import { BIP44Params, BIP44ParamsAmino } from "../../hd/v1/hd.js";
+import { BinaryReader, BinaryWriter } from "../../../../binary.js";
+import { GlobalDecoderRegistry } from "../../../../registry.js";
+import { DeepPartial } from "../../../../helpers.js";
 /**
  * Record is used for representing a key in the keyring.
  * @name Record

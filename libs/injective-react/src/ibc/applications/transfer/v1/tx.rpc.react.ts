@@ -1,6 +1,6 @@
-import { buildUseMutation } from "../../../../react-query";
-import { MsgTransfer, MsgUpdateParams } from "./tx";
-import { transfer, updateParams } from "./tx.rpc.func";
+import { buildUseMutation } from "../../../../react-query.js";
+import { MsgTransfer, MsgUpdateParams } from "./tx.js";
+import { transfer, updateParams } from "./tx.rpc.func.js";
 /**
  * Transfer defines a rpc handler method for MsgTransfer.
  * @name useTransfer
