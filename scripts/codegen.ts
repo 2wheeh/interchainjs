@@ -40,7 +40,7 @@ function restoreInterchainCore(srcPath: string, tempPath: string) {
 function addInterchainCoreExport(indexPath: string) {
   try {
     const content = readFileSync(indexPath, 'utf8');
-    const exportLine = 'export * from "./interchain/core";';
+    const exportLine = 'export * from "./interchain/core.js";';
 
     // Check if the export line already exists
     if (content.includes(exportLine)) {
@@ -61,6 +61,7 @@ export const options: TelescopeInput = {
   protoDirs: [],
   outPath: '',
   options: {
+    "restoreImportExtension": ".js",
     "classesUseArrowFunctions": true,
     "env": "v-next",
     "useInterchainJs": true,
